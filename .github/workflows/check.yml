@@ -1,0 +1,23 @@
+name: 词典自检
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "cn_dicts/**"
+      - "data/**"
+      - "tools/**"
+      - "*.yaml"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pypinyin==0.55.0
+      - run: python tools/check_dicts.py

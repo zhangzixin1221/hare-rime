@@ -1,0 +1,87 @@
+# hare-rime
+
+给 [紫毫 Hare](https://hareime.com)（iOS 上的 Rime 输入法）用的 Rime 方案仓库：**雾凇拼音全量词库 + 网络梗词库 + 每天自动更新的热搜词**。
+
+紫毫可以直接把这个仓库当远程方案导入，并设成每天自动更新——仓库每天有新提交，手机上的词库就跟着更新。
+
+| 内容 | 条数 | 说明 |
+|---|---|---|
+| `cn_dicts/base` `ext` `tencent` `8105` `others` | 约 187 万 | 雾凇拼音全量，和紫毫内置方案同源同量级（含腾讯词向量 98 万条） |
+| `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
+| `cn_dicts/hot.dict.yaml` | 每日 10–40 | 微博 / 百度 / 头条 / 抖音 / B站 热榜清洗后当天热词，保留 30 天滚动 |
+
+方案：**雾凇拼音（全拼）**、**小鹤双拼**、中文九键（t9）。词库只有一份，双拼和全拼共用。
+
+---
+
+## 在紫毫里导入
+
+1. 确认仓库是公开的：`https://github.com/zhangzixin1221/hare-rime`。
+2. 紫毫 App →「方案」→ 添加（+）→「从 GitHub 导入」。
+3. 仓库填 `zhangzixin1221/hare-rime`，分支 `main`，配置目录留空（仓库根目录就是 Rime 配置目录）。
+4. 导入后进方案详情，选你要用的方案，点「部署并启用」，等它编译完。首次要下载 40 多 MB 词库再编译，iOS 上通常 1–3 分钟，期间请让紫毫留在前台。
+5. 同一个页面把「自动更新」设为**每天**。之后紫毫会在后台拉取新提交并重新部署。
+6. iOS 设置 → 通用 → 键盘 → 键盘 → 紫毫 → 打开「允许完全访问」。不开这项，导入的方案不会生效。
+
+> 导入的是独立方案，不动紫毫内置的雾凇拼音。想回退：切回内置「雾凇拼音」，把导入的仓库方案删掉即可。
+
+验证：切到该方案，打 `ge` 找「给力」、打 `jntm` 找「鸡你太美」、打当天的热搜词拼音看是否在第一位。
+
+---
+
+## 每天发生了什么
+
+`.github/workflows/daily-hot.yml` 每天北京时间 06:10 跑一次：
+
+1. `tools/gen_meme.py`：`data/memes.tsv` → `cn_dicts/meme.dict.yaml`（幂等，没改清单就不会产生 diff）。
+2. `tools/gen_hot.py`：抓 5 个热榜 → 清洗 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
+3. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，出错就不提交。
+4. 有变化才 commit + push；没变化就留空，手机上也不会白重部署一次。
+
+热词权重固定按名次给（名次越前权重越高，6,000,000–9,500,000），同一个词的权重不随天数变化，避免每天整表重排。
+
+手动跑一次：仓库 Actions 页 →「每日热词」→ Run workflow。
+
+---
+
+## 加词 / 改词
+
+**加梗**：编辑 `data/memes.tsv`（每行 `词<TAB>分类`，只收纯汉字，2–12 字），然后本地 `python tools/gen_meme.py`，或等第二天定时任务，也可以在 Actions 里手动 Run 一次。
+
+**改拼音**：`pypinyin` 对多音字偶有偏差，在 `data/pinyin_overrides.tsv` 里写 `词<TAB>全拼音节` 覆盖。
+
+**加自己的短语**：全拼方案往 `custom_phrase.txt` 加（`词<TAB>全拼码<TAB>权重`）；小鹤双拼改 `custom_phrase_double.txt`，码写双拼码。
+
+**不想要腾讯词库**（编译表从 58 MB 降到 28 MB）：注释掉 `rime_ice.dict.yaml` 里 `- cn_dicts/tencent` 那一行再重新部署。
+
+---
+
+## 本地构建
+
+```bash
+pip install pypinyin==0.55.0
+python tools/gen_meme.py      # 生成梗词库
+python tools/gen_hot.py       # 抓热搜、生成热词库（需要能访问外网）
+python tools/check_dicts.py   # 自检，0 个错误才算过
+```
+
+`tools/gen_hot.py --dry-run` 只打印统计不写文件；`--date 2026-12-03` 可固定日期复现。
+
+---
+
+## 已知限制
+
+- **热搜是新闻标题，不是词表。** 脚本只留 2–6 字、纯汉字、不含「的/了/是/我」这类虚词的条目，所以每天只有 10–40 条能入词库，长标题直接丢弃——硬塞进去只会让候选栏变脏。
+- **拉丁字母/数字梗收不了**（yyds、city不city、3Q 之类）。Rime 词典的编码必须是拼音，这类词要单独做英文/缩写方案，本仓库没做。
+- **多音字**靠 pypinyin 词组注音，个别会错，用 `data/pinyin_overrides.tsv` 修。
+- **部署开销**：首次编译全量词库比较久；之后每天只重编热词词典，通常几秒到十几秒。
+- 热榜接口会变、会被限流。任一源失败只少那一份数据，五个源全挂则保留旧热词，不会把词库写坏。
+
+---
+
+## 许可与致谢
+
+- 本仓库是 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)（雾凇拼音）的衍生配置，按其 **GPL-3.0** 许可发布，`LICENSE` 为上游原文。
+- 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）。
+- 热词抓取脚本与 `data/memes.tsv` 为本仓库原创，同样按 GPL-3.0 发布。
+- 紫毫是 [hareime.com](https://hareime.com) 的作品，本仓库与作者无关，只是按它的公开导入格式做的方案。

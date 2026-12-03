@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+*.bin
+*.prism.bin
+*.table.bin
+*.reverse.bin
+*.txt.bin
+userdb/
+sync/
+.DS_Store

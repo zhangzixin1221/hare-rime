@@ -1,0 +1,27 @@
+# 每日热词（GitHub Actions 自动生成，勿手改）
+# 来源：微博热搜 / 百度热搜 / 今日头条 / 抖音热榜 / B站热搜
+# 保留最近 30 天，最多 2500 条；更新日期 2026-12-03
+---
+name: hot
+version: "2026-12-03"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+吒宝法令纹	zha bao fa ling wen	9495000
+万项董路	wan xiang dong lu	9455000
+尖叫之夜阵容	jian jiao zhi ye zhen rong	9450000
+范丞丞藏锋	fan cheng cheng cang feng	9425000
+暖暖入驻抖音	nuan nuan ru zhu dou yin	9425000
+巴菲特去世	ba fei te qu shi	9425000
+红果	hong guo	9420000
+文吉儿打码	wen ji er da ma	9390000
+李敏镐回春	li min gao hui chun	9385000
+约基奇掘金	yue ji qi jue jin	9375000
+盼雨无眠	pan yu wu mian	9340000
+逐玉	zhu yu	9335000
+刘冲土	liu chong tu	9325000
+比伯美国姜潮	bi bo mei guo jiang chao	9270000

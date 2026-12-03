@@ -1,0 +1,53 @@
+name: 每日热词
+
+on:
+  schedule:
+    # UTC 22:10 = 北京时间次日 06:10
+    - cron: "10 22 * * *"
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "手动触发的理由（可留空）"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-hot
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install pypinyin==0.55.0
+
+      - name: 重建梗词库
+        run: python tools/gen_meme.py
+
+      - name: 抓热榜并重建热词库
+        run: python tools/gen_hot.py
+
+      - name: 词典自检
+        run: python tools/check_dicts.py
+
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cn_dicts data
+          if git diff --cached --quiet; then
+            echo "今天没有新词，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: 更新热词 $(TZ=Asia/Shanghai date +%F)"
+          git push

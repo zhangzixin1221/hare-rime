@@ -1,0 +1,8 @@
+# 注音覆盖表：pypinyin 给出的音不对时，在这里手工指定
+# 格式：词<TAB>全拼音节（小写字母，音节之间一个空格）
+# 只对 data/memes.tsv 和热词生成生效；改完重跑 python tools/gen_meme.py 与 tools/gen_hot.py
+#
+# 例：
+# 蚌埠住了	beng bu zhu le
+# 哪吒	ne zha
+#
