@@ -1,5 +1,5 @@
 # 领域词库：place_cn（tools/gen_terms.py 从 data/terms/place_cn.tsv 生成，勿手改）
-# 词条数：468
+# 词条数：541
 ---
 name: term_place_cn
 version: "1"
@@ -16,465 +16,538 @@ columns:
 三明	san ming	4999955
 三沙	san sha	4999940
 三清山	san qing shan	4999925
-三里屯	san li tun	4999910
-三门峡	san men xia	4999895
-上海	shang hai	4999880
-上饶	shang rao	4999865
-东方明珠	dong fang ming zhu	4999850
-东莞	dong guan	4999835
-东营	dong ying	4999820
-中卫	zhong wei	4999805
-中山	zhong shan	4999790
-临汾	lin fen	4999775
-临沂	lin yi	4999760
-临沧	lin cang	4999745
-丹东	dan dong	4999730
-丽水	li shui	4999715
-丽江	li jiang	4999700
-丽江古城	li jiang gu cheng	4999685
-乌兰察布	wu lan cha bu	4999670
-乌海	wu hai	4999655
-乌镇	wu zhen	4999640
-乌鲁木齐	wu lu mu qi	4999625
-乐山	le shan	4999610
-乐山大佛	le shan da fu	4999595
-九华山	jiu hua shan	4999580
-九寨沟	jiu zhai gou	4999565
-九江	jiu jiang	4999550
-云冈石窟	yun gang shi ku	4999535
-云南	yun nan	4999520
-云台山	yun tai shan	4999505
-云浮	yun fu	4999490
-五台山	wu tai shan	4999475
-井冈山	jing gang shan	4999460
-亚龙湾	ya long wan	4999445
-亳州	bo zhou	4999430
-什刹海	shi cha hai	4999415
-伊春	yi chun	4999400
-伊犁	yi li	4999385
-佛山	fo shan	4999370
-佳木斯	jia mu si	4999355
-保定	bao ding	4999340
-保山	bao shan	4999325
-信阳	xin yang	4999310
-儋州	dan zhou	4999295
-克拉玛依	ke la ma yi	4999280
-八达岭	ba da ling	4999265
-六安	lu an	4999250
-六盘水	liu pan shui	4999235
-兰州	lan zhou	4999220
-内江	nei jiang	4999205
-内蒙古	nei meng gu	4999190
-冈仁波齐	gang ren bo qi	4999175
-凤凰古城	feng huang gu cheng	4999160
-刘公岛	liu gong dao	4999145
-包头	bao tou	4999130
-北京	bei jing	4999115
-北戴河	bei dai he	4999100
-北海	bei hai	4999085
-北海公园	bei hai gong yuan	4999070
-十堰	shi yan	4999055
-千岛湖	qian dao hu	4999040
-南京	nan jing	4999025
-南京路	nan jing lu	4999010
-南充	nan chong	4998995
-南宁	nan ning	4998980
-南平	nan ping	4998965
-南昌	nan chang	4998950
-南浔	nan xun	4998935
-南通	nan tong	4998920
-南锣鼓巷	nan luo gu xiang	4998905
-南阳	nan yang	4998890
-厦门	xia men	4998875
-双鸭山	shuang ya shan	4998860
-台东	tai dong	4998845
-台中	tai zhong	4998830
-台北	tai bei	4998815
-台南	tai nan	4998800
-台州	tai zhou	4998785
-台湾	tai wan	4998770
-合肥	he fei	4998755
-吉安	ji an	4998740
-吉林	ji lin	4998725
-吉林市	ji lin shi	4998710
-吐鲁番	tu lu fan	4998695
-吕梁	lv liang	4998680
-吴忠	wu zhong	4998665
-周口	zhou kou	4998650
-呼伦贝尔	hu lun bei er	4998635
-呼和浩特	hu he hao te	4998620
-和田	he tian	4998605
-咸宁	xian ning	4998590
-咸阳	xian yang	4998575
-哈密	ha mi	4998560
-哈尔滨	ha er bin	4998545
-唐山	tang shan	4998530
-商丘	shang qiu	4998515
-商洛	shang luo	4998500
-喀什	ka shi	4998485
-喀什古城	ka shi gu cheng	4998470
-喀纳斯	ka na si	4998455
-嘉义	jia yi	4998440
-嘉兴	jia xing	4998425
-嘉峪关	jia yu guan	4998410
-四姑娘山	si gu niang shan	4998395
-四川	si chuan	4998380
-四平	si ping	4998365
-固原	gu yuan	4998350
-圆明园	yuan ming yuan	4998335
-土楼	tu lou	4998320
-城隍庙	cheng huang miao	4998305
-基隆	ji long	4998290
-塔城	ta cheng	4998275
-壶口瀑布	hu kou pu bu	4998260
-外滩	wai tan	4998245
-大东海	da dong hai	4998230
-大同	da tong	4998215
-大庆	da qing	4998200
-大昭寺	da zhao si	4998185
-大理	da li	4998170
-大连	da lian	4998155
-天坛	tian tan	4998140
-天安门	tian an men	4998125
-天山天池	tian shan tian chi	4998110
-天柱山	tian zhu shan	4998095
-天水	tian shui	4998080
-天津	tian jin	4998065
-天涯海角	tian ya hai jiao	4998050
-太原	tai yuan	4998035
-太白山	tai bai shan	4998020
-威海	wei hai	4998005
-娄底	lou di	4997990
-婺源	wu yuan	4997975
-孝感	xiao gan	4997960
-宁夏	ning xia	4997945
-宁德	ning de	4997930
-宁波	ning bo	4997915
-安庆	an qing	4997900
-安康	an kang	4997885
-安徽	an hui	4997870
-安阳	an yang	4997855
-安顺	an shun	4997840
-宏村	hong cun	4997825
-定西	ding xi	4997810
-宜宾	yi bin	4997795
-宜昌	yi chang	4997780
-宜春	yi chun	4997765
-宝鸡	bao ji	4997750
-宣城	xuan cheng	4997735
-宿州	su zhou	4997720
-宿迁	su qian	4997705
-少林寺	shao lin si	4997690
-山东	shan dong	4997675
-山南	shan nan	4997660
-山海关	shan hai guan	4997645
-山西	shan xi	4997630
-岳阳	yue yang	4997615
-岳麓山	yue lu shan	4997600
-峨眉山	e mei shan	4997585
-崂山	lao shan	4997570
-崇左	chong zuo	4997555
-巴中	ba zhong	4997540
-巴彦淖尔	ba yan nao er	4997525
-布达拉宫	bu da la gong	4997510
-常州	chang zhou	4997495
-常德	chang de	4997480
-平凉	ping liang	4997465
-平遥古城	ping yao gu cheng	4997450
-平顶山	ping ding shan	4997435
-广东	guang dong	4997420
-广元	guang yuan	4997405
-广安	guang an	4997390
-广州	guang zhou	4997375
-广西	guang xi	4997360
-庆阳	qing yang	4997345
-庐山	lu shan	4997330
-应县木塔	ying xian mu ta	4997315
-廊坊	lang fang	4997300
-延安	yan an	4997285
-开封	kai feng	4997270
-张家口	zhang jia kou	4997255
-张家界	zhang jia jie	4997240
-张掖	zhang ye	4997225
-张掖丹霞	zhang ye dan xia	4997210
-徐州	xu zhou	4997195
-德州	de zhou	4997180
-德阳	de yang	4997165
-忻州	xin zhou	4997150
-怀化	huai hua	4997135
-恩施	en shi	4997120
-恩施大峡谷	en shi da xia gu	4997105
-悬空寺	xuan kong si	4997090
-惠州	hui zhou	4997075
-慕田峪	mu tian yu	4997060
-成都	cheng du	4997045
-扬州	yang zhou	4997030
-承德	cheng de	4997015
-承德避暑山庄	cheng de bi shu shan zhuang	4997000
-抚州	fu zhou	4996985
-抚顺	fu shun	4996970
-拉萨	la sa	4996955
-揭阳	jie yang	4996940
-攀枝花	pan zhi hua	4996925
-故宫	gu gong	4996910
-新乡	xin xiang	4996895
-新余	xin yu	4996880
-新北	xin bei	4996865
-新疆	xin jiang	4996850
-新竹	xin zhu	4996835
-无锡	wu xi	4996820
-日喀则	ri ka ze	4996805
-日照	ri zhao	4996790
-昆明	kun ming	4996775
-昌吉	chang ji	4996760
-昌都	chang du	4996745
-明十三陵	ming shi san ling	4996730
-昭通	zhao tong	4996715
-晋中	jin zhong	4996700
-晋城	jin cheng	4996685
-普洱	pu er	4996670
-普陀山	pu tuo shan	4996655
-景德镇	jing de zhen	4996640
-曲阜	qu fu	4996625
-曲靖	qu jing	4996610
-曾厝垵	zeng cuo an	4996595
-月牙泉	yue ya quan	4996580
-朔州	shuo zhou	4996565
-朝阳	zhao yang	4996550
-本溪	ben xi	4996535
-来宾	lai bin	4996520
-杭州	hang zhou	4996505
-松原	song yuan	4996490
-松花湖	song hua hu	4996475
-林芝	lin zhi	4996460
-枣庄	zao zhuang	4996445
-柳州	liu zhou	4996430
-株洲	zhu zhou	4996415
-桂林	gui lin	4996400
-桂林山水	gui lin shan shui	4996385
-桃园	tao yuan	4996370
-梅州	mei zhou	4996355
-梧州	wu zhou	4996340
-梵净山	fan jing shan	4996325
-榆林	yu lin	4996310
-橘子洲	ju zi zhou	4996295
-武夷山	wu yi shan	4996280
-武威	wu wei	4996265
-武当山	wu dang shan	4996250
-武汉	wu han	4996235
-毕节	bi jie	4996220
-永州	yong zhou	4996205
-汉中	han zhong	4996190
-汕头	shan tou	4996175
-汕尾	shan wei	4996160
-江苏	jiang su	4996145
-江西	jiang xi	4996130
-江门	jiang men	4996115
-池州	chi zhou	4996100
-沈阳	shen yang	4996085
-沧州	cang zhou	4996070
-河北	he bei	4996055
-河南	he nan	4996040
-河池	he chi	4996025
-河源	he yuan	4996010
-泉州	quan zhou	4995995
-法门寺	fa men si	4995980
-泰安	tai an	4995965
-泰山	tai shan	4995950
-泰州	tai zhou	4995935
-泸州	lu zhou	4995920
-泸沽湖	lu gu hu	4995905
-洛阳	luo yang	4995890
-洱海	er hai	4995875
-济南	ji nan	4995860
-济宁	ji ning	4995845
-浙江	zhe jiang	4995830
-海东	hai dong	4995815
-海南	hai nan	4995800
-海口	hai kou	4995785
-海螺沟	hai luo gou	4995770
-涠洲岛	wei zhou dao	4995755
-淄博	zi bo	4995740
-淮北	huai bei	4995725
-淮南	huai nan	4995710
-淮安	huai an	4995695
-深圳	shen zhen	4995680
-清远	qing yuan	4995665
-温州	wen zhou	4995650
-渭南	wei nan	4995635
-湖北	hu bei	4995620
-湖南	hu nan	4995605
-湖州	hu zhou	4995590
-湘潭	xiang tan	4995575
-湛江	zhan jiang	4995560
-滁州	chu zhou	4995545
-滨州	bin zhou	4995530
-漓江	li jiang	4995515
-漠河	mo he	4995500
-漯河	luo he	4995485
-漳州	zhang zhou	4995470
-潍坊	wei fang	4995455
-潮州	chao zhou	4995440
-澎湖	peng hu	4995425
-澳门	ao men	4995410
-濮阳	pu yang	4995395
-火焰山	huo yan shan	4995380
-灵隐寺	ling yin si	4995365
-烟台	yan tai	4995350
-焦作	jiao zuo	4995335
-牡丹江	mu dan jiang	4995320
-玉林	yu lin	4995305
-玉溪	yu xi	4995290
-玉龙雪山	yu long xue shan	4995275
-王府井	wang fu jing	4995260
-珠海	zhu hai	4995245
-珠穆朗玛峰	zhu mu lang ma feng	4995230
-甘肃	gan su	4995215
-白城	bai cheng	4995200
-白山	bai shan	4995185
-白银	bai yin	4995170
-百色	bai se	4995155
-益阳	yi yang	4995140
-盐城	yan cheng	4995125
-盘锦	pan jin	4995110
-眉山	mei shan	4995095
-石嘴山	shi zui shan	4995080
-石家庄	shi jia zhuang	4995065
-神农架	shen nong jia	4995050
-福州	fu zhou	4995035
-福建	fu jian	4995020
-秦皇岛	qin huang dao	4995005
-稻城亚丁	dao cheng ya ding	4994990
-纳木错	na mu cuo	4994975
-绍兴	shao xing	4994960
-绥化	sui hua	4994945
-绵阳	mian yang	4994930
-老君山	lao jun shan	4994915
-聊城	liao cheng	4994900
-肇庆	zhao qing	4994885
-自贡	zi gong	4994870
-舟山	zhou shan	4994855
-芜湖	wu hu	4994840
-花莲	hua lian	4994825
-茂名	mao ming	4994810
-茶卡盐湖	cha ka yan hu	4994795
-荆州	jing zhou	4994780
-荆门	jing men	4994765
-荔波	li bo	4994750
-莆田	pu tian	4994735
-莫高窟	mo gao ku	4994720
-菏泽	he ze	4994705
-萍乡	ping xiang	4994690
-营口	ying kou	4994675
-葫芦岛	hu lu dao	4994660
-蓬莱阁	peng lai ge	4994645
-蚌埠	beng bu	4994630
-蜈支洲岛	wu zhi zhou dao	4994615
-衡水	heng shui	4994600
-衡阳	heng yang	4994585
-衢州	qu zhou	4994570
-襄阳	xiang yang	4994555
-西双版纳	xi shuang ban na	4994540
-西塘	xi tang	4994525
-西宁	xi ning	4994510
-西湖	xi hu	4994495
-西藏	xi zang	4994480
-西递	xi di	4994465
-许昌	xu chang	4994450
-豫园	yu yuan	4994435
-贵州	gui zhou	4994420
-贵港	gui gang	4994405
-贵阳	gui yang	4994390
-贺州	he zhou	4994375
-资阳	zi yang	4994360
-赛里木湖	sai li mu hu	4994345
-赣州	gan zhou	4994330
-赤峰	chi feng	4994315
-辽宁	liao ning	4994300
-辽源	liao yuan	4994285
-辽阳	liao yang	4994270
-达州	da zhou	4994255
-运城	yun cheng	4994240
-连云港	lian yun gang	4994225
-迪士尼	di shi ni	4994210
-通化	tong hua	4994195
-通辽	tong liao	4994180
-遂宁	sui ning	4994165
-遵义	zun yi	4994150
-邢台	xing tai	4994135
-那拉提	na la ti	4994120
-那曲	na qu	4994105
-邯郸	han dan	4994090
-邵阳	shao yang	4994075
-郑州	zheng zhou	4994060
-郴州	chen zhou	4994045
-都江堰	du jiang yan	4994030
-鄂尔多斯	e er duo si	4994015
-鄂州	e zhou	4994000
-酒泉	jiu quan	4993985
-重庆	chong qing	4993970
-金华	jin hua	4993955
-金昌	jin chang	4993940
-钦州	qin zhou	4993925
-铁岭	tie ling	4993910
-铜仁	tong ren	4993895
-铜川	tong chuan	4993880
-铜陵	tong ling	4993865
-银川	yin chuan	4993850
-锦州	jin zhou	4993835
-镇江	zhen jiang	4993820
-镜泊湖	jing po hu	4993805
-长城	chang cheng	4993790
-长春	chang chun	4993775
-长沙	chang sha	4993760
-长治	chang zhi	4993745
-长白山	chang bai shan	4993730
-阜新	fu xin	4993715
-阜阳	fu yang	4993700
-防城港	fang cheng gang	4993685
-阳朔	yang shuo	4993670
-阳江	yang jiang	4993655
-阳泉	yang quan	4993640
-阿克苏	a ke su	4993625
-阿勒泰	a lei tai	4993610
-陆家嘴	lu jia zui	4993595
-陇南	long nan	4993580
-陕西	shan xi	4993565
-随州	sui zhou	4993550
-雁荡山	yan dang shan	4993535
-雅安	ya an	4993520
-雍和宫	yong he gong	4993505
-青城山	qing cheng shan	4993490
-青岛	qing dao	4993475
-青海	qing hai	4993460
-青海湖	qing hai hu	4993445
-鞍山	an shan	4993430
-韶关	shao guan	4993415
-韶山	shao shan	4993400
-颐和园	yi he yuan	4993385
-额济纳	e ji na	4993370
-香山	xiang shan	4993355
-香格里拉	xiang ge li la	4993340
-香港	xiang gang	4993325
-马鞍山	ma an shan	4993310
-驻马店	zhu ma dian	4993295
-高雄	gao xiong	4993280
-鸡西	ji xi	4993265
-鸣沙山	ming sha shan	4993250
-鹤壁	he bi	4993235
-鹤岗	he gang	4993220
-鹰潭	ying tan	4993205
-黄冈	huang gang	4993190
-黄山	huang shan	4993175
-黄帝陵	huang di ling	4993160
-黄果树瀑布	huang guo shu pu bu	4993145
-黄石	huang shi	4993130
-黄鹤楼	huang he lou	4993115
-黑河	hei he	4993100
-黑龙江	hei long jiang	4993085
-鼓浪屿	gu lang yu	4993070
-齐齐哈尔	qi qi ha er	4993055
-龙岩	long yan	4993040
-龙脊梯田	long ji ti tian	4993025
-龙虎山	long hu shan	4993010
-龙门石窟	long men shi ku	4992995
+三航	san hang	4999910
+三里屯	san li tun	4999895
+三门峡	san men xia	4999880
+上海	shang hai	4999865
+上饶	shang rao	4999850
+东方明珠	dong fang ming zhu	4999835
+东莞	dong guan	4999820
+东营	dong ying	4999805
+中卫	zhong wei	4999790
+中山	zhong shan	4999775
+临汾	lin fen	4999760
+临沂	lin yi	4999745
+临沧	lin cang	4999730
+临潼区	lin tong qu	4999715
+丹东	dan dong	4999700
+丽水	li shui	4999685
+丽江	li jiang	4999670
+丽江古城	li jiang gu cheng	4999655
+乌兰察布	wu lan cha bu	4999640
+乌海	wu hai	4999625
+乌镇	wu zhen	4999610
+乌鲁木齐	wu lu mu qi	4999595
+乐山	le shan	4999580
+乐山大佛	le shan da fu	4999565
+九华山	jiu hua shan	4999550
+九寨沟	jiu zhai gou	4999535
+九江	jiu jiang	4999520
+云冈石窟	yun gang shi ku	4999505
+云南	yun nan	4999490
+云台山	yun tai shan	4999475
+云浮	yun fu	4999460
+五台山	wu tai shan	4999445
+井冈山	jing gang shan	4999430
+亚龙湾	ya long wan	4999415
+京杭大运河	jing hang da yun he	4999400
+亳州	bo zhou	4999385
+什刹海	shi cha hai	4999370
+伊春	yi chun	4999355
+伊犁	yi li	4999340
+佛山	fo shan	4999325
+佳木斯	jia mu si	4999310
+保定	bao ding	4999295
+保山	bao shan	4999280
+信阳	xin yang	4999265
+儋州	dan zhou	4999250
+克拉玛依	ke la ma yi	4999235
+八达岭	ba da ling	4999220
+六安	lu an	4999205
+六盘水	liu pan shui	4999190
+兰州	lan zhou	4999175
+兵马俑	bing ma yong	4999160
+内江	nei jiang	4999145
+内蒙古	nei meng gu	4999130
+冈仁波齐	gang ren bo qi	4999115
+凤凰古城	feng huang gu cheng	4999100
+刘公岛	liu gong dao	4999085
+包头	bao tou	4999070
+北京	bei jing	4999055
+北戴河	bei dai he	4999040
+北海	bei hai	4999025
+北海公园	bei hai gong yuan	4999010
+十堰	shi yan	4998995
+千岛湖	qian dao hu	4998980
+华山	hua shan	4998965
+华清池	hua qing chi	4998950
+南京	nan jing	4998935
+南京路	nan jing lu	4998920
+南充	nan chong	4998905
+南宁	nan ning	4998890
+南平	nan ping	4998875
+南昌	nan chang	4998860
+南浔	nan xun	4998845
+南通	nan tong	4998830
+南锣鼓巷	nan luo gu xiang	4998815
+南阳	nan yang	4998800
+厦门	xia men	4998785
+友谊校区	you yi xiao qu	4998770
+双鸭山	shuang ya shan	4998755
+台东	tai dong	4998740
+台中	tai zhong	4998725
+台北	tai bei	4998710
+台南	tai nan	4998695
+台州	tai zhou	4998680
+台湾	tai wan	4998665
+合肥	he fei	4998650
+吉安	ji an	4998635
+吉林	ji lin	4998620
+吉林市	ji lin shi	4998605
+同里	tong li	4998590
+吐鲁番	tu lu fan	4998575
+吕梁	lv liang	4998560
+吴中区	wu zhong qu	4998545
+吴忠	wu zhong	4998530
+周口	zhou kou	4998515
+周庄	zhou zhuang	4998500
+呼伦贝尔	hu lun bei er	4998485
+呼和浩特	hu he hao te	4998470
+和田	he tian	4998455
+咸宁	xian ning	4998440
+咸阳	xian yang	4998425
+哈密	ha mi	4998410
+哈尔滨	ha er bin	4998395
+唐山	tang shan	4998380
+商丘	shang qiu	4998365
+商洛	shang luo	4998350
+喀什	ka shi	4998335
+喀什古城	ka shi gu cheng	4998320
+喀纳斯	ka na si	4998305
+嘉义	jia yi	4998290
+嘉兴	jia xing	4998275
+嘉峪关	jia yu guan	4998260
+四姑娘山	si gu niang shan	4998245
+四川	si chuan	4998230
+四平	si ping	4998215
+回民街	hui min jie	4998200
+固原	gu yuan	4998185
+圆明园	yuan ming yuan	4998170
+土楼	tu lou	4998155
+城墙	cheng qiang	4998140
+城隍庙	cheng huang miao	4998125
+基隆	ji long	4998110
+塔城	ta cheng	4998095
+壶口瀑布	hu kou pu bu	4998080
+外滩	wai tan	4998065
+大东海	da dong hai	4998050
+大同	da tong	4998035
+大唐不夜城	da tang bu ye cheng	4998020
+大唐芙蓉园	da tang fu rong yuan	4998005
+大庆	da qing	4997990
+大昭寺	da zhao si	4997975
+大理	da li	4997960
+大连	da lian	4997945
+大雁塔	da yan ta	4997930
+天坛	tian tan	4997915
+天安门	tian an men	4997900
+天山天池	tian shan tian chi	4997885
+天柱山	tian zhu shan	4997870
+天水	tian shui	4997855
+天津	tian jin	4997840
+天涯海角	tian ya hai jiao	4997825
+太原	tai yuan	4997810
+太湖	tai hu	4997795
+太白山	tai bai shan	4997780
+姑苏区	gu su qu	4997765
+威海	wei hai	4997750
+娄底	lou di	4997735
+婺源	wu yuan	4997720
+孝感	xiao gan	4997705
+宁夏	ning xia	4997690
+宁德	ning de	4997675
+宁波	ning bo	4997660
+安庆	an qing	4997645
+安康	an kang	4997630
+安徽	an hui	4997615
+安阳	an yang	4997600
+安顺	an shun	4997585
+宏村	hong cun	4997570
+定西	ding xi	4997555
+宜宾	yi bin	4997540
+宜昌	yi chang	4997525
+宜春	yi chun	4997510
+宝鸡	bao ji	4997495
+宣城	xuan cheng	4997480
+宿州	su zhou	4997465
+宿迁	su qian	4997450
+寒山寺	han shan si	4997435
+小寨	xiao zhai	4997420
+小雁塔	xiao yan ta	4997405
+少林寺	shao lin si	4997390
+山东	shan dong	4997375
+山南	shan nan	4997360
+山塘街	shan tang jie	4997345
+山海关	shan hai guan	4997330
+山西	shan xi	4997315
+岳阳	yue yang	4997300
+岳麓山	yue lu shan	4997285
+峨眉山	e mei shan	4997270
+崂山	lao shan	4997255
+崇左	chong zuo	4997240
+工业园区	gong ye yuan qu	4997225
+巴中	ba zhong	4997210
+巴彦淖尔	ba yan nao er	4997195
+布达拉宫	bu da la gong	4997180
+常州	chang zhou	4997165
+常德	chang de	4997150
+平凉	ping liang	4997135
+平江路	ping jiang lu	4997120
+平遥古城	ping yao gu cheng	4997105
+平顶山	ping ding shan	4997090
+广东	guang dong	4997075
+广元	guang yuan	4997060
+广安	guang an	4997045
+广州	guang zhou	4997030
+广西	guang xi	4997015
+庆阳	qing yang	4997000
+庐山	lu shan	4996985
+应县木塔	ying xian mu ta	4996970
+廊坊	lang fang	4996955
+延安	yan an	4996940
+开封	kai feng	4996925
+张家口	zhang jia kou	4996910
+张家界	zhang jia jie	4996895
+张掖	zhang ye	4996880
+张掖丹霞	zhang ye dan xia	4996865
+徐州	xu zhou	4996850
+德州	de zhou	4996835
+德阳	de yang	4996820
+忻州	xin zhou	4996805
+怀化	huai hua	4996790
+恩施	en shi	4996775
+恩施大峡谷	en shi da xia gu	4996760
+悬空寺	xuan kong si	4996745
+惠州	hui zhou	4996730
+慕田峪	mu tian yu	4996715
+成都	cheng du	4996700
+扬州	yang zhou	4996685
+承德	cheng de	4996670
+承德避暑山庄	cheng de bi shu shan zhuang	4996655
+抚州	fu zhou	4996640
+抚顺	fu shun	4996625
+拉萨	la sa	4996610
+拙政园	zhuo zheng yuan	4996595
+揭阳	jie yang	4996580
+攀枝花	pan zhi hua	4996565
+故宫	gu gong	4996550
+新乡	xin xiang	4996535
+新余	xin yu	4996520
+新北	xin bei	4996505
+新城区	xin cheng qu	4996490
+新疆	xin jiang	4996475
+新竹	xin zhu	4996460
+无锡	wu xi	4996445
+日喀则	ri ka ze	4996430
+日照	ri zhao	4996415
+昆明	kun ming	4996400
+昌吉	chang ji	4996385
+昌都	chang du	4996370
+明十三陵	ming shi san ling	4996355
+明城墙	ming cheng qiang	4996340
+昭通	zhao tong	4996325
+晋中	jin zhong	4996310
+晋城	jin cheng	4996295
+普洱	pu er	4996280
+普陀山	pu tuo shan	4996265
+景德镇	jing de zhen	4996250
+曲江新区	qu jiang xin qu	4996235
+曲阜	qu fu	4996220
+曲靖	qu jing	4996205
+曾厝垵	zeng cuo an	4996190
+月牙泉	yue ya quan	4996175
+朔州	shuo zhou	4996160
+朝阳	zhao yang	4996145
+木渎	mu du	4996130
+未央区	wei yang qu	4996115
+本溪	ben xi	4996100
+来宾	lai bin	4996085
+杭州	hang zhou	4996070
+松原	song yuan	4996055
+松花湖	song hua hu	4996040
+林芝	lin zhi	4996025
+枣庄	zao zhuang	4996010
+柳州	liu zhou	4995995
+株洲	zhu zhou	4995980
+桂林	gui lin	4995965
+桂林山水	gui lin shan shui	4995950
+桃园	tao yuan	4995935
+梅州	mei zhou	4995920
+梧州	wu zhou	4995905
+梵净山	fan jing shan	4995890
+榆林	yu lin	4995875
+橘子洲	ju zi zhou	4995860
+武夷山	wu yi shan	4995845
+武威	wu wei	4995830
+武当山	wu dang shan	4995815
+武汉	wu han	4995800
+毕节	bi jie	4995785
+永兴坊	yong xing fang	4995770
+永州	yong zhou	4995755
+汉中	han zhong	4995740
+汕头	shan tou	4995725
+汕尾	shan wei	4995710
+江苏	jiang su	4995695
+江西	jiang xi	4995680
+江门	jiang men	4995665
+池州	chi zhou	4995650
+沈阳	shen yang	4995635
+沧州	cang zhou	4995620
+沧浪亭	cang lang ting	4995605
+河北	he bei	4995590
+河南	he nan	4995575
+河池	he chi	4995560
+河源	he yuan	4995545
+泉州	quan zhou	4995530
+法门寺	fa men si	4995515
+泰安	tai an	4995500
+泰山	tai shan	4995485
+泰州	tai zhou	4995470
+泸州	lu zhou	4995455
+泸沽湖	lu gu hu	4995440
+洛阳	luo yang	4995425
+洱海	er hai	4995410
+济南	ji nan	4995395
+济宁	ji ning	4995380
+浐河	chan he	4995365
+浙江	zhe jiang	4995350
+海东	hai dong	4995335
+海南	hai nan	4995320
+海口	hai kou	4995305
+海螺沟	hai luo gou	4995290
+涠洲岛	wei zhou dao	4995275
+淄博	zi bo	4995260
+淮北	huai bei	4995245
+淮南	huai nan	4995230
+淮安	huai an	4995215
+深圳	shen zhen	4995200
+清远	qing yuan	4995185
+温州	wen zhou	4995170
+渭南	wei nan	4995155
+渭河	wei he	4995140
+湖北	hu bei	4995125
+湖南	hu nan	4995110
+湖州	hu zhou	4995095
+湘潭	xiang tan	4995080
+湛江	zhan jiang	4995065
+滁州	chu zhou	4995050
+滨州	bin zhou	4995035
+漓江	li jiang	4995020
+漠河	mo he	4995005
+漯河	luo he	4994990
+漳州	zhang zhou	4994975
+潍坊	wei fang	4994960
+潮州	chao zhou	4994945
+澎湖	peng hu	4994930
+澳门	ao men	4994915
+濮阳	pu yang	4994900
+灞桥区	ba qiao qu	4994885
+灞河	ba he	4994870
+火焰山	huo yan shan	4994855
+灵隐寺	ling yin si	4994840
+烟台	yan tai	4994825
+焦作	jiao zuo	4994810
+牡丹江	mu dan jiang	4994795
+独墅湖	du shu hu	4994780
+狮子林	shi zi lin	4994765
+玉林	yu lin	4994750
+玉溪	yu xi	4994735
+玉龙雪山	yu long xue shan	4994720
+王府井	wang fu jing	4994705
+环秀山庄	huan xiu shan zhuang	4994690
+珠海	zhu hai	4994675
+珠穆朗玛峰	zhu mu lang ma feng	4994660
+甘肃	gan su	4994645
+甪直	lu zhi	4994630
+留园	liu yuan	4994615
+白城	bai cheng	4994600
+白山	bai shan	4994585
+白银	bai yin	4994570
+百色	bai se	4994555
+益阳	yi yang	4994540
+盐城	yan cheng	4994525
+盘锦	pan jin	4994510
+相城区	xiang cheng qu	4994495
+眉山	mei shan	4994480
+石嘴山	shi zui shan	4994465
+石家庄	shi jia zhuang	4994450
+碑林区	bei lin qu	4994435
+碑林博物馆	bei lin bo wu guan	4994420
+神农架	shen nong jia	4994405
+福州	fu zhou	4994390
+福建	fu jian	4994375
+秦始皇陵	qin shi huang ling	4994360
+秦岭	qin ling	4994345
+秦皇岛	qin huang dao	4994330
+稻城亚丁	dao cheng ya ding	4994315
+纳木错	na mu cuo	4994300
+终南山	zhong nan shan	4994285
+绍兴	shao xing	4994270
+绥化	sui hua	4994255
+绵阳	mian yang	4994240
+网师园	wang shi yuan	4994225
+翱翔	ao xiang	4994210
+老君山	lao jun shan	4994195
+耦园	ou yuan	4994180
+聊城	liao cheng	4994165
+肇庆	zhao qing	4994150
+自贡	zi gong	4994135
+舟山	zhou shan	4994120
+航海学院	hang hai xue yuan	4994105
+航空航天航海	hang kong hang tian hang hai	4994090
+艺圃	yi pu	4994075
+芜湖	wu hu	4994060
+花莲	hua lian	4994045
+苏州	su zhou	4994030
+苏州博物馆	su zhou bo wu guan	4994015
+苏州大学	su zhou da xue	4994000
+茂名	mao ming	4993985
+茶卡盐湖	cha ka yan hu	4993970
+荆州	jing zhou	4993955
+荆门	jing men	4993940
+荔波	li bo	4993925
+莆田	pu tian	4993910
+莫高窟	mo gao ku	4993895
+莲湖区	lian hu qu	4993880
+菏泽	he ze	4993865
+萍乡	ping xiang	4993850
+营口	ying kou	4993835
+葫芦岛	hu lu dao	4993820
+蓬莱阁	peng lai ge	4993805
+虎丘	hu qiu	4993790
+蚌埠	beng bu	4993775
+蜈支洲岛	wu zhi zhou dao	4993760
+衡水	heng shui	4993745
+衡阳	heng yang	4993730
+衢州	qu zhou	4993715
+襄阳	xiang yang	4993700
+西北工业大学	xi bei gong ye da xue	4993685
+西双版纳	xi shuang ban na	4993670
+西塘	xi tang	4993655
+西宁	xi ning	4993640
+西安	xi an	4993625
+西安市	xi an shi	4993610
+西工大	xi gong da	4993595
+西湖	xi hu	4993580
+西藏	xi zang	4993565
+西递	xi di	4993550
+观前街	guan qian jie	4993535
+许昌	xu chang	4993520
+豫园	yu yuan	4993505
+贵州	gui zhou	4993490
+贵港	gui gang	4993475
+贵阳	gui yang	4993460
+贺州	he zhou	4993445
+资阳	zi yang	4993430
+赛里木湖	sai li mu hu	4993415
+赣州	gan zhou	4993400
+赤峰	chi feng	4993385
+辽宁	liao ning	4993370
+辽源	liao yuan	4993355
+辽阳	liao yang	4993340
+达州	da zhou	4993325
+运城	yun cheng	4993310
+连云港	lian yun gang	4993295
+迪士尼	di shi ni	4993280
+退思园	tui si yuan	4993265
+通化	tong hua	4993250
+通辽	tong liao	4993235
+遂宁	sui ning	4993220
+遵义	zun yi	4993205
+邢台	xing tai	4993190
+那拉提	na la ti	4993175
+那曲	na qu	4993160
+邯郸	han dan	4993145
+邵阳	shao yang	4993130
+郑州	zheng zhou	4993115
+郴州	chen zhou	4993100
+都江堰	du jiang yan	4993085
+鄂尔多斯	e er duo si	4993070
+鄂州	e zhou	4993055
+鄠邑区	hu yi qu	4993040
+酒泉	jiu quan	4993025
+重庆	chong qing	4993010
+金华	jin hua	4992995
+金昌	jin chang	4992980
+金鸡湖	jin ji hu	4992965
+钟楼	zhong lou	4992950
+钦州	qin zhou	4992935
+铁岭	tie ling	4992920
+铜仁	tong ren	4992905
+铜川	tong chuan	4992890
+铜陵	tong ling	4992875
+银川	yin chuan	4992860
+锦州	jin zhou	4992845
+镇江	zhen jiang	4992830
+镜泊湖	jing po hu	4992815
+长城	chang cheng	4992800
+长安区	chang an qu	4992785
+长安校区	chang an xiao qu	4992770
+长春	chang chun	4992755
+长沙	chang sha	4992740
+长治	chang zhi	4992725
+长白山	chang bai shan	4992710
+阜新	fu xin	4992695
+阜阳	fu yang	4992680
+防城港	fang cheng gang	4992665
+阳朔	yang shuo	4992650
+阳江	yang jiang	4992635
+阳泉	yang quan	4992620
+阿克苏	a ke su	4992605
+阿勒泰	a lei tai	4992590
+陆家嘴	lu jia zui	4992575
+陇南	long nan	4992560
+陕西	shan xi	4992545
+陕西历史博物馆	shan xi li shi bo wu guan	4992530
+随州	sui zhou	4992515
+雁塔区	yan ta qu	4992500
+雁荡山	yan dang shan	4992485
+雅安	ya an	4992470
+雍和宫	yong he gong	4992455
+青城山	qing cheng shan	4992440
+青岛	qing dao	4992425
+青海	qing hai	4992410
+青海湖	qing hai hu	4992395
+鞍山	an shan	4992380
+韶关	shao guan	4992365
+韶山	shao shan	4992350
+颐和园	yi he yuan	4992335
+额济纳	e ji na	4992320
+香山	xiang shan	4992305
+香格里拉	xiang ge li la	4992290
+香港	xiang gang	4992275
+马鞍山	ma an shan	4992260
+驻马店	zhu ma dian	4992245
+骊山	li shan	4992230
+高新区	gao xin qu	4992215
+高雄	gao xiong	4992200
+鸡西	ji xi	4992185
+鸣沙山	ming sha shan	4992170
+鹤壁	he bi	4992155
+鹤岗	he gang	4992140
+鹰潭	ying tan	4992125
+黄冈	huang gang	4992110
+黄山	huang shan	4992095
+黄帝陵	huang di ling	4992080
+黄果树瀑布	huang guo shu pu bu	4992065
+黄石	huang shi	4992050
+黄鹤楼	huang he lou	4992035
+黑河	hei he	4992020
+黑龙江	hei long jiang	4992005
+鼓楼	gu lou	4991990
+鼓浪屿	gu lang yu	4991975
+齐齐哈尔	qi qi ha er	4991960
+龙岩	long yan	4991945
+龙脊梯田	long ji ti tian	4991930
+龙虎山	long hu shan	4991915
+龙门石窟	long men shi ku	4991900
