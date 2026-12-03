@@ -1,0 +1,158 @@
+# 领域词库：design（tools/gen_terms.py 从 data/terms/design.tsv 生成，勿手改）
+# 词条数：146
+---
+name: term_design
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+三分法	san fen fa	5000000
+三脚架	san jiao jia	4999985
+不透明度	bu tou ming du	4999970
+中间调	zhong jian diao	4999955
+主体	zhu ti	4999940
+云台	yun tai	4999925
+位深	wei shen	4999910
+侧光	ce guang	4999895
+修复画笔	xiu fu hua bi	4999880
+像素	xiang su	4999865
+光圈	guang quan	4999850
+全画幅	quan hua fu	4999835
+关键帧	guan jian zhen	4999820
+内容识别	nei rong shi bie	4999805
+内阴影	nei yin ying	4999790
+出血线	chu xie xian	4999775
+分辨率	fen bian lv	4999760
+前景	qian jing	4999745
+剪辑	jian ji	4999730
+包围曝光	bao wei bao guang	4999715
+升格	sheng ge	4999700
+半画幅	ban hua fu	4999685
+卡点	ka dian	4999670
+印刷	yin shua	4999655
+原图	yuan tu	4999640
+反光板	fan guang ban	4999625
+发光	fa guang	4999610
+变焦	bian jiao	4999595
+合成	he cheng	4999580
+图层	tu ceng	4999565
+图层样式	tu ceng yang shi	4999550
+堆栈	dui zhan	4999535
+填充	tian chong	4999520
+字体	zi ti	4999505
+字幕	zi mu	4999490
+字幕组	zi mu zu	4999475
+完播率	wan bo lv	4999460
+定焦	ding jiao	4999445
+对比度	dui bi du	4999430
+导出	dao chu	4999415
+封帧	feng zhen	4999400
+封面	feng mian	4999385
+帧率	zhen lv	4999370
+广角	guang jiao	4999355
+延时摄影	yan shi she ying	4999340
+微距	wei ju	4999325
+快剪	kuai jian	4999310
+快门	kuai men	4999295
+感光元件	gan guang yuan jian	4999280
+感光度	gan guang du	4999265
+慢动作	man dong zuo	4999250
+慢门	man men	4999235
+投影	tou ying	4999220
+抠像	kou xiang	4999205
+抠图	kou tu	4999190
+排版	pai ban	4999175
+推拉摇移	tui la yao yi	4999160
+描边	miao bian	4999145
+播放量	bo fang liang	4999130
+文案	wen an	4999115
+无损	wu sun	4999100
+时间线	shi jian xian	4999085
+明度	ming du	4999070
+景深	jing shen	4999055
+智能对象	zhi neng dui xiang	4999040
+曝光	bao guang	4999025
+曝光补偿	bao guang bu chang	4999010
+曲线	qu xian	4998995
+有损	you sun	4998980
+机身	ji shen	4998965
+构图	gou tu	4998950
+柔光	rou guang	4998935
+栅格	zha ge	4998920
+档位	dang wei	4998905
+模糊	mo hu	4998890
+横屏	heng ping	4998875
+污点修复	wu dian xiu fu	4998860
+测光	ce guang	4998845
+液化	ye hua	4998830
+混合模式	hun he mo shi	4998815
+混音	hun yin	4998800
+清晰度	qing xi du	4998785
+渐变	jian bian	4998770
+渲染	xuan ran	4998755
+滤镜	lv jing	4998740
+点测光	dian ce guang	4998725
+焦距	jiao ju	4998710
+爆款	bao kuan	4998695
+片头	pian tou	4998680
+片尾	pian wei	4998665
+画布	hua bu	4998650
+画幅	hua fu	4998635
+画幅比例	hua fu bi li	4998620
+画笔	hua bi	4998605
+瘦脸	shou lian	4998590
+白平衡	bai ping heng	4998575
+直方图	zhi fang tu	4998560
+矢量	shi liang	4998545
+码率	ma lv	4998530
+硬光	ying guang	4998515
+磨皮	mo pi	4998500
+稳定器	wen ding qi	4998485
+竖屏	shu ping	4998470
+笔刷	bi shua	4998455
+素材	su cai	4998440
+素材库	su cai ku	4998425
+绿幕	lv mu	4998410
+美颜	mei yan	4998395
+背景	bei jing	4998380
+脚本	jiao ben	4998365
+航拍	hang pai	4998350
+色域	se yu	4998335
+色彩空间	se cai kong jian	4998320
+色温	se wen	4998305
+色相	se xiang	4998290
+色调	se diao	4998275
+色阶	se jie	4998260
+蒙版	meng ban	4998245
+调色	tiao se	4998230
+跟拍	gen pai	4998215
+路径	lu jing	4998200
+轨道	gui dao	4998185
+转场	zhuan chang	4998170
+运镜	yun jing	4998155
+逆光	ni guang	4998140
+选区	xuan qu	4998125
+选题	xuan ti	4998110
+通道	tong dao	4998095
+配音	pei yin	4998080
+钢笔	gang bi	4998065
+锐化	rui hua	4998050
+锐度	rui du	4998035
+镜头	jing tou	4998020
+长焦	chang jiao	4998005
+闪光灯	shan guang deng	4997990
+阴影	yin ying	4997975
+降噪	jiang zao	4997960
+降格	jiang ge	4997945
+音效	yin xiao	4997930
+顺光	shun guang	4997915
+预设	yu she	4997900
+颗粒	ke li	4997885
+风格化	feng ge hua	4997870
+饱和度	bao he du	4997855
+高光	gao guang	4997840
+黄金分割	huang jin fen ge	4997825

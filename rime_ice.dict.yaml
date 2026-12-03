@@ -10,6 +10,15 @@ import_tables:
   # 自有词库放最上面：同码时最上面的权重生效
   - cn_dicts/hot      # 每日热词（GitHub Actions 每天更新）
   - cn_dicts/meme     # 网络梗与流行语（data/memes.tsv 生成）
+  - cn_dicts/term_ship    # 船舶原理/结构/设计/建造/轮机
+  - cn_dicts/term_ocean   # 海洋工程、水下航行器、水声
+  - cn_dicts/term_math    # 工程数学与力学
+  - cn_dicts/term_tech    # 编程、服务器、网络
+  - cn_dicts/term_design  # 修图、摄影、剪辑
+  - cn_dicts/term_acg     # 番剧、二次元、游戏
+  - cn_dicts/term_place   # 西安、苏州园林、学校
+  - cn_dicts/term_paper   # 论文与学位写作
+  - cn_dicts/term_life    # 校园、职场、公文、生活
   - cn_dicts/8105     # 字表
   # - cn_dicts/41448  # 大字表（按需启用）（启用时和 8105 同时启用并放在 8105 下面）
   - cn_dicts/base     # 基础词库

@@ -9,6 +9,7 @@
 | `cn_dicts/base` `ext` `tencent` `8105` `others` | 约 187 万 | 雾凇拼音全量，和紫毫内置方案同源同量级（含腾讯词向量 98 万条） |
 | `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
 | `cn_dicts/hot.dict.yaml` | 每日 10–40 | 微博 / 百度 / 头条 / 抖音 / B站 热榜清洗后当天热词，保留 30 天滚动 |
+| `cn_dicts/term_*.dict.yaml` | 1314 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、地名 73、论文写作 54、校园职场生活 183 |
 
 方案只有一个：**雾凇拼音 · 小鹤双拼**（26 键全键盘）。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快。
 
@@ -36,9 +37,10 @@
 `.github/workflows/daily-hot.yml` 每天北京时间 06:10 跑一次：
 
 1. `tools/gen_meme.py`：`data/memes.tsv` → `cn_dicts/meme.dict.yaml`（幂等，没改清单就不会产生 diff）。
-2. `tools/gen_hot.py`：抓 5 个热榜 → 清洗 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
-3. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，出错就不提交。
-4. 有变化才 commit + push；没变化就留空，手机上也不会白重部署一次。
+2. `tools/gen_terms.py`：`data/terms/*.tsv` → `cn_dicts/term_*.dict.yaml`（同上，幂等）。
+3. `tools/gen_hot.py`：抓 5 个热榜 → 清洗 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
+4. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，出错就不提交。
+5. 有变化才 commit + push；没变化就留空，手机上也不会白重部署一次。
 
 热词权重固定按名次给（名次越前权重越高，6,000,000–9,500,000），同一个词的权重不随天数变化，避免每天整表重排。
 
@@ -49,6 +51,8 @@
 ## 加词 / 改词
 
 **加梗**：编辑 `data/memes.tsv`（每行 `词<TAB>分类`，只收纯汉字，2–12 字），然后本地 `python tools/gen_meme.py`，或等第二天定时任务，也可以在 Actions 里手动 Run 一次。
+
+**加领域词**：编辑 `data/terms/<文件>.tsv`（同样 `词<TAB>分类`），跑 `python tools/gen_terms.py`。已在主词库里权重 ≥ 500 万的词会自动跳过，避免把常用词排序压下去；术语权重压在 500–300 万区间。删掉某一类就是删掉 `data/terms/` 里对应文件，再在 `rime_ice.dict.yaml` 的 `import_tables` 里注释掉那一行。
 
 **改拼音**：`pypinyin` 对多音字偶有偏差，在 `data/pinyin_overrides.tsv` 里写 `词<TAB>全拼音节` 覆盖。
 
@@ -61,8 +65,9 @@
 ## 本地构建
 
 ```bash
-pip install pypinyin==0.55.0
+pip install -r requirements.txt
 python tools/gen_meme.py      # 生成梗词库
+python tools/gen_terms.py     # 生成领域词库
 python tools/gen_hot.py       # 抓热搜、生成热词库（需要能访问外网）
 python tools/check_dicts.py   # 自检，0 个错误才算过
 ```

@@ -31,8 +31,10 @@ jobs:
       - name: 安装依赖
         run: pip install -r requirements.txt
 
-      - name: 重建梗词库
-        run: python tools/gen_meme.py
+      - name: 重建梗词库与领域词库
+        run: |
+          python tools/gen_meme.py
+          python tools/gen_terms.py
 
       - name: 抓热榜并重建热词库
         run: python tools/gen_hot.py

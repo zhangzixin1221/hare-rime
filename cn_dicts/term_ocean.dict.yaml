@@ -1,0 +1,169 @@
+# 领域词库：ocean（tools/gen_terms.py 从 data/terms/ocean.tsv 生成，勿手改）
+# 词条数：157
+---
+name: term_ocean
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+上浮	shang fu	5000000
+下潜	xia qian	4999985
+主动声呐	zhu dong sheng na	4999970
+仿生推进	fang sheng tui jin	4999955
+侧扫声呐	ce sao sheng na	4999940
+信号处理	xin hao chu li	4999925
+信噪比	xin zao bi	4999910
+内波	nei bo	4999895
+冰载荷	bing zai he	4999880
+冲刷	chong shua	4999865
+动态电缆	dong tai dian lan	4999850
+匹配滤波	pi pei lv bo	4999835
+半潜式平台	ban qian shi ping tai	4999820
+单桩基础	dan zhuang ji chu	4999805
+单点系泊	dan dian ji bo	4999790
+单立柱平台	dan li zhu ping tai	4999775
+卫星通信	wei xing tong xin	4999760
+可燃冰	ke ran bing	4999745
+吸声	xi sheng	4999730
+周期	zhou qi	4999715
+喷水推进	pen shui tui jin	4999700
+回收	hui shou	4999685
+固定式平台	gu ding shi ping tai	4999670
+地质勘察	di zhi kan cha	4999655
+地震载荷	di zhen zai he	4999640
+基阵	ji zhen	4999625
+声传播	sheng chuan bo	4999610
+声吸收	sheng xi shou	4999595
+声呐	sheng na	4999580
+声学定位	sheng xue ding wei	4999565
+声散射	sheng san she	4999550
+声线	sheng xian	4999535
+声速剖面	sheng su pou mian	4999520
+声隐身	sheng yin shen	4999505
+多普勒测速	duo pu lei ce su	4999490
+多波束测深	duo bo shu ce shen	4999475
+天然气水合物	tian ran qi shui he wu	4999460
+姿态控制	zi tai kong zhi	4999445
+定深航行	ding shen hang xing	4999430
+对转桨	dui zhuan jiang	4999415
+导管架平台	dao guan jia ping tai	4999400
+导管桨	dao guan jiang	4999385
+小波变换	xiao bo bian huan	4999370
+布放回收	bu fang hui shou	4999355
+应答器	ying da qi	4999340
+张力腿平台	zhang li tui ping tai	4999325
+惯性导航	guan xing dao hang	4999310
+扑翼	pu yi	4999295
+拖曳试验	tuo ye shi yan	4999280
+换能器	huan neng qi	4999265
+推进器	tui jin qi	4999250
+操纵面	cao zong mian	4999235
+无人潜航器	wu ren qian hang qi	4999220
+时频分析	shi pin fen xi	4999205
+有效波高	you xiao bo gao	4999190
+柔性尾鳍	rou xing wei qi	4999175
+检测概率	jian ce gai lv	4999160
+水下滑翔机	shui xia hua xiang ji	4999145
+水下生产系统	shui xia sheng chan xi tong	4999130
+水下目标	shui xia mu biao	4999115
+水下管汇	shui xia guan hui	4999100
+水下航行器	shui xia hang xing qi	4999085
+水下采油树	shui xia cai you shu	4999070
+水听器	shui ting qi	4999055
+水声学	shui sheng xue	4999040
+水声通信	shui sheng tong xin	4999025
+水池试验	shui chi shi yan	4999010
+波束形成	bo shu xing cheng	4998995
+波浪能	bo lang neng	4998980
+波浪谱	bo lang pu	4998965
+波陡	bo dou	4998950
+泥沙	ni sha	4998935
+泵喷推进	beng pen tui jin	4998920
+流载荷	liu zai he	4998905
+浅地层剖面	qian di ceng pou mian	4998890
+浮式基础	fu shi ji chu	4998875
+浮式生产储卸油装置	fu shi sheng chan chu xie you zhuang zhi	4998860
+浮标	fu biao	4998845
+海上光伏	hai shang guang fu	4998830
+海上安装	hai shang an zhuang	4998815
+海上油气	hai shang you qi	4998800
+海上风电	hai shang feng dian	4998785
+海啸	hai xiao	4998770
+海床	hai chuang	4998755
+海底地形	hai di di xing	4998740
+海底管道	hai di guan dao	4998725
+海底观测网	hai di guan ce wang	4998710
+海水淡化	hai shui dan hua	4998695
+海水温度	hai shui wen du	4998680
+海洋噪声	hai yang zao sheng	4998665
+海洋平台	hai yang ping tai	4998650
+海洋水深	hai yang shui shen	4998635
+海洋牧场	hai yang mu chang	4998620
+海洋环境	hai yang huan jing	4998605
+海洋环境载荷	hai yang huan jing zai he	4998590
+海洋观测	hai yang guan ce	4998575
+海洋调查船	hai yang diao cha chuan	4998560
+海洋资源	hai yang zi yuan	4998545
+海流	hai liu	4998530
+海浪	hai lang	4998515
+海试	hai shi	4998500
+消声瓦	xiao sheng wa	4998485
+涌浪	yong lang	4998470
+深度控制	shen du kong zhi	4998455
+深水	shen shui	4998440
+深海养殖	shen hai yang zhi	4998425
+深海采矿	shen hai cai kuang	4998410
+混响	hun xiang	4998395
+滑翔机	hua xiang ji	4998380
+滤波器	lv bo qi	4998365
+潜器	qian qi	4998350
+潜标	qian biao	4998335
+潜深	qian shen	4998320
+潮位	chao wei	4998305
+潮汐	chao xi	4998290
+潮汐能	chao xi neng	4998275
+潮流	chao liu	4998260
+热动力	re dong li	4998245
+燃料电池	ran liao dian chi	4998230
+盐度	yan du	4998215
+目标强度	mu biao qiang du	4998200
+目标识别	mu biao shi bie	4998185
+相关检测	xiang guan jian ce	4998170
+立管	li guan	4998155
+系泊系统	ji bo xi tong	4998140
+组合导航	zu he dao hang	4998125
+续航力	xu hang li	4998110
+网箱	wang xiang	4998095
+耐压壳	nai ya ke	4998080
+耐压结构	nai ya jie gou	4998065
+能源系统	neng yuan xi tong	4998050
+脐带缆	qi dai lan	4998035
+自主水下航行器	zi zhu shui xia hang xing qi	4998020
+自升式平台	zi sheng shi ping tai	4998005
+自航器	zi hang qi	4997990
+航向控制	hang xiang kong zhi	4997975
+舵翼	duo yi	4997960
+蓄电池	xu dian chi	4997945
+虚警概率	xu jing gai lv	4997930
+被动声呐	bei dong sheng na	4997915
+超深水	chao shen shui	4997900
+载人潜水器	zai ren qian shui qi	4997885
+边际油田	bian ji you tian	4997870
+通信	tong xin	4997855
+遥控水下机器人	yao kong shui xia ji qi ren	4997840
+重力式平台	zhong li shi ping tai	4997825
+铺管船	pu guan chuan	4997810
+锚泊	mao bo	4997795
+锚链	mao lian	4997780
+隔声	ge sheng	4997765
+隔水管	ge shui guan	4997750
+频谱分析	pin pu fen xi	4997735
+风暴潮	feng bao chao	4997720
+风机基础	feng ji ji chu	4997705
+风浪	feng lang	4997690
+风载荷	feng zai he	4997675
+鱼雷	yu lei	4997660

@@ -1,0 +1,195 @@
+# 领域词库：math（tools/gen_terms.py 从 data/terms/math.tsv 生成，勿手改）
+# 词条数：183
+---
+name: term_math
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+不定积分	bu ding ji fen	5000000
+中心极限定理	zhong xin ji xian ding li	4999985
+主应力	zhu ying li	4999970
+二次型	er ci xing	4999955
+二项分布	er xiang fen bu	4999940
+交变应力	jiao bian ying li	4999925
+传热学	chuan re xue	4999910
+伯努利方程	bo nu li fang cheng	4999895
+位移法	wei yi fa	4999880
+假设检验	jia she jian yan	4999865
+偏导数	pian dao shu	4999850
+偏微分方程	pian wei fen fang cheng	4999835
+傅里叶变换	fu li ye bian huan	4999820
+傅里叶级数	fu li ye ji shu	4999805
+全微分	quan wei fen	4999790
+共振	gong zhen	4999775
+兴波阻力	xing bo zu li	4999760
+冲击载荷	chong ji zai he	4999745
+分布函数	fen bu han shu	4999730
+切变模量	qie bian mo liang	4999715
+切应力	qie ying li	4999700
+刚体	gang ti	4999685
+刚架	gang jia	4999670
+初值问题	chu zhi wen ti	4999655
+剪切	jian qie	4999640
+剪力	jian li	4999625
+力法	li fa	4999610
+动力学	dong li xue	4999595
+动能定理	dong neng ding li	4999580
+动量定理	dong liang ding li	4999565
+动量方程	dong liang fang cheng	4999550
+动量矩定理	dong liang ju ding li	4999535
+升力	sheng li	4999520
+协方差	xie fang cha	4999505
+压差阻力	ya cha zu li	4999490
+压强	ya qiang	4999475
+压杆稳定	ya gan wen ding	4999460
+压缩	ya suo	4999445
+参数估计	can shu gu ji	4999430
+受迫振动	shou po zhen dong	4999415
+可导	ke dao	4999400
+向量空间	xiang liang kong jian	4999385
+回归分析	hui gui fen xi	4999370
+固有频率	gu you pin lv	4999355
+复变函数	fu bian han shu	4999340
+复积分	fu ji fen	4999325
+大数定律	da shu ding lv	4999310
+奇点	qi dian	4999295
+孤立奇点	gu li qi dian	4999280
+定积分	ding ji fen	4999265
+密度	mi du	4999250
+对流换热	dui liu huan re	4999235
+导数	dao shu	4999220
+导热	dao re	4999205
+层流	ceng liu	4999190
+常微分方程	chang wei fen fang cheng	4999175
+幂级数	mi ji shu	4999160
+应力	ying li	4999145
+应力状态	ying li zhuang tai	4999130
+应力集中系数	ying li ji zhong xi shu	4999115
+应变	ying bian	4999100
+应变能	ying bian neng	4999085
+弗劳德数	fu lao de shu	4999070
+弯曲	wan qu	4999055
+弯矩	wan ju	4999040
+弹性模量	tan xing mo liang	4999025
+强度理论	qiang du li lun	4999010
+影响线	ying xiang xian	4998995
+微分	wei fen	4998980
+悬臂梁	xuan bi liang	4998965
+扭转	niu zhuan	4998950
+拉伸	la shen	4998935
+拉普拉斯变换	la pu la si bian huan	4998920
+拉格朗日方程	la ge lang ri fang cheng	4998905
+拟合	ni he	4998890
+挠曲线	nao qu xian	4998875
+振动	zhen dong	4998860
+插值	cha zhi	4998845
+摩擦阻力	mo ca zu li	4998830
+收敛半径	shou lian ban jing	4998815
+散度	san du	4998800
+数值计算	shu zhi ji suan	4998785
+斯托克斯公式	si tuo ke si gong shi	4998770
+方向导数	fang xiang dao shu	4998755
+方差	fang cha	4998740
+方差分析	fang cha fen xi	4998725
+旋度	xuan du	4998710
+曲线积分	qu xian ji fen	4998695
+曲面积分	qu mian ji fen	4998680
+最小二乘法	zui xiao er cheng fa	4998665
+期望	qi wang	4998650
+本性奇点	ben xing qi dian	4998635
+材料力学	cai liao li xue	4998620
+极点	ji dian	4998605
+极限	ji xian	4998590
+柯西积分公式	ke xi ji fen gong shi	4998575
+柯西黎曼方程	ke xi li man fang cheng	4998560
+格林公式	ge lin gong shi	4998545
+桁架	heng jia	4998530
+梯度	ti du	4998515
+概率	gai lv	4998500
+概率密度	gai lv mi du	4998485
+欧拉方程	ou la fang cheng	4998470
+正定	zheng ding	4998455
+正应力	zheng ying li	4998440
+正态分布	zheng tai fen bu	4998425
+水动力	shui dong li	4998410
+水动力系数	shui dong li xi shu	4998395
+水洞	shui dong	4998380
+泊松分布	po song fen bu	4998365
+泊松比	po song bi	4998350
+泰勒级数	tai lei ji shu	4998335
+洛朗级数	luo lang ji shu	4998320
+流体	liu ti	4998305
+流体力学	liu ti li xue	4998290
+流固耦合	liu gu ou he	4998275
+浮力	fu li	4998260
+涡街	wo jie	4998245
+湍流	tuan liu	4998230
+湍流模型	tuan liu mo xing	4998215
+热力学	re li xue	4998200
+热效率	re xiao lv	4998185
+热阻	re zu	4998170
+牛顿流体	niu dun liu ti	4998155
+特征值	te zheng zhi	4998140
+特征向量	te zheng xiang liang	4998125
+特征方程	te zheng fang cheng	4998110
+理论力学	li lun li xue	4998095
+留数	liu shu	4998080
+留数定理	liu shu ding li	4998065
+相似准则	xiang si zhun ze	4998050
+相似对角化	xiang si dui jiao hua	4998035
+相关系数	xiang guan xi shu	4998020
+矩阵	ju zhen	4998005
+积分	ji fen	4997990
+简支梁	jian zhi liang	4997975
+约束	yue shu	4997960
+级数	ji shu	4997945
+纳维斯托克斯方程	na wei si tuo ke si fang cheng	4997930
+线性变换	xian xing bian huan	4997915
+线性方程组	xian xing fang cheng zu	4997900
+组合变形	zu he bian xing	4997885
+细长杆	xi chang gan	4997870
+结构力学	jie gou li xue	4997855
+网格	wang ge	4997840
+置信区间	zhi xin qu jian	4997825
+胡克定律	hu ke ding lv	4997810
+能量方程	neng liang fang cheng	4997795
+自由度	zi you du	4997780
+自由振动	zi you zhen dong	4997765
+蒙特卡洛	meng te ka luo	4997750
+虚位移原理	xu wei yi yuan li	4997735
+行列式	hang lie shi	4997720
+解析函数	jie xi han shu	4997705
+计算流体力学	ji suan liu ti li xue	4997690
+误差分析	wu cha fen xi	4997675
+诱导阻力	you dao zu li	4997660
+超静定结构	chao jing ding jie gou	4997645
+轴力	zhou li	4997630
+辐射换热	fu she huan re	4997615
+边值问题	bian zhi wen ti	4997600
+边界层	bian jie ceng	4997585
+边界层分离	bian jie ceng fen li	4997570
+达朗贝尔原理	da lang bei er yuan li	4997555
+运动学	yun dong xue	4997540
+连续	lian xu	4997525
+连续方程	lian xu fang cheng	4997510
+迭代法	die dai fa	4997495
+逆矩阵	ni ju zhen	4997480
+重积分	zhong ji fen	4997465
+量纲分析	liang gang fen xi	4997450
+阻力	zu li	4997435
+阻尼	zu ni	4997420
+随机变量	sui ji bian liang	4997405
+雷诺数	lei nuo shu	4997390
+静力学	jing li xue	4997375
+静定结构	jing ding jie gou	4997360
+静水压强	jing shui ya qiang	4997345
+风洞	feng dong	4997330
+马赫数	ma he shu	4997315
+高斯公式	gao si gong shi	4997300
+麦克劳林级数	mai ke lao lin ji shu	4997285
+黏性	nian xing	4997270

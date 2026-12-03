@@ -1,0 +1,271 @@
+# 领域词库：ship（tools/gen_terms.py 从 data/terms/ship.tsv 生成，勿手改）
+# 词条数：259
+---
+name: term_ship
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+三体船	san ti chuan	5000000
+上层建筑	shang ceng jian zhu	4999985
+上浪	shang lang	4999970
+下水	xia shui	4999955
+中和轴	zhong he zhou	4999940
+中横剖面系数	zhong heng pou mian xi shu	4999925
+中速机	zhong su ji	4999910
+中间轴	zhong jian zhou	4999895
+主尺度	zhu chi du	4999880
+主机	zhu ji	4999865
+主机选型	zhu ji xuan xing	4999850
+交船	jiao chuan	4999835
+伴流	ban liu	4999820
+低速机	di su ji	4999805
+余热回收	yu re hui shou	4999790
+侧斜	ce xie	4999775
+入级	ru ji	4999760
+入级检验	ru ji jian yan	4999745
+内底板	nei di ban	4999730
+内装	nei zhuang	4999715
+冷却系统	leng que xi tong	4999700
+净吨位	jing dun wei	4999685
+减振降噪	jian zhen jiang zao	4999670
+减速器	jian su qi	4999655
+分段吊装	fen duan diao zhuang	4999640
+分段建造	fen duan jian zao	4999625
+分舱	fen cang	4999610
+切割	qie ge	4999595
+初稳性	chu wen xing	4999580
+剖面模数	pou mian mo shu	4999565
+剪力图	jian li tu	4999550
+功率估算	gong lv gu suan	4999535
+加筋板	jia jin ban	4999520
+动力装置	dong li zhuang zhi	4999505
+化学品船	hua xue pin chuan	4999490
+半潜船	ban qian chuan	4999475
+压缩机	ya suo ji	4999460
+压载水管理公约	ya zai shui guan li gong yue	4999445
+压载水系统	ya zai shui xi tong	4999430
+双体船	shuang ti chuan	4999415
+双层底	shuang ceng di	4999400
+变形控制	bian xing kong zhi	4999385
+号料	hao liao	4999370
+吃水	chi shui	4999355
+吨位计算	dun wei ji suan	4999340
+回转直径	hui zhuan zhi jing	4999325
+国际海事组织	guo ji hai shi zu zhi	4999310
+垂线间长	chui xian jian chang	4999295
+垂荡	chui dang	4999280
+型宽	xing kuan	4999265
+型深	xing shen	4999250
+型线图	xing xian tu	4999235
+复原力矩	fu yuan li ju	4999220
+外板	wai ban	4999205
+大倾角稳性	da qing jiao wen xing	4999190
+失速	shi su	4999175
+客滚船	ke gun chuan	4999160
+密封装置	mi feng zhuang zhi	4999145
+密性试验	mi xing shi yan	4999130
+射线检测	she xian jian ce	4999115
+小水线面双体船	xiao shui xian mian shuang ti chuan	4999100
+尾柱	wei zhu	4999085
+尾轴	wei zhou	4999070
+局部强度	ju bu qiang du	4999055
+屈曲	qu qu	4999040
+屈服强度	qu fu qiang du	4999025
+工程船	gong cheng chuan	4999010
+布置图	bu zhi tu	4998995
+帆船	fan chuan	4998980
+干舷	gan xian	4998965
+干舷计算	gan xian ji suan	4998950
+干船坞	gan chuan wu	4998935
+平板龙骨	ping ban long gu	4998920
+应力集中	ying li ji zhong	4998905
+弯矩图	wan ju tu	4998890
+循环水槽	xun huan shui cao	4998875
+快速性	kuai su xing	4998860
+总吨位	zong dun wei	4998845
+总布置	zong bu zhi	4998830
+总段建造	zong duan jian zao	4998815
+总纵强度	zong zong qiang du	4998800
+惯性矩	guan xing ju	4998785
+成型	cheng xing	4998770
+扶正力矩	fu zheng li ju	4998755
+抗沉性	kang chen xing	4998740
+拆船	chai chuan	4998725
+拖曳水池	tuo ye shui chi	4998710
+拖轮	tuo lun	4998695
+挠度	nao du	4998680
+振动噪声	zhen dong zao sheng	4998665
+排气系统	pai qi xi tong	4998650
+排水量	pai shui liang	4998635
+排水量估算	pai shui liang gu suan	4998620
+推力减额	tui li jian e	4998605
+推力轴承	tui li zhou cheng	4998590
+推进效率	tui jin xiao lv	4998575
+推进电机	tui jin dian ji	4998560
+操纵性	cao zong xing	4998545
+改装船	gai zhuang chuan	4998530
+放样	fang yang	4998515
+救生设备	jiu sheng she bei	4998500
+散货船	san huo chuan	4998485
+断裂力学	duan lie li xue	4998470
+新造船	xin zao chuan	4998455
+方形系数	fang xing xi shu	4998440
+无人值守机舱	wu ren zhi shou ji cang	4998425
+无损检测	wu sun jian ce	4998410
+有限元	you xian yuan	4998395
+机舱布置	ji cang bu zhi	4998380
+机舱监控	ji cang jian kong	4998365
+板格屈曲	ban ge qu qu	4998350
+极限强度	ji xian qiang du	4998335
+柴油机	chai you ji	4998320
+核动力	he dong li	4998305
+桨叶	jiang ye	4998290
+桨毂	jiang gu	4998275
+检验	jian yan	4998260
+棱形系数	leng xing xi shu	4998245
+横倾	heng qing	4998230
+横向强度	heng xiang qiang du	4998215
+横摇	heng yao	4998200
+横梁	heng liang	4998185
+横荡	heng dang	4998170
+残余应力	can yu ying li	4998155
+母型船	mu xing chuan	4998140
+气垫船	qi dian chuan	4998125
+水线长	shui xian chang	4998110
+水线面系数	shui xian mian xi shu	4998095
+水翼艇	shui yi ting	4998080
+汽轮机	qi lun ji	4998065
+油船	you chuan	4998050
+法定检验	fa ding jian yan	4998035
+波浪增阻	bo lang zeng zu	4998020
+波浪弯矩	bo lang wan ju	4998005
+浮性	fu xing	4997990
+浮船坞	fu chuan wu	4997975
+海上人命安全公约	hai shang ren ming an quan gong yue	4997960
+涂层	tu ceng	4997945
+涂装	tu zhuang	4997930
+消防设备	xiao fang she bei	4997915
+液化天然气船	ye hua tian ran qi chuan	4997900
+液化石油气船	ye hua shi you qi chuan	4997885
+渔船	yu chuan	4997870
+港口国监督	gang kou guo jian du	4997855
+游艇	you ting	4997840
+滑油系统	hua you xi tong	4997825
+滑道	hua dao	4997810
+热交换器	re jiao huan qi	4997795
+焊接变形	han jie bian xing	4997780
+焊接工艺	han jie gong yi	4997765
+焊接结构	han jie jie gou	4997750
+焊接顺序	han jie shun xu	4997735
+焊缝	han feng	4997720
+燃气轮机	ran qi lun ji	4997705
+燃油系统	ran you xi tong	4997690
+班轮	ban lun	4997675
+甲板	jia ban	4997660
+甲板室	jia ban shi	4997645
+电力推进	dian li tui jin	4997630
+电缆	dian lan	4997615
+疲劳	pi lao	4997600
+疲劳寿命	pi lao shou ming	4997585
+疲劳裂纹	pi lao lie wen	4997570
+盘面比	pan mian bi	4997555
+砰击	peng ji	4997540
+破冰船	po bing chuan	4997525
+破舱稳性	po cang wen xing	4997510
+离合器	li he qi	4997495
+科考船	ke kao chuan	4997480
+稳性	wen xing	4997465
+稳性校核	wen xing jiao he	4997450
+稳性高	wen xing gao	4997435
+空化	kong hua	4997420
+空泡	kong pao	4997405
+空泡水筒	kong pao shui tong	4997390
+空蚀	kong shi	4997375
+空调系统	kong tiao xi tong	4997360
+管系	guan xi	4997345
+精度控制	jing du kong zhi	4997330
+系泊设备	ji bo she bei	4997315
+系泊试验	ji bo shi yan	4997300
+纵倾	zong qing	4997285
+纵摇	zong yao	4997270
+纵荡	zong dang	4997255
+纵骨	zong gu	4997240
+结构优化	jie gou you hua	4997225
+结构可靠性	jie gou ke kao xing	4997210
+耐波性	nai bo xing	4997195
+耐波性水池	nai bo xing shui chi	4997180
+联轴器	lian zhou qi	4997165
+肋板	lei ban	4997150
+肋骨	lei gu	4997135
+胎架	tai jia	4997120
+腐蚀	fu shi	4997105
+腐蚀防护	fu shi fang hu	4997090
+航向稳定性	hang xiang wen ding xing	4997075
+航行试验	hang xing shi yan	4997060
+航运	hang yun	4997045
+舱口围板	cang kou wei ban	4997030
+舱壁	cang bi	4997015
+舱室布置	cang shi bu zhi	4997000
+舱容	cang rong	4996985
+舱底水系统	cang di shui xi tong	4996970
+舵机	duo ji	4996955
+舵设计	duo she ji	4996940
+舷侧	xian ce	4996925
+舷顶列板	xian ding lie ban	4996910
+船体建造	chuan ti jian zao	4996895
+船体强度	chuan ti qiang du	4996880
+船体结构	chuan ti jie gou	4996865
+船厂	chuan chang	4996850
+船台	chuan tai	4996835
+船坞	chuan wu	4996820
+船型	chuan xing	4996805
+船旗国	chuan qi guo	4996790
+船模试验	chuan mo shi yan	4996775
+船级社	chuan ji she	4996760
+船级社规范	chuan ji she gui fan	4996745
+船舶设计	chuan bo she ji	4996730
+舾装	xi zhuang	4996715
+营运船	ying yun chuan	4996700
+螺旋桨	luo xuan jiang	4996685
+螺旋桨设计	luo xuan jiang she ji	4996670
+螺旋桨轴	luo xuan jiang zhou	4996655
+螺距	luo ju	4996640
+螺距比	luo ju bi	4996625
+装配	zhuang pei	4996610
+规范校核	gui fan jiao he	4996595
+设计任务书	she ji ren wu shu	4996580
+起重设备	qi zhong she bei	4996565
+超声波检测	chao sheng bo jian ce	4996550
+超空泡	chao kong pao	4996535
+轮机自动化	lun ji zi dong hua	4996520
+轴承	zhou cheng	4996505
+轴系	zhou xi	4996490
+轴系设计	zhou xi she ji	4996475
+载重量	zai zhong liang	4996460
+辅机	fu ji	4996445
+逃生通道	tao sheng tong dao	4996430
+通风系统	tong feng xi tong	4996415
+邮轮	you lun	4996400
+重量重心	zhong liang zhong xin	4996385
+铆接	mao jie	4996370
+锅炉	guo lu	4996355
+锚泊设备	mao bo she bei	4996340
+防污染公约	fang wu ran gong yue	4996325
+阴极保护	yin ji bao hu	4996310
+阻力估算	zu li gu suan	4996295
+附加质量	fu jia zhi liang	4996280
+隔振	ge zhen	4996265
+集装箱船	ji zhuang xiang chuan	4996250
+静水弯矩	jing shui wan ju	4996235
+风机	feng ji	4996220
+首摇	shou yao	4996205
+首柱	shou zhu	4996190
+驳船	bo chuan	4996175
+骨材	gu cai	4996160
+高速船	gao su chuan	4996145
+齿轮箱	chi lun xiang	4996130

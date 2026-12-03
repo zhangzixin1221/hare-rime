@@ -1,0 +1,91 @@
+# 领域词库：acg（tools/gen_terms.py 从 data/terms/acg.tsv 生成，勿手改）
+# 词条数：79
+---
+name: term_acg
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+三次元	san ci yuan	5000000
+上分	shang fen	4999985
+主播	zhu bo	4999970
+主线	zhu xian	4999955
+二创	er chuang	4999940
+二次元	er ci yuan	4999925
+优化	you hua	4999910
+作画	zuo hua	4999895
+保底	bao di	4999880
+修仙	xiu xian	4999865
+分镜	fen jing	4999850
+刷本	shua ben	4999835
+剧场版	ju chang ban	4999820
+副本	fu ben	4999805
+卡池	ka chi	4999790
+原画	yuan hua	4999775
+同人	tong ren	4999760
+同人志	tong ren zhi	4999745
+名场面	ming chang mian	4999730
+后宫	hou gong	4999715
+吧唧	ba ji	4999700
+周更	zhou geng	4999685
+周边	zhou bian	4999670
+声优	sheng you	4999655
+奇幻	qi huan	4999640
+季番	ji fan	4999625
+完结	wan jie	4999610
+平衡性	ping heng xing	4999595
+年番	nian fan	4999580
+开荒	kai huang	4999565
+开黑	kai hei	4999550
+徽章	hui zhang	4999535
+恋爱	lian ai	4999520
+悬疑	xuan yi	4999505
+手办	shou ban	4999490
+抽赏	chou shang	4999475
+挂机	gua ji	4999460
+掉段	diao duan	4999445
+推图	tui tu	4999430
+攻略	gong lve	4999415
+新番	xin fan	4999400
+日常	ri chang	4999385
+本子	ben zi	4999370
+校园	xiao yuan	4999355
+歪了	wai le	4999340
+段位	duan wei	4999325
+毕业	bi ye	4999310
+氪金	ke jin	4999295
+治愈	zhi yu	4999280
+泡面番	pao mian fan	4999265
+演出	yan chu	4999250
+漫展	man zhan	4999235
+烂尾	lan wei	4999220
+热血	re xue	4999205
+版本	ban ben	4999190
+番剧	fan ju	4999175
+番外	fan wai	4999160
+痛包	tong bao	4999145
+痛车	tong che	4999130
+直播	zhi bo	4999115
+神作	shen zuo	4999100
+科幻	ke huan	4999085
+立牌	li pai	4999070
+纯爱	chun ai	4999055
+练度	lian du	4999040
+联机	lian ji	4999025
+致郁	zhi yu	4999010
+补丁	bu ding	4998995
+补番	bu fan	4998980
+解说	jie shuo	4998965
+设定集	she ding ji	4998950
+谷圈	gu quan	4998935
+谷子	gu zi	4998920
+赛季	sai ji	4998905
+连载	lian zai	4998890
+追更	zhui geng	4998875
+追番	zhui fan	4998860
+配乐	pei yue	4998845
+高开低走	gao kai di zou	4998830
