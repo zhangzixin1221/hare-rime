@@ -1,8 +1,8 @@
 # Hare 的英文方案补丁。
 patch:
   # 专用英文模式：边打边补全，这里的词库就是英文输入的词库。中文下的中英混输
-  # 走的是 rime_ice / t9 里的 melt_eng 次翻译器，那两处仍然关着补全，免得每个
-  # 拼音前缀都拖出一串英文候选（见 rime_ice.custom.yaml、t9.schema.yaml）。
+  # 走的是小鹤双拼方案里的 melt_eng 次翻译器，那里仍然关着补全，免得每个
+  # 拼音前缀都拖出一串英文候选（见 double_pinyin_flypy.schema.yaml）。
   translator/enable_completion: true
   # 英文拼写规则 = 雾凇 algebra_rime_ice 展开后，去掉 9 条「前 2～10 个字母大写」的派生规则
   # （derive/^([a-z]{n})/\U$1/）。它们只服务 GIthub、JAVascript 这类写法，却让拼写索引

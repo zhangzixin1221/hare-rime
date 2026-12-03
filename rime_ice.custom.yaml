@@ -1,5 +1,0 @@
-# Hare statically merges librime-lua into its iOS XCFramework, so the
-# upstream rime-ice processors, translators and filters can remain enabled.
-patch:
-  melt_eng/enable_completion: false
-  cn_en/enable_completion: false

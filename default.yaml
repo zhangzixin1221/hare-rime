@@ -8,11 +8,9 @@ config_version: '2026-02-06'
 
 # 方案列表
 schema_list:
-  # 可以直接删除或注释不需要的方案，对应的 *.schema.yaml 方案文件也可以直接删除
-  # 除了 t9，它依赖于 rime_ice，用九宫格别删 rime_ice.schema.yaml
-  - schema: rime_ice               # 雾凇拼音（全拼）
-  - schema: double_pinyin_flypy    # 小鹤双拼
-  - schema: t9                     # 中文九键（仓输入法 & 元书输入法）
+  # 本仓库只保留小鹤双拼（26 键全键盘）；全拼与九宫格方案已删除，
+  # 需要的话从 iDvel/rime-ice 上游取回 rime_ice.schema.yaml / t9.schema.yaml。
+  - schema: double_pinyin_flypy    # 雾凇拼音 · 小鹤双拼
 
 
 # 菜单
