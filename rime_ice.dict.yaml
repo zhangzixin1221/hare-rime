@@ -17,6 +17,8 @@ import_tables:
   - cn_dicts/term_design  # 修图、摄影、剪辑
   - cn_dicts/term_acg     # 番剧、二次元、游戏
   - cn_dicts/term_place   # 西安、苏州园林、学校
+  - cn_dicts/term_place_cn    # 全国省级/地级市/名景
+  - cn_dicts/term_place_world # 国外国家/首都/城市地标
   - cn_dicts/term_paper   # 论文与学位写作
   - cn_dicts/term_life    # 校园、职场、公文、生活
   - cn_dicts/8105     # 字表

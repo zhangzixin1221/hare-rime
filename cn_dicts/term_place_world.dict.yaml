@@ -1,0 +1,415 @@
+# 领域词库：place_world（tools/gen_terms.py 从 data/terms/place_world.tsv 生成，勿手改）
+# 词条数：403
+---
+name: term_place_world
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+万象	wan xiang	5000000
+下龙湾	xia long wan	4999985
+不丹	bu dan	4999970
+东京	dong jing	4999955
+东帝汶	dong di wen	4999940
+中央公园	zhong yang gong yuan	4999925
+丹麦	dan mai	4999910
+乌克兰	wu ke lan	4999895
+乌兰巴托	wu lan ba tuo	4999880
+乌兹别克斯坦	wu zi bie ke si tan	4999865
+乌干达	wu gan da	4999850
+乌拉圭	wu la gui	4999835
+乌鲁鲁	wu lu lu	4999820
+也门	ye men	4999805
+亚松森	ya song sen	4999790
+亚的斯亚贝巴	ya de si ya bei ba	4999775
+亚美尼亚	ya mei ni ya	4999760
+亚马逊雨林	ya ma xun yu lin	4999745
+京都	jing du	4999730
+仁川	ren chuan	4999715
+以色列	yi se lie	4999700
+仰光	yang guang	4999685
+伊拉克	yi la ke	4999670
+伊斯兰堡	yi si lan bao	4999655
+伊斯坦布尔	yi si tan bu er	4999640
+伊朗	yi lang	4999625
+伊瓜苏瀑布	yi gua su pu bu	4999610
+休斯敦	xiu si dun	4999595
+优胜美地	you sheng mei di	4999580
+伦敦	lun dun	4999565
+伦敦塔桥	lun dun ta qiao	4999550
+伯尔尼	bo er ni	4999535
+佛罗伦萨	fo luo lun sa	4999520
+佩特拉	pei te la	4999505
+俄罗斯	e luo si	4999490
+保加利亚	bao jia li ya	4999475
+克罗地亚	ke luo di ya	4999460
+克鲁姆洛夫	ke lu mu luo fu	4999445
+内比都	nei bi du	4999430
+内罗毕	nei luo bi	4999415
+冰岛	bing dao	4999400
+冲绳	chong sheng	4999385
+凡尔赛宫	fan er sai gong	4999370
+凯旋门	kai xuan men	4999355
+刚果	gang guo	4999340
+利比亚	li bi ya	4999325
+利物浦	li wu pu	4999310
+利雅得	li ya de	4999295
+利马	li ma	4999280
+剑桥	jian qiao	4999265
+加勒比海	jia le bi hai	4999250
+加德满都	jia de man du	4999235
+加拉加斯	jia la jia si	4999220
+加拿大	jia na da	4999205
+加纳	jia na	4999190
+匈牙利	xiong ya li	4999175
+北极	bei ji	4999160
+北海道	bei hai dao	4999145
+北马其顿	bei ma qi dun	4999130
+华沙	hua sha	4999115
+华盛顿	hua sheng dun	4999100
+南极	nan ji	4999085
+南极洲	nan ji zhou	4999070
+南非	nan fei	4999055
+博茨瓦纳	bo ci wa na	4999040
+卡塔尔	ka ta er	4999025
+卡尔加里	ka er jia li	4999010
+卢布尔雅那	lu bu er ya na	4998995
+卢森堡	lu sen bao	4998980
+卢浮宫	lu fu gong	4998965
+卢萨卡	lu sa ka	4998950
+印度	yin du	4998935
+印度尼西亚	yin du ni xi ya	4998920
+厄瓜多尔	e gua duo er	4998905
+叙利亚	xu li ya	4998890
+古巴	gu ba	4998875
+吉尔吉斯斯坦	ji er ji si si tan	4998860
+吉隆坡	ji long po	4998845
+名古屋	ming gu wu	4998830
+吴哥窟	wu ge ku	4998815
+哈拉雷	ha la lei	4998800
+哈瓦那	ha wa na	4998785
+哈萨克斯坦	ha sa ke si tan	4998770
+哥伦比亚	ge lun bi ya	4998755
+哥斯达黎加	ge si da li jia	4998740
+哥本哈根	ge ben ha gen	4998725
+喀土穆	ka tu mu	4998710
+喀布尔	ka bu er	4998695
+喀麦隆	ka mai long	4998680
+因特拉肯	yin te la ken	4998665
+土库曼斯坦	tu ku man si tan	4998650
+土耳其	tu er qi	4998635
+圣何塞	sheng he sai	4998620
+圣地亚哥	sheng di ya ge	4998605
+圣彼得堡	sheng bi de bao	4998590
+圣托里尼	sheng tuo li ni	4998575
+地中海	di zhong hai	4998560
+地拉那	di la na	4998545
+坎帕拉	kan pa la	4998530
+坦桑尼亚	tan sang ni ya	4998515
+埃及	ai ji	4998500
+埃塞俄比亚	ai sai e bi ya	4998485
+埃菲尔铁塔	ai fei er tie ta	4998470
+埃里温	ai li wen	4998455
+基多	ji duo	4998440
+基辅	ji fu	4998425
+堪培拉	kan pei la	4998410
+塔什干	ta shi gan	4998395
+塔吉克斯坦	ta ji ke si tan	4998380
+塔林	ta lin	4998365
+塔那那利佛	ta na na li fu	4998350
+塞内加尔	sai nei jia er	4998335
+塞尔维亚	sai er wei ya	4998320
+塞浦路斯	sai pu lu si	4998305
+塞维利亚	sai wei li ya	4998290
+塞舌尔	sai she er	4998275
+墨尔本	mo er ben	4998260
+墨西哥	mo xi ge	4998245
+墨西哥城	mo xi ge cheng	4998230
+复活节岛	fu huo jie dao	4998215
+夏威夷	xia wei yi	4998200
+多伦多	duo lun duo	4998185
+多哈	duo ha	4998170
+多瑙河	duo nao he	4998155
+大堡礁	da bao jiao	4998140
+大峡谷	da xia gu	4998125
+大本钟	da ben zhong	4998110
+大英博物馆	da ying bo wu guan	4998095
+大阪	da ban	4998080
+大马士革	da ma shi ge	4998065
+奈良	nai liang	4998050
+奈良公园	nai liang gong yuan	4998035
+奥克兰	ao ke lan	4998020
+奥地利	ao di li	4998005
+奥斯维辛	ao si wei xin	4997990
+奥斯陆	ao si lu	4997975
+好望角	hao wang jiao	4997960
+好莱坞	hao lai wu	4997945
+委内瑞拉	wei nei rui la	4997930
+姬路城	ji lu cheng	4997915
+威尼斯	wei ni si	4997900
+孟买	meng mai	4997885
+孟加拉国	meng jia la guo	4997870
+安卡拉	an ka la	4997855
+安哥拉	an ge la	4997840
+安曼	an man	4997825
+安第斯山	an di si shan	4997810
+富士山	fu shi shan	4997795
+尼亚加拉瀑布	ni ya jia la pu bu	4997780
+尼斯	ni si	4997765
+尼日利亚	ni ri li ya	4997750
+尼泊尔	ni po er	4997735
+尼科西亚	ni ke xi ya	4997720
+尼罗河	ni luo he	4997705
+巨石阵	ju shi zhen	4997690
+巴勒斯坦	ba le si tan	4997675
+巴厘岛	ba li dao	4997660
+巴基斯坦	ba ji si tan	4997645
+巴塞罗那	ba sai luo na	4997630
+巴布亚新几内亚	ba bu ya xin ji nei ya	4997615
+巴库	ba ku	4997600
+巴拉圭	ba la gui	4997585
+巴拿马	ba na ma	4997570
+巴拿马城	ba na ma cheng	4997555
+巴拿马运河	ba na ma yun he	4997540
+巴林	ba lin	4997525
+巴格达	ba ge da	4997510
+巴西	ba xi	4997495
+巴西利亚	ba xi li ya	4997480
+巴黎	ba li	4997465
+巴黎圣母院	ba li sheng mu yuan	4997450
+布加勒斯特	bu jia lei si te	4997435
+布哈拉	bu ha la	4997420
+布宜诺斯艾利斯	bu yi nuo si ai li si	4997405
+布拉格	bu la ge	4997390
+布拉迪斯拉发	bu la di si la fa	4997375
+布达佩斯	bu da pei si	4997360
+布里斯班	bu li si ban	4997345
+布鲁塞尔	bu lu sai er	4997330
+布鲁日	bu lu ri	4997315
+希腊	xi la	4997300
+帝力	di li	4997285
+平壤	ping rang	4997270
+庞贝	pang bei	4997255
+廷布	ting bu	4997240
+开普敦	kai pu dun	4997225
+开罗	kai luo	4997210
+德国	de guo	4997195
+德黑兰	de hei lan	4997180
+悉尼	xi ni	4997165
+悉尼歌剧院	xi ni ge ju yuan	4997150
+惠灵顿	hui ling dun	4997135
+意大利	yi da li	4997120
+慕尼黑	mu ni hei	4997105
+所罗门群岛	suo luo men qun dao	4997090
+拉巴斯	la ba si	4997075
+拉巴特	la ba te	4997060
+拉斯维加斯	la si wei jia si	4997045
+拉脱维亚	la tuo wei ya	4997030
+挪威	nuo wei	4997015
+捷克	jie ke	4997000
+摩尔多瓦	mo er duo wa	4996985
+摩洛哥	mo luo ge	4996970
+撒哈拉沙漠	sa ha la sha mo	4996955
+撒马尔罕	sa ma er han	4996940
+文莱	wen lai	4996925
+斐济	fei ji	4996910
+斯德哥尔摩	si de ge er mo	4996895
+斯洛伐克	si luo fa ke	4996880
+斯洛文尼亚	si luo wen ni ya	4996865
+斯科普里	si ke pu li	4996850
+斯里兰卡	si li lan ka	4996835
+斯里巴加湾市	si li ba jia wan shi	4996820
+新加坡	xin jia po	4996805
+新德里	xin de li	4996790
+新西兰	xin xi lan	4996775
+日内瓦	ri nei wa	4996760
+日本	ri ben	4996745
+旧金山	jiu jin shan	4996730
+时代广场	shi dai guang chang	4996715
+明斯克	ming si ke	4996700
+普吉岛	pu ji dao	4996685
+普罗旺斯	pu luo wang si	4996670
+智利	zhi li	4996655
+曼彻斯特	man che si te	4996640
+曼谷	man gu	4996625
+朝鲜	chao xian	4996610
+札幌	zha huang	4996595
+杜尚别	du shang bie	4996580
+柏林	bo lin	4996565
+柬埔寨	jian pu zhai	4996550
+格拉纳达	ge la na da	4996535
+格鲁吉亚	ge lu ji ya	4996520
+桌山	zhuo shan	4996505
+横滨	heng bin	4996490
+死海	si hai	4996475
+比什凯克	bi shi kai ke	4996460
+比利时	bi li shi	4996445
+比勒陀利亚	bi le tuo li ya	4996430
+毛里求斯	mao li qiu si	4996415
+汉堡	han bao	4996400
+汤加	tang jia	4996385
+沙特阿拉伯	sha te a la bo	4996370
+河内	he nei	4996355
+法兰克福	fa lan ke fu	4996340
+法国	fa guo	4996325
+波兰	bo lan	4996310
+波哥大	bo ge da	4996295
+波士顿	bo shi dun	4996280
+波尔图	bo er tu	4996265
+波尔多	bo er duo	4996250
+波德戈里察	bo de ge li cha	4996235
+波罗的海	bo luo di hai	4996220
+波黑	bo hei	4996205
+泰国	tai guo	4996190
+泰姬陵	tai ji ling	4996175
+洛杉矶	luo shan ji	4996160
+津巴布韦	jin ba bu wei	4996145
+济州岛	ji zhou dao	4996130
+海参崴	hai shen wai	4996115
+海德堡	hai de bao	4996100
+海牙	hai ya	4996085
+清水寺	qing shui si	4996070
+清迈	qing mai	4996055
+渥太华	wo tai hua	4996040
+温哥华	wen ge hua	4996025
+澳大利亚	ao da li ya	4996010
+爱丁堡	ai ding bao	4995995
+爱尔兰	ai er lan	4995980
+爱沙尼亚	ai sha ni ya	4995965
+爱琴海	ai qin hai	4995950
+牙买加	ya mai jia	4995935
+牛津	niu jin	4995920
+狮身人面像	shi shen ren mian xiang	4995905
+环球影城	huan qiu ying cheng	4995890
+玻利维亚	bo li wei ya	4995875
+珀斯	po si	4995860
+班加罗尔	ban jia luo er	4995845
+瑞典	rui dian	4995830
+瑞士	rui shi	4995815
+瓦努阿图	wa nu a tu	4995800
+白俄罗斯	bai e luo si	4995785
+白川乡	bai chuan xiang	4995770
+的的喀喀湖	di di ka ka hu	4995755
+的黎波里	de li bo li	4995740
+皇后镇	huang hou zhen	4995725
+神户	shen hu	4995710
+福冈	fu gang	4995695
+科伦坡	ke lun po	4995680
+科威特	ke wei te	4995665
+科威特城	ke wei te cheng	4995650
+科特迪瓦	ke te di wa	4995635
+科隆	ke long	4995620
+秘鲁	bi lu	4995605
+突尼斯	tu ni si	4995590
+突尼斯市	tu ni si shi	4995575
+立陶宛	li tao wan	4995560
+第比利斯	di bi li si	4995545
+米兰	mi lan	4995530
+索非亚	suo fei ya	4995515
+红海	hong hai	4995500
+约旦	yue dan	4995485
+约翰内斯堡	yue han nei si bao	4995470
+纳米比亚	na mi bi ya	4995455
+纽约	niu yue	4995440
+维也纳	wei ye na	4995425
+维多利亚瀑布	wei duo li ya pu bu	4995410
+维尔纽斯	wei er niu si	4995395
+缅甸	mian dian	4995380
+罗马	luo ma	4995365
+罗马尼亚	luo ma ni ya	4995350
+美国	mei guo	4995335
+老挝	lao wo	4995320
+耶路撒冷	ye lu sa leng	4995305
+肯尼亚	ken ni ya	4995290
+胡志明市	hu zhi ming shi	4995275
+自由女神像	zi you nv shen xiang	4995260
+芝加哥	zhi jia ge	4995245
+芬兰	fen lan	4995230
+芭提雅	ba ti ya	4995215
+苏丹	su dan	4995200
+苏伊士运河	su yi shi yun he	4995185
+苏瓦	su wa	4995170
+苏黎世	su li shi	4995155
+英国	ying guo	4995140
+荷兰	he lan	4995125
+莫尔兹比港	mo er zi bi gang	4995110
+莫斯科	mo si ke	4995095
+莫桑比克	mo sang bi ke	4995080
+莱茵河	lai yin he	4995065
+菲律宾	fei lv bin	4995050
+萨拉热窝	sa la re wo	4995035
+萨摩亚	sa mo ya	4995020
+萨格勒布	sa ge lei bu	4995005
+萨那	sa na	4994990
+葡萄牙	pu tao ya	4994975
+蒙古	meng gu	4994960
+蒙得维的亚	meng de wei de ya	4994945
+蒙特利尔	meng te li er	4994930
+蒲甘	pu gan	4994915
+西班牙	xi ban ya	4994900
+西雅图	xi ya tu	4994885
+贝加尔湖	bei jia er hu	4994870
+贝尔格莱德	bei er ge lai de	4994855
+贝鲁特	bei lu te	4994840
+费城	fei cheng	4994825
+赞比亚	zan bi ya	4994810
+赫尔辛基	he er xin ji	4994795
+越南	yue nan	4994780
+达卡	da ka	4994765
+达累斯萨拉姆	da lei si sa la mu	4994750
+迈阿密	mai a mi	4994735
+迪拜	di bai	4994720
+那不勒斯	na bu le si	4994705
+都柏林	du bo lin	4994690
+里加	li jia	4994675
+里斯本	li si ben	4994660
+里昂	li ang	4994645
+里海	li hai	4994630
+金字塔	jin zi ta	4994615
+金斯敦	jin si dun	4994600
+金边	jin bian	4994585
+金门大桥	jin men da qiao	4994570
+釜山	fu shan	4994555
+阿什哈巴德	a shi ha ba de	4994540
+阿克拉	a ke la	4994525
+阿塞拜疆	a sai bai jiang	4994510
+阿姆斯特丹	a mu si te dan	4994495
+阿富汗	a fu han	4994480
+阿尔卑斯山	a er bei si shan	4994465
+阿尔及利亚	a er ji li ya	4994450
+阿尔及尔	a er ji er	4994435
+阿尔巴尼亚	a er ba ni ya	4994420
+阿布扎比	a bu zha bi	4994405
+阿布贾	a bu jia	4994390
+阿拉斯加	a la si jia	4994375
+阿拉木图	a la mu tu	4994360
+阿斯塔纳	a si ta na	4994345
+阿曼	a man	4994330
+阿根廷	a gen ting	4994315
+阿联酋	a lian qiu	4994300
+雅典	ya dian	4994285
+雅加达	ya jia da	4994270
+雷克雅未克	lei ke ya wei ke	4994255
+韩国	han guo	4994240
+首尔	shou er	4994225
+马尔代夫	ma er dai fu	4994210
+马尼拉	ma ni la	4994195
+马德里	ma de li	4994180
+马斯喀特	ma si ka te	4994165
+马普托	ma pu tuo	4994150
+马来西亚	ma lai xi ya	4994135
+马累	ma lei	4994120
+马耳他	ma er ta	4994105
+马赛	ma sai	4994090
+马达加斯加	ma da jia si jia	4994075
+鹿特丹	lu te dan	4994060
+麦纳麦	mai na mai	4994045
+黄石公园	huang shi gong yuan	4994030
+黄金海岸	huang jin hai an	4994015
+黎巴嫩	li ba nen	4994000
+黑山	hei shan	4993985
+黑海	hei hai	4993970

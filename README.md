@@ -9,7 +9,7 @@
 | `cn_dicts/base` `ext` `tencent` `8105` `others` | 约 187 万 | 雾凇拼音全量，和紫毫内置方案同源同量级（含腾讯词向量 98 万条） |
 | `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
 | `cn_dicts/hot.dict.yaml` | 每日 10–40 | 微博 / 百度 / 头条 / 抖音 / B站 热榜清洗后当天热词，保留 30 天滚动 |
-| `cn_dicts/term_*.dict.yaml` | 1314 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、地名 73、论文写作 54、校园职场生活 183 |
+| `cn_dicts/term_*.dict.yaml` | 2185 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、论文写作 54、校园职场生活 183、地名 73 + 国内 468 + 国外 403 |
 
 方案只有一个：**雾凇拼音 · 小鹤双拼**（26 键全键盘）。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快。
 
@@ -52,7 +52,7 @@
 
 **加梗**：编辑 `data/memes.tsv`（每行 `词<TAB>分类`，只收纯汉字，2–12 字），然后本地 `python tools/gen_meme.py`，或等第二天定时任务，也可以在 Actions 里手动 Run 一次。
 
-**加领域词**：编辑 `data/terms/<文件>.tsv`（同样 `词<TAB>分类`），跑 `python tools/gen_terms.py`。已在主词库里权重 ≥ 500 万的词会自动跳过，避免把常用词排序压下去；术语权重压在 500–300 万区间。删掉某一类就是删掉 `data/terms/` 里对应文件，再在 `rime_ice.dict.yaml` 的 `import_tables` 里注释掉那一行。
+**加领域词/地名**：编辑 `data/terms/<文件>.tsv`（同样 `词<TAB>分类`），跑 `python tools/gen_terms.py`。地名分三个文件：`place.tsv`（西安/苏州/学校）、`place_cn.tsv`（全国省市与名景）、`place_world.tsv`（国外国家/首都/城市）。已在主词库里权重 ≥ 500 万的词会自动跳过，避免把常用词排序压下去；术语权重压在 500–300 万区间。删掉某一类就是删掉 `data/terms/` 里对应文件，再在 `rime_ice.dict.yaml` 的 `import_tables` 里注释掉那一行。
 
 **改拼音**：`pypinyin` 对多音字偶有偏差，在 `data/pinyin_overrides.tsv` 里写 `词<TAB>全拼音节` 覆盖。
 
