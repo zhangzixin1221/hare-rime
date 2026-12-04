@@ -10,12 +10,12 @@
 | `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
 | `cn_dicts/hot.dict.yaml` | 每日 10–40 | 微博 / 百度 / 头条 / 抖音 / B站 热榜清洗后当天热词，保留 30 天滚动 |
 | `cn_dicts/term_*.dict.yaml` | 2185 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、论文写作 54、校园职场生活 183、地名 547（国内，含学校与家乡区县）+ 403（国外） |
-| `cn_dicts/term_place_wanxiang.dict.yaml` | 75,753 | 万象地名库（县/乡镇级），去重后并入 |
+| `cn_dicts/term_place_wanxiang.dict.yaml` | 13,211 | 万象地名库，砍到县级及以上，去重后并入 |
 | `cn_dicts/term_name_wanxiang.dict.yaml` | 24,810 | 万象名人、艺人名单 |
-| `cn_dicts/wordfreq_wanxiang.dict.yaml` | 50,000 | 万象 3–4 字实词，用来校准 base 的候选排序 |
+| `cn_dicts/wordfreq_wanxiang.dict.yaml` | 50,000 | 万象 3–4 字实词，只收主库没有的词（不改已有排序） |
 | `en_dicts/cn_en_flypy.txt` | 1,747 | 中英混输（`A股`、`3D打印`、`USB接口`），含万象 mixed 294 条 |
 
-合计约 **203 万条**。
+合计约 **196 万条**。
 
 方案只有一个：**雾凇拼音 · 小鹤双拼**（26 键全键盘）。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快。
 
@@ -74,7 +74,7 @@ python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flyp
 
 **加自己的短语**：改 `custom_phrase_double.txt`，每行 `词<TAB>双拼码<TAB>权重`，例如 `家庭地址<TAB>jxtpdz<TAB>100`（小鹤键位：ia→x、a→a）。改完重新部署即可，不需要联网。
 
-**词库体积**：仓库文本 51 MB、压缩后约 16 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——紫毫「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
+**词库体积**：仓库文本 48.5 MB、压缩后约 16.4 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——紫毫「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
 
 如果要缩到 10 MB，把腾讯词向量（98 万条三字以上词，权重固定 100，单占 1/3 体积）去掉：删除 `cn_dicts/tencent.dict.yaml`，并把 `rime_ice.dict.yaml` 里 `- cn_dicts/tencent` 注释掉。
 
@@ -107,7 +107,7 @@ python tools/check_dicts.py   # 自检，0 个错误才算过
 ## 许可与致谢
 
 - 本仓库是 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)（雾凇拼音）的衍生配置，按其 **GPL-3.0** 许可发布，`LICENSE` 为上游原文。
-- 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）。
+- 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）；词库数据已同步到 rime-ice 上游 2026-12 版本（`88bf44d`）。
 - 热词抓取脚本与 `data/memes.tsv` 为本仓库原创，同样按 GPL-3.0 发布。
 - 三份 `*_wanxiang.dict.yaml`、`data/pinyin_overrides_generated.tsv` 与 `cn_en_flypy.txt` 里的中英混输段由 [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) 的词库数据转换而来，原数据按 **CC BY 4.0** 发布；这里只取了地名、人名、多音字/错音表和 3–4 字词频子集，未整体分发其词库。
 - 紫毫是 [hareime.com](https://hareime.com) 的作品，本仓库与作者无关，只是按它的公开导入格式做的方案。

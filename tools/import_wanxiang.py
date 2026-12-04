@@ -100,7 +100,8 @@ def load_syllables():
 
 
 def normalize(rows, min_w=2_000_000, max_w=8_000_000, keep=None, max_len=30, syllables=None):
-    """去重、去声调、校验音节，按原顺序给权重。"""
+    """去重、去声调、校验音节，再按原始权重从高到低给权重。"""
+    rows = sorted(rows, key=lambda r: -r[2])
     seen, out = set(), []
     for word, code, weight in rows:
         if word in seen:
@@ -172,9 +173,13 @@ def main():
     # 2) 地名
     p = os.path.join(SRC, "diming.dict.yaml")
     if os.path.exists(p):
+        # 砍到县级：权重 ≥200，或名字本身带行政后缀（市/县/区/旗/州/盟/省），
+        # 后者兜住那些权重低但确实是县级的地名；乡镇/村/街道一律不要。
+        SUFFIX = ("市", "县", "区", "旗", "州", "盟", "省")
         rows = normalize(read_dict(p),
-                         keep=lambda w, wt: len(w) >= 2 and w not in common,
-                         syllables=syls)
+                         keep=lambda w, wt: (len(w) >= 2 and w not in common
+                                             and (wt >= 200 or w.endswith(SUFFIX))),
+                         syllables=syls, max_w=4_000_000, min_w=1_000_000)
         write_dict("cn_dicts/term_place_wanxiang.dict.yaml", "term_place_wanxiang", rows, "地名（万象 diming）")
     else:
         print("缺少 diming，跳过地名")
@@ -187,7 +192,8 @@ def main():
             rows.extend(read_dict(p))
     if rows:
         write_dict("cn_dicts/term_name_wanxiang.dict.yaml", "term_name_wanxiang",
-                   normalize([r for r in rows if r[0] not in common], syllables=syls),
+                   normalize([r for r in rows if r[0] not in common],
+                             syllables=syls, max_w=4_500_000, min_w=1_500_000),
                    "名人、艺人（万象 mingren + yiren）")
     else:
         print("缺少 mingren/yiren，跳过人名")
@@ -201,13 +207,13 @@ def main():
         # 只校准实词：含虚词的 3–4 字组合（"自己的""如果你"）留给组句，不抢候选
         FUNC = set("的了是我你他她它很都就还又吧呢啊嘛哦呀之其")
         picked = [(w, c, wt) for w, c, wt in raw
-                  if 3 <= len(w) <= 4 and not (set(w) & FUNC)][:50_000]
+                  if 3 <= len(w) <= 4 and not (set(w) & FUNC) and w not in common][:50_000]
         print("jichu：3–4 字实词候选 %d 条，取前 5 万" % len(
             [1 for w, c, wt in raw if 3 <= len(w) <= 4 and not (set(w) & FUNC)]))
-        print("jichu：3–4 字候选 %d 条，取前 5 万" % len([1 for w, c, wt in raw if 3 <= len(w) <= 4]))
+
         write_dict("cn_dicts/wordfreq_wanxiang.dict.yaml", "wordfreq_wanxiang",
-                   normalize(picked, syllables=syls, max_w=7_500_000, min_w=1_500_000),
-                   "3–4 字高频词排序校准（万象 jichu 前 5 万）")
+                   normalize(picked, syllables=syls, max_w=1_500_000, min_w=600_000),
+                   "3–4 字补充词（只收主库没有的，不改已有排序）")
     else:
         print("缺少 jichu，跳过词频校准")
     return 0
