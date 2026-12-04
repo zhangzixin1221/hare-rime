@@ -13,6 +13,7 @@
 | `cn_dicts/term_place_wanxiang.dict.yaml` | 75,753 | 万象地名库（县/乡镇级），去重后并入 |
 | `cn_dicts/term_name_wanxiang.dict.yaml` | 24,810 | 万象名人、艺人名单 |
 | `cn_dicts/wordfreq_wanxiang.dict.yaml` | 50,000 | 万象 3–4 字实词，用来校准 base 的候选排序 |
+| `en_dicts/cn_en_flypy.txt` | 1,747 | 中英混输（`A股`、`3D打印`、`USB接口`），含万象 mixed 294 条 |
 
 合计约 **203 万条**。
 
@@ -52,8 +53,9 @@
 万象派生的三份词库（地名、人名、词频）**不在每日任务里**，只在万象发新版时手动重建：
 
 ```bash
-python tools/fetch_wanxiang.py    # 下载万象原始词库到 data/wanxiang/（不入库）
-python tools/import_wanxiang.py   # 转成 cn_dicts/term_place_wanxiang 等三份
+python tools/fetch_wanxiang.py          # 下载万象原始词库到 data/wanxiang/（不入库）
+python tools/import_wanxiang.py         # 转成 cn_dicts/term_place_wanxiang 等三份
+python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flypy.txt
 ```
 
 手动跑一次：仓库 Actions 页 →「每日热词」→ Run workflow。
@@ -105,5 +107,5 @@ python tools/check_dicts.py   # 自检，0 个错误才算过
 - 本仓库是 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)（雾凇拼音）的衍生配置，按其 **GPL-3.0** 许可发布，`LICENSE` 为上游原文。
 - 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）。
 - 热词抓取脚本与 `data/memes.tsv` 为本仓库原创，同样按 GPL-3.0 发布。
-- 三份 `*_wanxiang.dict.yaml` 与 `data/pinyin_overrides_generated.tsv` 由 [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) 的词库数据转换而来，原数据按 **CC BY 4.0** 发布；这里只取了地名、人名、多音字/错音表和 3–4 字词频子集，未整体分发其词库。
+- 三份 `*_wanxiang.dict.yaml`、`data/pinyin_overrides_generated.tsv` 与 `cn_en_flypy.txt` 里的中英混输段由 [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) 的词库数据转换而来，原数据按 **CC BY 4.0** 发布；这里只取了地名、人名、多音字/错音表和 3–4 字词频子集，未整体分发其词库。
 - 紫毫是 [hareime.com](https://hareime.com) 的作品，本仓库与作者无关，只是按它的公开导入格式做的方案。
