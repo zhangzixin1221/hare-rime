@@ -6,7 +6,7 @@
 
 | 内容 | 条数 | 说明 |
 |---|---|---|
-| `cn_dicts/base` `ext` `8105` `others` | 约 89 万 | 雾凇拼音核心词库（腾讯词向量 98 万条默认不挂载，见下文「词库体积」） |
+| `cn_dicts/base` `ext` `tencent` `8105` `others` | 约 187 万 | 雾凇拼音全量，和紫毫内置方案同源同量级（含腾讯词向量 98 万条） |
 | `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
 | `cn_dicts/hot.dict.yaml` | 每日 10–40 | 微博 / 百度 / 头条 / 抖音 / B站 热榜清洗后当天热词，保留 30 天滚动 |
 | `cn_dicts/term_*.dict.yaml` | 2185 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、论文写作 54、校园职场生活 183、地名 547（国内，含学校与家乡区县）+ 403（国外） |
@@ -58,16 +58,9 @@
 
 **加自己的短语**：改 `custom_phrase_double.txt`，每行 `词<TAB>双拼码<TAB>权重`，例如 `家庭地址<TAB>jxtpdz<TAB>100`（小鹤键位：ia→x、a→a）。改完重新部署即可，不需要联网。
 
-**词库体积**：仓库压缩后约 10 MB，国内网络拉取约 40–60 秒，这是紫毫「检查更新」不明显卡住的前提。
+**词库体积**：仓库文本 46 MB、压缩后约 14.3 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——紫毫「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
 
-腾讯词向量（98 万条三字以上词，权重固定 100）默认**不挂载也不在仓库里**，它单独占下载量的 1/3。要全量：
-
-```bash
-curl -L -o cn_dicts/tencent.dict.yaml \
-  https://cdn.jsdelivr.net/gh/iDvel/rime-ice@75e6572bebc05b49021e842949ce947882e3e4b2/cn_dicts/tencent.dict.yaml
-```
-
-再把 `rime_ice.dict.yaml` 里 `# - cn_dicts/tencent` 的注释去掉、推上去重新部署即可（仓库会涨回 14 MB）。
+如果要缩到 10 MB，把腾讯词向量（98 万条三字以上词，权重固定 100，单占 1/3 体积）去掉：删除 `cn_dicts/tencent.dict.yaml`，并把 `rime_ice.dict.yaml` 里 `- cn_dicts/tencent` 注释掉。
 
 ---
 
