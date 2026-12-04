@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：微博热搜 / 百度热搜 / 今日头条 / 抖音热榜 / B站热搜
-# 保留最近 30 天，最多 2500 条；更新日期 2026-12-03
+# 保留最近 30 天，最多 2500 条；更新日期 2026-12-04
 ---
 name: hot
-version: "2026-12-03"
+version: "2026-12-04"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -12,19 +12,24 @@ columns:
   - weight
 ...
 吒宝法令纹	zha bao fa ling wen	9495000
+良法善治	liang fa shan zhi	9490000
 大侦探直播	da zhen tan zhi bo	9480000
 约基奇掘金	yue ji qi jue jin	9465000
 暖暖入驻抖音	nuan nuan ru zhu dou yin	9465000
 万项董路	wan xiang dong lu	9455000
+罗小黑战记	luo xiao hei zhan ji	9450000
 尖叫之夜阵容	jian jiao zhi ye zhen rong	9450000
 刘冲土	liu chong tu	9445000
 范丞丞藏锋	fan cheng cheng cang feng	9440000
 巴菲特去世	ba fei te qu shi	9440000
 红果	hong guo	9430000
 巩俐大粉脱粉	gong li da fen tuo fen	9430000
+无畏回应休息	wu wei hui ying xiu xi	9410000
 文吉儿打码	wen ji er da ma	9395000
 李敏镐回春	li min gao hui chun	9385000
 逐玉	zhu yu	9350000
 盼雨无眠	pan yu wu mian	9340000
+黎姿冠夫姓	li zi guan fu xing	9315000
 比伯美国姜潮	bi bo mei guo jiang chao	9290000
 太阳鹈鹕交易	tai yang ti hu jiao yi	9260000
+疾风劲草	ji feng jing cao	9255000
