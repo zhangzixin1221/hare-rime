@@ -9,3 +9,6 @@ build/
 userdb/
 sync/
 .DS_Store
+
+# 万象原始词库（可重新下载，不入库）
+data/wanxiang/

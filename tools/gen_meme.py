@@ -22,7 +22,8 @@ MIN_WEIGHT = 6_000_000
 
 
 def main():
-    load_overrides(os.path.join(ROOT, "data", "pinyin_overrides.tsv"))
+    load_overrides(os.path.join(ROOT, "data", "pinyin_overrides_generated.tsv"),
+                   os.path.join(ROOT, "data", "pinyin_overrides.tsv"))
     rows, skipped = [], []
     seen = set()
     with open(SRC, encoding="utf-8") as f:

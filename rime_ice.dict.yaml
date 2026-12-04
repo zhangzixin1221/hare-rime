@@ -18,6 +18,9 @@ import_tables:
   - cn_dicts/term_acg     # 番剧、二次元、游戏
   - cn_dicts/term_place_cn    # 全国省级/地级市/名景
   - cn_dicts/term_place_world # 国外国家/首都/城市地标
+  - cn_dicts/term_place_wanxiang  # 万象地名库（8.9 万条，CC BY 4.0）
+  - cn_dicts/term_name_wanxiang   # 万象名人/艺人（3.6 万条，CC BY 4.0）
+  - cn_dicts/wordfreq_wanxiang    # 万象 2–4 字高频词，校准 base 排序（CC BY 4.0）
   - cn_dicts/term_paper   # 论文与学位写作
   - cn_dicts/term_life    # 校园、职场、公文、生活
   - cn_dicts/8105     # 字表

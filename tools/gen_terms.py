@@ -55,7 +55,8 @@ def load_common():
 
 
 def main():
-    load_overrides(os.path.join(ROOT, "data", "pinyin_overrides.tsv"))
+    load_overrides(os.path.join(ROOT, "data", "pinyin_overrides_generated.tsv"),
+                   os.path.join(ROOT, "data", "pinyin_overrides.tsv"))
     common = load_common()
     print("主词库索引 %d 条" % len(common))
 

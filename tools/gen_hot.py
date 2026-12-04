@@ -124,7 +124,7 @@ def main():
     args = ap.parse_args()
 
     today = args.date or datetime.now(CST).strftime("%Y-%m-%d")
-    load_overrides(OVERRIDES)
+    load_overrides(os.path.join(ROOT, "data", "pinyin_overrides_generated.tsv"), OVERRIDES)
 
     picked = {}
     errors = {}

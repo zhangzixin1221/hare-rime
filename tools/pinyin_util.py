@@ -11,18 +11,20 @@ CJK_RE = re.compile(r"^[\u3400-\u4dbf\u4e00-\u9fff]+$")
 OVERRIDES = {}
 
 
-def load_overrides(path):
-    try:
-        with open(path, encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if not line or line.startswith("#"):
-                    continue
-                parts = line.split("\t")
-                if len(parts) >= 2 and parts[1].strip():
-                    OVERRIDES[parts[0]] = parts[1].strip()
-    except FileNotFoundError:
-        pass
+def load_overrides(*paths):
+    """按传入顺序加载，后面的覆盖前面的（手写表应放最后）。"""
+    for path in paths:
+        try:
+            with open(path, encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line or line.startswith("#"):
+                        continue
+                    parts = line.split("\t")
+                    if len(parts) >= 2 and parts[1].strip():
+                        OVERRIDES[parts[0]] = parts[1].strip()
+        except FileNotFoundError:
+            pass
     return OVERRIDES
 
 

@@ -14,7 +14,7 @@ LOOSE_CODE_RE = re.compile(r"^[A-Za-z]+(?: [A-Za-z]+)*$")
 CJK_RE = re.compile(r"^[\u3400-\u4dbf\u4e00-\u9fff\U00020000-\U0003134f·]+$")
 # 只对自有词库做严格检查；上游词库按它自己的规矩来
 STRICT = {"cn_dicts/hot.dict.yaml", "cn_dicts/meme.dict.yaml"}
-STRICT_PREFIX = "cn_dicts/term_"
+STRICT_PREFIX = ("cn_dicts/term_", "cn_dicts/wordfreq_")
 
 errors = []
 warnings = []
@@ -38,7 +38,7 @@ def read_head(path):
 
 def check_dict(path):
     rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
-    strict = rel in STRICT or rel.startswith(STRICT_PREFIX)
+    strict = rel in STRICT or any(rel.startswith(x) for x in STRICT_PREFIX)
     head, body = read_head(path)
     if not any(l.startswith("---") for l in head):
         errors.append("%s: 缺少 YAML 头 ---" % path)
@@ -78,8 +78,8 @@ def check_dict(path):
 def main():
     dicts = []
     for dirpath, _, files in os.walk(ROOT):
-        if ".git" in dirpath:
-            continue
+        if ".git" in dirpath or os.sep + "wanxiang" in dirpath:
+            continue  # data/wanxiang 是万象原始词库，格式不同，不参与自检
         for fn in files:
             if fn.endswith(".dict.yaml"):
                 dicts.append(os.path.join(dirpath, fn))
