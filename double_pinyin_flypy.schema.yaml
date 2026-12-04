@@ -82,7 +82,9 @@ engine:
   filters:
     - lua_filter@*corrector                         # 错音错字提示
     - lua_filter@*autocap_filter                    # 英文自动大写
+    - lua_filter@*v_filter                          # v 模式 symbols 优先
     - lua_filter@*pin_cand_filter                   # 置顶候选项（顺序要求：置顶候选项 > Emoji > 简繁切换）
+    - lua_filter@*long_word_filter                  # 长词优先（顺序要求：长词优先 > Emoji）
     - lua_filter@*reduce_english_filter             # 降低部分英语单词在候选项的位置
     - simplifier@emoji                              # Emoji
     - simplifier@traditionalize                     # 简繁切换
@@ -91,13 +93,13 @@ engine:
 
 # Lua 配置: 日期、时间、星期、ISO 8601、时间戳的触发关键字
 date_translator:
-  date: date            # 日期： 2022-11-29
-  time: time            # 时间： 18:13
-  week: week            # 星期： 星期二
-  datetime: datetime    # ISO 8601： 2022-11-29T18:13:11+08:00
-  timestamp: timestamp  # 时间戳： 1669716794
-  datezh: datezh        # 中文日期： 二〇二六年二月二十五日 | 二零二六年二月二十五日
-  dateen: dateen        # 英文日期： 英式 8 March 2026 | 美式 March 8, 2026
+  date: rq              # 日期： 2022-11-29（与紫毫文档一致）
+  time: sj              # 时间： 18:13
+  week: xq              # 星期： 星期二
+  datetime: dt          # ISO 8601： 2022-11-29T18:13:11+08:00
+  timestamp: ts         # 时间戳： 1669716794
+  datezh: rqzh          # 中文日期： 二〇二六年二月二十五日 | 二零二六年二月二十五日
+  dateen: rqen          # 英文日期： 英式 8 March 2026 | 美式 March 8, 2026
 
 
 # Lua 配置：农历
