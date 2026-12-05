@@ -1,8 +1,10 @@
 # hare-rime
 
-给 [紫毫 Hare](https://hareime.com)（iOS 上的 Rime 输入法）用的 Rime 方案仓库：**白霜拼音词库 + 白霜细胞词库 + 网络梗词库 + 每天自动更新的官媒事件词**。
+一套**通用**的 Rime 配置目录：**白霜拼音词库 + 白霜细胞词库 + 网络梗词库 + 每天自动更新的官媒事件词**，方案固定为**雾凇拼音 · 小鹤双拼**（26 键全键盘）。
 
-紫毫可以直接把这个仓库当远程方案导入，并设成每天自动更新——仓库每天有新提交，手机上的词库就跟着更新。
+仓库名沿用了最早给 iOS 紫毫做导入包时的名字，内容本身和输入法前端无关：Windows 小狼毫、macOS 鼠须管、Linux fcitx5-rime / ibus-rime、安卓同文 / 小企鹅 / Hamster、iOS 紫毫 / iRime 都能直接使用。
+
+仓库根目录就是 Rime「用户文件夹」的内容，不是构建产物——`build/`、`*.bin` 不入库，首次部署时由前端自己编译。词库由 GitHub Actions 每天提交一次，能自动更新的前端（手机端 App 一般都有）设成每天同步即可，桌面端用 `git pull` + 重新部署。
 
 | 内容 | 条数 | 说明 |
 |---|---|---|
@@ -19,15 +21,44 @@
 
 合计约 **168 万条**（去重）。
 
-方案只有一个：**雾凇拼音 · 小鹤双拼**的 schema（26 键全键盘），词库换成了白霜。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快。
+方案只有一个：**雾凇拼音 · 小鹤双拼**的 schema（26 键全键盘），词库换成了白霜。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快；需要全拼或九宫格的话，从 [iDvel/rime-ice](https://github.com/iDvel/rime-ice) 上游取回对应的 `*.schema.yaml`。
 
 词库只存一份全拼码，双拼的拼写由方案在设备上编译时换算（`prism: double_pinyin_flypy`），所以热词、梗词对双拼自动生效，不需要另做一份双拼词库。
 
-快捷输入与紫毫文档一致：`rq` 日期、`sj` 时间、`xq` 星期、`dt` 日期时间、`nl` 农历、`R1234` 大写金额、`U62fc` Unicode、`v`+首字母打符号。
+快捷输入（雾凇拼音默认映射）：`rq` 日期、`sj` 时间、`xq` 星期、`dt` 日期时间、`nl` 农历、`R1234` 大写金额、`U62fc` Unicode、`v`+首字母打符号。
 
 ---
 
-## 在紫毫里导入
+## 支持的前端
+
+| 平台 | 前端 | 使用方式 |
+|---|---|---|
+| Windows | 小狼毫 Weasel | 放进 `%APPDATA%\Rime` 后托盘菜单「重新部署」 |
+| macOS | 鼠须管 Squirrel | 放进 `~/Library/Rime` 后菜单栏「重新部署」 |
+| Linux | fcitx5-rime / ibus-rime | 放进用户目录后触发重新部署 |
+| Android | 同文 Trime / 小企鹅 / Hamster | App 内导入，或放进 App 的用户目录再「部署」 |
+| iOS | 紫毫 / iRime | App 内从 GitHub 导入仓库 |
+
+前端需要支持 Lua：雾凇的日期、计算器、大写金额等功能都由 `lua/` 下的脚本实现，Rime 版本太老或精简版前端会缺这些功能（不影响基本输入）。
+
+## 安装
+
+### 桌面三平台（通用）
+
+1. 备份现有 Rime 用户文件夹（整个目录改名即可），下面路径按前端区分：
+   - Windows：`%APPDATA%\Rime`
+   - macOS：`~/Library/Rime`
+   - Linux fcitx5-rime：`~/.local/share/fcitx5/rime`；ibus-rime：`~/.config/ibus/rime`（各发行版可能不同，以实际配置为准）
+2. 把本仓库的文件放进该目录（`git clone` 后把子目录里的内容挪到根目录，或下载 zip 解压覆盖）。
+3. 重新部署：小狼毫在托盘图标右键 →「重新部署」，鼠须管在菜单栏 →「重新部署」，Linux 用 `fcitx5 -r` 或输入法设置里的重新部署。
+4. 等编译完。首次要编译 40 多 MB 的全量词库，桌面通常 1–5 分钟，老机器更久；编译期间输入法可能没反应，属正常。
+5. 方案选单（F4 或 Ctrl+反引号）里只剩「小鹤双拼」一个方案。
+
+> 这套配置会覆盖同名文件（`default.yaml`、`double_pinyin_flypy.schema.yaml`、`rime_ice.dict.yaml` 等）。如果已经有自己的雾凇配置、只想换词库：备份后只拷 `cn_dicts/`、`en_dicts/`、`rime_ice.dict.yaml`，再把 schema 的 `translator/dictionary` 指到 `rime_ice`。
+
+### iOS / 手机端
+
+以紫毫（[hareime.com](https://hareime.com)）为例，它是手机端里对「从 GitHub 导入」支持最完整的：
 
 1. 确认仓库是公开的：`https://github.com/zhangzixin1221/hare-rime`。
 2. 紫毫 App →「方案」→ 添加（+）→「从 GitHub 导入」。
@@ -38,7 +69,14 @@
 
 > 导入的是独立方案，不动紫毫内置的雾凇拼音。想回退：切回内置「雾凇拼音」，把导入的仓库方案删掉即可。
 
-验证（键位按小鹤双拼）：打 `gw li` 出「给力」、`ji ni td mw` 出「鸡你太美」、`jntm` 应在「鸡你太美」一类梗词上；再打当天官媒事件词的双拼码看是否在首位。
+其他前端：App 里找「方案 / 部署 / 从 GitHub 订阅」入口，仓库填 `zhangzixin1221/hare-rime`、分支 `main`；没有这个入口的，把仓库文件放进 App 的用户目录再点「部署」。安卓端同样要下 40 多 MB 词库，首次编译比 iOS 慢一些。
+
+验证（键位按小鹤双拼，任何前端都适用）：打 `gw li` 出「给力」、`ji ni td mw` 出「鸡你太美」，`jntm` 应落在「鸡你太美」一类梗词上；再打当天官媒事件词的双拼码看是否在前排。
+
+### 自动更新
+
+- 手机端（紫毫等）：在方案详情里把自动更新设为每天，App 会自己拉取并重新部署。
+- 桌面端：Rime 没有内置的定时拉取。用系统计划任务（Windows 任务计划 / macOS launchd / Linux cron）每天执行 `git -C <用户文件夹> pull`，有更新再触发一次重新部署；没有新提交时可以跳过，避免白编译。
 
 ---
 
@@ -50,7 +88,7 @@
 2. `tools/gen_terms.py`：`data/terms/*.tsv` → `cn_dicts/term_*.dict.yaml`（同上，幂等）。
 3. `tools/gen_hot.py`：抓 5 家官媒要闻 → 多源共识抽事件词 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
 4. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，出错就不提交。
-5. 有变化才 commit + push；没变化就留空，手机上也不会白重部署一次。
+5. 有变化才 commit + push；没变化就留空，前端也不会白重部署一次。
 
 热词权重按「几家官媒同时报 + 页面名次」算（6,000,000–9,500,000），4 家同报的事件排在 2 家前面；同一个词当天权重固定，不随天数变化。
 
@@ -87,7 +125,7 @@ python tools/import_cells.py   # 过滤、重赋权，生成 cn_dicts/cell_*
 
 **加自己的短语**：改 `custom_phrase_double.txt`，每行 `词<TAB>双拼码<TAB>权重`，例如 `家庭地址<TAB>jxtpdz<TAB>100`（小鹤键位：ia→x、a→a）。改完重新部署即可，不需要联网。
 
-**词库体积**：仓库文本约 43 MB、压缩后约 14.9 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——紫毫「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
+**词库体积**：仓库文本约 42 MB、压缩后约 14 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——手机端「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
 
 如果要缩到 10 MB，把腾讯词向量（98 万条三字以上词，权重固定 100，单占 1/3 体积）去掉：删除 `cn_dicts/tencent.dict.yaml`，并把 `rime_ice.dict.yaml` 里 `- cn_dicts/tencent` 注释掉。
 
@@ -119,6 +157,7 @@ python tools/check_dicts.py   # 自检，0 个错误才算过
 - **多音字**靠 pypinyin 词组注音，个别会错，用 `data/pinyin_overrides.tsv` 修。
 - **部署开销**：首次编译全量词库比较久；之后每天只重编热词词典，通常几秒到十几秒。
 - **细胞词库是粗分类。** 白霜的 `cn_dicts_cell` 按主题粗分，个别词会串类（数理化表里混进过角色名）。遇到写进 `data/cells/blocklist.txt`，重跑 `import_cells.py` 永久排除。
+- **桌面端不自动更新。** 手机端 App 有内置的每日同步；桌面端需要自己做计划任务拉取（见「自动更新」）。
 - 官媒页面会改版、会被限流。任一源失败只少那一份数据（共识门槛自动变高，宁少不乱），全部源失败则保留旧热词，不会把词库写坏。
 
 ---
@@ -126,8 +165,8 @@ python tools/check_dicts.py   # 自检，0 个错误才算过
 ## 许可与致谢
 
 - 本仓库是 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)（雾凇拼音）的衍生配置，按其 **GPL-3.0** 许可发布，`LICENSE` 为上游原文。
-- 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）。
+- 方案配置的基线来自紫毫公开的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`）：去掉部件拆字、候选 5 个等。这份基线本身是标准 Rime 配置，不绑定任何前端。
 - `cn_dicts/base`、`ext` 与九个 `cell_*` 词库来自 [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost)（白霜拼音，GPL-3.0）。白霜用 7.45 亿字语料重算字频词频，[第三方评测](https://github.com/gaboolic/rime-schema-compare)（2026-11-30）整句正确率 75.0%、文字正确率 95.5%，挂万象模型后 82.95%/97.1%。本仓库把权重 ×20 以对齐自己的百万级体系，并按主题过滤了细胞词库，未整体分发其词库。
 - 热词抓取脚本与 `data/memes.tsv` 为本仓库原创，同样按 GPL-3.0 发布。
 - 三份 `*_wanxiang.dict.yaml`、`data/pinyin_overrides_generated.tsv` 与 `cn_en_flypy.txt` 里的中英混输段由 [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) 的词库数据转换而来，原数据按 **CC BY 4.0** 发布；这里只取了地名、人名、多音字/错音表和 3–4 字词频子集，未整体分发其词库。
-- 紫毫是 [hareime.com](https://hareime.com) 的作品，本仓库与作者无关，只是按它的公开导入格式做的方案。
+- 紫毫是 [hareime.com](https://hareime.com) 的作品，本仓库与作者无关，只是借用了它的公开导入格式与配置基线。

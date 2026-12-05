@@ -1,4 +1,4 @@
-# Hare 的英文方案补丁。
+# 英文方案补丁（通用，任何 Rime 前端都按这份 patch 生效）。
 patch:
   # 专用英文模式：边打边补全，这里的词库就是英文输入的词库。中文下的中英混输
   # 走的是小鹤双拼方案里的 melt_eng 次翻译器，那里仍然关着补全，免得每个
@@ -8,7 +8,6 @@ patch:
   # （derive/^([a-z]{n})/\U$1/）。它们只服务 GIthub、JAVascript 这类写法，却让拼写索引
   # melt_eng.prism.bin 大了好几倍。首字母大写（Hello）和全大写（WIFI）两条保留：
   # 中文模式下大写字母会进入组字，去掉它们 Hello、Github、Iphone 就没有英文候选了。
-  # 对比数据见 tasks/typing-overhaul/README.md 第 24 轮（checks/run-dict-variant-probe.sh）。
   # 补丁只能整体替换展开后的列表：上游改动 algebra_common 时需要重新生成这一段。
   speller/algebra:
     - "derive/1([4-7|9])/$1teen/"

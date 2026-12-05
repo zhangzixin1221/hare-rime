@@ -93,7 +93,7 @@ engine:
 
 # Lua 配置: 日期、时间、星期、ISO 8601、时间戳的触发关键字
 date_translator:
-  date: rq              # 日期： 2022-11-29（与紫毫文档一致）
+  date: rq              # 日期： 2022-11-29（雾凇拼音默认映射）
   time: sj              # 时间： 18:13
   week: xq              # 星期： 星期二
   datetime: dt          # ISO 8601： 2022-11-29T18:13:11+08:00

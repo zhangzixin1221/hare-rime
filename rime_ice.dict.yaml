@@ -1,5 +1,5 @@
-# Hare 的 rime_ice.dict.yaml，部署时覆盖下载来的同名文件。
-# 与上游的差别只在注释：腾讯词库的挂载评测记录见下方 import_tables。
+# 本仓库的 rime_ice.dict.yaml：import_tables 的先后顺序就是同码词的权重优先级。
+# 与上游 iDvel/rime-ice 的差别只在注释：腾讯词库的挂载评测记录见下方 import_tables。
 # Rime dictionary
 # encoding: utf-8
 
