@@ -1,12 +1,14 @@
 # hare-rime
 
-给 [紫毫 Hare](https://hareime.com)（iOS 上的 Rime 输入法）用的 Rime 方案仓库：**雾凇拼音全量词库 + 网络梗词库 + 每天自动更新的官媒事件词**。
+给 [紫毫 Hare](https://hareime.com)（iOS 上的 Rime 输入法）用的 Rime 方案仓库：**白霜拼音词库 + 白霜细胞词库 + 网络梗词库 + 每天自动更新的官媒事件词**。
 
 紫毫可以直接把这个仓库当远程方案导入，并设成每天自动更新——仓库每天有新提交，手机上的词库就跟着更新。
 
 | 内容 | 条数 | 说明 |
 |---|---|---|
-| `cn_dicts/base` `ext` `tencent` `8105` `others` | 约 187 万 | 雾凇拼音全量，和紫毫内置方案同源同量级（含腾讯词向量 98 万条） |
+| `cn_dicts/base` `ext` | 约 60 万 | 白霜拼音词库，雾凇衍生、7.45 亿字语料重算字频词频；权重已 ×20 对齐本仓库百万级体系，见 `tools/import_frost.py` |
+| `cn_dicts/tencent.dict.yaml` | 98 万 | 腾讯词向量补充（权重固定 100） |
+| `cn_dicts/cell_*.dict.yaml` | 84,391 | 白霜细胞词库：数理化 28,918、文学诗词 25,857、成语 15,514、历史 5,409、地名机构 4,090、地理 2,115、工业产品 1,152、热词 1,013、动物 323 |
 | `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
 | `cn_dicts/hot.dict.yaml` | 每日 20–60 | 新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻里，多家同时报的核心事件词，保留 30 天滚动 |
 | `cn_dicts/term_*.dict.yaml` | 2185 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、论文写作 54、校园职场生活 183、地名 547（国内，含学校与家乡区县）+ 403（国外） |
@@ -15,9 +17,9 @@
 | `cn_dicts/wordfreq_wanxiang.dict.yaml` | 50,000 | 万象 3–4 字实词，只收主库没有的词（不改已有排序） |
 | `en_dicts/cn_en_flypy.txt` | 1,747 | 中英混输（`A股`、`3D打印`、`USB接口`），含万象 mixed 294 条 |
 
-合计约 **196 万条**。
+合计约 **168 万条**（去重）。
 
-方案只有一个：**雾凇拼音 · 小鹤双拼**（26 键全键盘）。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快。
+方案只有一个：**雾凇拼音 · 小鹤双拼**的 schema（26 键全键盘），词库换成了白霜。全拼（`rime_ice`）和九宫格（`t9`）方案已从仓库删掉，文件更少、部署更快。
 
 词库只存一份全拼码，双拼的拼写由方案在设备上编译时换算（`prism: double_pinyin_flypy`），所以热词、梗词对双拼自动生效，不需要另做一份双拼词库。
 
@@ -60,6 +62,17 @@ python tools/import_wanxiang.py         # 转成 cn_dicts/term_place_wanxiang �
 python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flypy.txt
 ```
 
+白霜的词库（base/ext 与九个细胞词库）同样手动重建：
+
+```bash
+python tools/fetch_frost.py    # 下载白霜 base/ext 到 data/frost/raw/（不入库）
+python tools/import_frost.py   # 权重 ×20，生成 cn_dicts/base、ext
+python tools/fetch_cells.py    # 下载白霜细胞词库到 data/cells/raw/（不入库）
+python tools/import_cells.py   # 过滤、重赋权，生成 cn_dicts/cell_*
+```
+
+细胞词库的取舍：白霜原表约 80% 的词权重是 0（自动凑数），短词只收权重 ≥ 1 的；4 字以上长术语同码竞争小，权重 0 也收；成语再过一遍新华字典成语表（`data/cells/idiom_whitelist.txt`）。遇到串类的词写进 `data/cells/blocklist.txt`，重跑 `import_cells.py` 即可排除。
+
 手动跑一次：仓库 Actions 页 →「每日热词」→ Run workflow。
 
 ---
@@ -74,7 +87,7 @@ python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flyp
 
 **加自己的短语**：改 `custom_phrase_double.txt`，每行 `词<TAB>双拼码<TAB>权重`，例如 `家庭地址<TAB>jxtpdz<TAB>100`（小鹤键位：ia→x、a→a）。改完重新部署即可，不需要联网。
 
-**词库体积**：仓库文本 48.5 MB、压缩后约 16.4 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——紫毫「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
+**词库体积**：仓库文本约 43 MB、压缩后约 14.9 MB。白天网络（~200 KB/s）约 70 秒下完；晚高峰可能只有 10–20 KB/s，就要 10 分钟以上——紫毫「检查更新」在这时会像没反应，属于网络问题不是仓库问题。
 
 如果要缩到 10 MB，把腾讯词向量（98 万条三字以上词，权重固定 100，单占 1/3 体积）去掉：删除 `cn_dicts/tencent.dict.yaml`，并把 `rime_ice.dict.yaml` 里 `- cn_dicts/tencent` 注释掉。
 
@@ -90,6 +103,8 @@ python tools/gen_hot.py       # 抓官媒要闻、生成事件词库（需要能
 python tools/check_dicts.py   # 自检，0 个错误才算过
 ```
 
+白霜底库与细胞词库不在每日任务里，发新版时手动跑 `fetch_frost.py` → `import_frost.py`、`fetch_cells.py` → `import_cells.py`，再跑一次 `check_dicts.py`。
+
 `tools/gen_hot.py --dry-run` 只打印统计不写文件；`--date 2026-12-05`、`--sources xinhua,people` 可固定日期 / 只跑指定官媒复现。
 
 `data/hot_stopwords.txt` 是通用公文词停用表（中国、发展、建设这类天天上标题的词），`data/hot_blacklist.txt` 是人工黑名单：一行一个词，命中就既不进热词库，也会从 `data/hot_state.tsv` 滚动池里删掉，避免 30 天内反复出现。
@@ -103,6 +118,7 @@ python tools/check_dicts.py   # 自检，0 个错误才算过
 - **拉丁字母/数字梗收不了**（yyds、city不city、3Q 之类）。Rime 词典的编码必须是拼音，这类词要单独做英文/缩写方案，本仓库没做。
 - **多音字**靠 pypinyin 词组注音，个别会错，用 `data/pinyin_overrides.tsv` 修。
 - **部署开销**：首次编译全量词库比较久；之后每天只重编热词词典，通常几秒到十几秒。
+- **细胞词库是粗分类。** 白霜的 `cn_dicts_cell` 按主题粗分，个别词会串类（数理化表里混进过角色名）。遇到写进 `data/cells/blocklist.txt`，重跑 `import_cells.py` 永久排除。
 - 官媒页面会改版、会被限流。任一源失败只少那一份数据（共识门槛自动变高，宁少不乱），全部源失败则保留旧热词，不会把词库写坏。
 
 ---
@@ -110,7 +126,8 @@ python tools/check_dicts.py   # 自检，0 个错误才算过
 ## 许可与致谢
 
 - 本仓库是 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)（雾凇拼音）的衍生配置，按其 **GPL-3.0** 许可发布，`LICENSE` 为上游原文。
-- 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）；词库数据已同步到 rime-ice 上游 2026-12 版本（`88bf44d`）。
+- 配置基线取自紫毫公布的 [雾凇拼音改动包](https://hareime.com/rime-ice)（上游版本 `iDvel/rime-ice@75e6572`），保证和 App 内键盘行为一致（去掉部件拆字、候选 5 个等）。
+- `cn_dicts/base`、`ext` 与九个 `cell_*` 词库来自 [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost)（白霜拼音，GPL-3.0）。白霜用 7.45 亿字语料重算字频词频，[第三方评测](https://github.com/gaboolic/rime-schema-compare)（2026-11-30）整句正确率 75.0%、文字正确率 95.5%，挂万象模型后 82.95%/97.1%。本仓库把权重 ×20 以对齐自己的百万级体系，并按主题过滤了细胞词库，未整体分发其词库。
 - 热词抓取脚本与 `data/memes.tsv` 为本仓库原创，同样按 GPL-3.0 发布。
 - 三份 `*_wanxiang.dict.yaml`、`data/pinyin_overrides_generated.tsv` 与 `cn_en_flypy.txt` 里的中英混输段由 [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) 的词库数据转换而来，原数据按 **CC BY 4.0** 发布；这里只取了地名、人名、多音字/错音表和 3–4 字词频子集，未整体分发其词库。
 - 紫毫是 [hareime.com](https://hareime.com) 的作品，本仓库与作者无关，只是按它的公开导入格式做的方案。

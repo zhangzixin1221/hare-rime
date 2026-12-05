@@ -1,0 +1,4106 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# ------- 地名与机构（白霜细胞词库） -------
+# 来源：白霜拼音 https://github.com/gaboolic/rime-frost 的 cn_dicts_cell/place（GPL-3.0）
+# 由 tools/import_cells.py 过滤、重赋权生成，勿手改
+---
+name: cell_place
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+华师	hua shi	3000000
+大學	da xue	2999511
+小北	xiao bei	2999022
+米处	mi chu	2998533
+福德	fu de	2998044
+点处	dian chu	2997555
+华兴	hua xing	2997066
+锦里	jin li	2996577
+国博	guo bo	2996088
+没处	mei chu	2995599
+下沙	xia sha	2995110
+新南	xin nan	2994621
+归处	gui chu	2994132
+重光	chong guang	2993643
+田村	tian cun	2993154
+西乡	xi xiang	2992665
+近江	jin jiang	2992176
+尚处	shang chu	2991687
+洪河	hong he	2991198
+泰达	tai da	2990709
+北碚	bei bei	2990220
+石溪	shi xi	2989731
+美孚	mei fu	2989242
+沙村	sha cun	2988753
+涂山	tu shan	2988264
+红卫	hong wei	2987775
+蔡家	cai jia	2987286
+蓄奴州	xu nu zhou	2986797
+机神城	ji shen cheng	2986308
+南坪	nan ping	2985819
+卫东	wei dong	2985330
+许浩城	xu hao cheng	2984841
+莫角山	mo jiao shan	2984352
+沙口	sha kou	2983863
+城站	cheng zhan	2983374
+亮处	liang chu	2982885
+五山	wu shan	2982396
+民治	min zhi	2981907
+和义	he yi	2981418
+泥岗	ni gang	2980929
+口处	kou chu	2980440
+张士	zhang shi	2979951
+史图馆	shi tu guan	2979462
+金象	jin xiang	2978973
+西丽	xi li	2978484
+西水坡	xi shui po	2977995
+常营	chang ying	2977506
+云水	yun shui	2977017
+黄村	huang cun	2976528
+香蜜	xiang mi	2976039
+久处	jiu chu	2975550
+细处	xi chu	2975061
+夏州城	xia zhou cheng	2974572
+南村	nan cun	2974083
+背荫河	bei yin he	2973594
+可处	ke chu	2973105
+小行	xiao xing	2972616
+奧運	ao yun	2972127
+鹅岭	e ling	2971638
+分洪区	fen hong qu	2971149
+霞浦	xia pu	2970660
+布吉	bu ji	2970171
+北角	bei jiao	2969682
+花溪	hua xi	2969193
+万盛	wan sheng	2968704
+光达	guang da	2968215
+码处	ma chu	2967726
+单处	dan chu	2967237
+彭头山	peng tou shan	2966748
+機場	ji chang	2966259
+卡坦岛	ka tan dao	2965770
+高车	gao che	2965281
+金台	jin tai	2964792
+余处	yu chu	2964303
+分处	fen chu	2963814
+麓湖	lu hu	2963325
+黑处	hei chu	2962836
+文明区	wen ming qu	2962347
+利处	li chu	2961858
+杨思	yang si	2961369
+高崎	gao qi	2960880
+索纳岛	suo na dao	2960391
+极处	ji chu	2959902
+花桥	hua qiao	2959413
+高增	gao zeng	2958924
+福永	fu yong	2958435
+三爻	san yao	2957946
+尼斯河	ni si he	2957457
+非处	fei chu	2956968
+头处	tou chu	2956479
+仍处	reng chu	2955990
+银湖	yin hu	2955501
+徐东	xu dong	2955012
+苏元	su yuan	2954523
+高淳	gao chun	2954034
+张村	zhang cun	2953545
+安河桥北	an he qiao bei	2953056
+东里	dong li	2952567
+景田	jing tian	2952078
+中環	zhong huan	2951589
+达阵区	da zhen qu	2951100
+国创区	guo chuang qu	2950611
+美因河	mei yin he	2950122
+邓家湾	deng jia wan	2949633
+小园	xiao yuan	2949144
+王陵区	wang ling qu	2948655
+叶莫州	ye mo zhou	2948166
+省不省	sheng bu sheng	2947677
+弘徽殿	hong hui dian	2947188
+小双桥	xiao shuang qiao	2946699
+卡迭石	ka die shi	2946210
+统万城	tong wan cheng	2945721
+贾西	jia xi	2945232
+金沙博物馆	jin sha bo wu guan	2944743
+宝幢	bao chuang	2944254
+夏暮岛	xia mu dao	2943765
+土剌河	tu la he	2943276
+于幽州	yu you zhou	2942787
+阿处	a chu	2942298
+静处	jing chu	2941809
+铁炉	tie lu	2941320
+玉洞	yu dong	2940831
+龙霄宫	long xiao gong	2940342
+通产省	tong chan sheng	2939853
+赛洛帝尔省	sai luo di er sheng	2939364
+南联	nan lian	2938875
+秀湖	xiu hu	2938386
+桃江县	tao jiang xian	2937897
+加亚岛	jia ya dao	2937408
+宇和岛	yu he dao	2936919
+格林河	ge lin he	2936430
+弊处	bi chu	2935941
+金洲	jin zhou	2935452
+华新	hua xin	2934963
+晒布	shai bu	2934474
+梅村	mei cun	2933985
+吸能区	xi neng qu	2933496
+侧颈区	ce jing qu	2933007
+加雅岛	jia ya dao	2932518
+鹿鸣馆	lu ming guan	2932029
+阿旁宫	a pang gong	2931540
+僻处	pi chu	2931051
+品处	pin chu	2930562
+长芦	zhang lu	2930073
+灣仔	wan zai	2929584
+五乡	wu xiang	2929095
+严流岛	yan liu dao	2928606
+岩流岛	yan liu dao	2928117
+森提奈岛	sen ti nai dao	2927628
+魏冬河	wei dong he	2927139
+伊萨尔河	yi sa er he	2926650
+强处	qiang chu	2926161
+九亭	jiu ting	2925672
+金峰	jin feng	2925183
+海游馆	hai you guan	2924694
+德涅斯特河	de nie si te he	2924205
+数处	shu chu	2923716
+折处	zhe chu	2923227
+不处	bu chu	2922738
+闲处	xian chu	2922249
+文锦	wen jin	2921760
+溃缩区	kui suo qu	2921271
+湖阳港	hu yang gang	2920782
+乔治王岛	qiao zhi wang dao	2920293
+默兹河	mo zi he	2919804
+哥伦比亚河	ge lun bi ya he	2919315
+野野宫	ye ye gong	2918826
+斯莫尔尼宫	si mo er ni gong	2918337
+岭北行省	ling bei xing sheng	2917848
+虽处	sui chu	2917359
+以处	yi chu	2916870
+异处	yi chu	2916381
+散处	san chu	2915892
+弱处	ruo chu	2915403
+缝处	feng chu	2914914
+学则路	xue ze lu	2914425
+九龍	jiu long	2913936
+鹿山	lu shan	2913447
+三墩	san dun	2912958
+新寨	xin zhai	2912469
+平塔岛	ping ta dao	2911980
+金明馆	jin ming guan	2911491
+奥德河	ao de he	2911002
+佳处	jia chu	2910513
+线处	xian chu	2910024
+梦归处	meng gui chu	2909535
+弯心处	wan xin chu	2909046
+那喀索斯	na ka suo si	2908557
+新宫	xin gong	2908068
+岗顶	gang ding	2907579
+马厂	ma chang	2907090
+诸郡县	zhu jun xian	2906601
+晋语区	jin yu qu	2906112
+富宁县	fu ning xian	2905623
+科尼岛	ke ni dao	2905134
+黑死馆	hei si guan	2904645
+伤膝河	shang xi he	2904156
+人处	ren chu	2903667
+现处	xian chu	2903178
+起处	qi chu	2902689
+浅处	qian chu	2902200
+王处	wang chu	2901711
+尖处	jian chu	2901222
+窝处	wo chu	2900733
+笔处	bi chu	2900244
+双合	shuang he	2899755
+巴沟	ba gou	2899266
+益田	yi tian	2898777
+园岭	yuan ling	2898288
+香港大學	xiang gang da xue	2897799
+玉泉区	yu quan qu	2897310
+裤挂区	ku gua qu	2896821
+塘红乡	tang hong xiang	2896332
+叠衣区	die yi qu	2895843
+锐金旗	rui jin qi	2895354
+宇野港	yu ye gang	2894865
+刘家港	liu jia gang	2894376
+撞击中心	zhuang ji zhong xin	2893887
+琛航岛	chen hang dao	2893398
+图杜岛	tu du dao	2892909
+和槙岛	he dian dao	2892420
+卢邦岛	lu bang dao	2891931
+伊斯帕尼奥拉岛	yi si pa ni ao la dao	2891442
+气膜馆	qi mo guan	2890953
+容安馆	rong an guan	2890464
+哈剌火州	ha la huo zhou	2889975
+凤和宫	feng he gong	2889486
+先处	xian chu	2888997
+斑处	ban chu	2888508
+应处	ying chu	2888019
+缺处	que chu	2887530
+角处	jiao chu	2887041
+营务处	ying wu chu	2886552
+龙华中路	long hua zhong lu	2886063
+横岗	heng gang	2885574
+清湖	qing hu	2885085
+塘朗	tang lang	2884596
+上環	shang huan	2884107
+靖海	jing hai	2883618
+王岗	wang gang	2883129
+轨行区	gui xing qu	2882640
+安第斯地区	an di si di qu	2882151
+玄玉岛	xuan yu dao	2881662
+辟坎岛	pi kan dao	2881173
+石寺河	shi si he	2880684
+尼日河	ni ri he	2880195
+打魂河	da hun he	2879706
+瓜达尔基维尔河	gua da er ji wei er he	2879217
+依吉密河	yi ji mi he	2878728
+赵学州	zhao xue zhou	2878239
+而处	er chu	2877750
+污处	wu chu	2877261
+生处	sheng chu	2876772
+猫藓处	mao xian chu	2876283
+凯里尼亚	kai li ni ya	2875794
+龙泽	long ze	2875305
+昌平西山口	chang ping xi shan kou	2874816
+上塘	shang tang	2874327
+建港	jian gang	2873838
+觀塘	guan tang	2873349
+浦沿	pu yan	2872860
+骑河	qi he	2872371
+泽民	ze min	2871882
+刘潭	liu tan	2871393
+萨尔区	sa er qu	2870904
+工农区	gong nong qu	2870415
+这杆旗	zhe gan qi	2869926
+候餐区	hou can qu	2869437
+大天区	da tian qu	2868948
+旗津岛	qi jin dao	2868459
+罗塔岛	luo ta dao	2867970
+提洛岛	ti luo dao	2867481
+在槙岛	zai dian dao	2866992
+索瑟姆岛	suo se mu dao	2866503
+壶流河	hu liu he	2866014
+卢瓦河	lu wa he	2865525
+浙江省图书馆	zhe jiang sheng tu shu guan	2865036
+葛理安河	ge li an he	2864547
+岩三州	yan san zhou	2864058
+渭等州	wei deng zhou	2863569
+寇泾州	kou jing zhou	2863080
+凉二州	liang er zhou	2862591
+安鹤宫	an he gong	2862102
+东照宫	dong zhao gong	2861613
+根处	gen chu	2861124
+元处	yuan chu	2860635
+已处	yi chu	2860146
+安处	an chu	2859657
+诸处	zhu chu	2859168
+李处	li chu	2858679
+圈处	quan chu	2858190
+尾处	wei chu	2857701
+管处	guan chu	2857212
+面处	mian chu	2856723
+凯尔盖朗	kai er gai lang	2856234
+萨勒赫城	sa lei he cheng	2855745
+俸伯	feng bo	2855256
+曹路	cao lu	2854767
+燕塘	yan tang	2854278
+车陂	che bei	2853789
+庆盛	qing sheng	2853300
+广隆	guang long	2852811
+三溪	san xi	2852322
+鱼珠	yu zhu	2851833
+固戍	gu shu	2851344
+三店	san dian	2850855
+华苑	hua yuan	2850366
+下沙江滨	xia sha jiang bin	2849877
+乐桥	le qiao	2849388
+通化门	tong hua men	2848899
+韦曲南	wei qu nan	2848410
+清川	qing chuan	2847921
+官任	guan ren	2847432
+冬选县	dong xuan xian	2846943
+待议区	dai yi qu	2846454
+柘荣县	zhe rong xian	2845965
+西占区	xi zhan qu	2845476
+桂图旗	gui tu qi	2844987
+目黑区	mu hei qu	2844498
+钟家港	zhong jia gang	2844009
+科钦港	ke qin gang	2843520
+西兰岛	xi lan dao	2843031
+巨济岛	ju ji dao	2842542
+对槙岛	dui dian dao	2842053
+小破岛	xiao po dao	2841564
+乌加河	wu jia he	2841075
+南清河	nan qing he	2840586
+威悉河	wei xi he	2840097
+奥恩河	ao en he	2839608
+默滋河	mo zi he	2839119
+水春河	shui chun he	2838630
+豫二州	yu er zhou	2838141
+摄六宫	she liu gong	2837652
+弘义宫	hong yi gong	2837163
+指处	zhi chu	2836674
+议处	yi chu	2836185
+背处	bei chu	2835696
+逼处	bi chu	2835207
+略处	lve chu	2834718
+群处	qun chu	2834229
+行处	xing chu	2833740
+密处	mi chu	2833251
+弯处	wan chu	2832762
+沟处	gou chu	2832273
+降处	jiang chu	2831784
+峰处	feng chu	2831295
+楼处	lou chu	2830806
+开处	kai chu	2830317
+断处	duan chu	2829828
+孔处	kong chu	2829339
+颈处	jing chu	2828850
+焦处	jiao chu	2828361
+片处	pian chu	2827872
+无曲处	wu qu chu	2827383
+若干处	ruo gan chu	2826894
+卡尔洛维	ka er luo wei	2826405
+伊基托斯	yi ji tuo si	2825916
+莫尔多瓦	mo er duo wa	2825427
+朴次茅斯	pu ci mao si	2824938
+北京大学东门	bei jing da xue dong men	2824449
+沙河高教园	sha he gao jiao yuan	2823960
+上海赛车场	shang hai sai che chang	2823471
+惠南	hui nan	2822982
+大涌	da yong	2822493
+猎德	lie de	2822004
+竹料	zhu liao	2821515
+中新	zhong xin	2821026
+侨香	qiao xiang	2820537
+沙尾	sha wei	2820048
+直沽	zhi gu	2819559
+銅鑼灣	tong luo wan	2819070
+大坪	da ping	2818581
+翠云	cui yun	2818092
+黑石子	hei shi zi	2817603
+文海南路	wen hai nan lu	2817114
+湾家	wan jia	2816625
+开远门	kai yuan men	2816136
+新筑	xin zhu	2815647
+长淮	zhang huai	2815158
+远场区	yuan chang qu	2814669
+火山区	huo shan qu	2814180
+童书区	tong shu qu	2813691
+绒辖乡	rong xia xiang	2813202
+崇义县	chong yi xian	2812713
+产酒区	chan jiu qu	2812224
+内乳区	nei ru qu	2811735
+校总区	xiao zong qu	2811246
+石浦港	shi pu gang	2810757
+罗斯岛	luo si dao	2810268
+广金岛	guang jin dao	2809779
+危危岛	wei wei dao	2809290
+黑月岛	hei yue dao	2808801
+水之七岛	shui zhi qi dao	2808312
+奎屯河	kui tun he	2807823
+惠民河	hui min he	2807334
+喷赤河	pen chi he	2806845
+白棱河	bai leng he	2806356
+鸭川河	ya chuan he	2805867
+解德河	jie de he	2805378
+蜜酒河	mi jiu he	2804889
+丽娃河	li wa he	2804400
+北三州	bei san zhou	2803911
+萨尔州	sa er zhou	2803422
+茂二州	mao er zhou	2802933
+据恒州	ju heng zhou	2802444
+新不伦瑞克省	xin bu lun rui ke sheng	2801955
+燕处	yan chu	2801466
+打处	da chu	2800977
+劣处	lie chu	2800488
+常处	chang chu	2799999
+乐处	le chu	2799510
+流处	liu chu	2799021
+寸处	cun chu	2798532
+君处	jun chu	2798043
+接处	jie chu	2797554
+顶处	ding chu	2797065
+腰处	yao chu	2796576
+落处	luo chu	2796087
+休歇处	xiu xie chu	2795598
+香港入境事务处	xiang gang ru jing shi wu chu	2795109
+沃罗涅什	wo luo nie shen	2794620
+埃迪尔内	ai di er nei	2794131
+德茂	de mao	2793642
+角门东	jiao men dong	2793153
+次渠	ci qu	2792664
+上海汽车城	shang hai qi che cheng	2792175
+龙归	long gui	2791686
+员村	yuan cun	2791197
+宝岗大道	bao gang da dao	2790708
+官湖	guan hu	2790219
+朝安	chao an	2789730
+侨城东	qiao cheng dong	2789241
+湾厦	wan sha	2788752
+大芬	da fen	2788263
+上沙	shang sha	2787774
+赤尾	chi wei	2787285
+华北集团	hua bei ji tuan	2786796
+奥体东	ao ti dong	2786307
+东大九龙湖校区	dong da jiu long hu xiao qu	2785818
+紅磡	hong kan	2785329
+荔景	li jing	2784840
+黃埔	huang pu	2784351
+小什字	xiao shen zi	2783862
+曾家岩	ceng jia yan	2783373
+金竹	jin zhu	2782884
+景芳	jing fang	2782395
+草堂北路	cao tang bei lu	2781906
+蠡墅	li shu	2781417
+东部汽车站	dong bu qi che zhan	2780928
+庄前	zhuang qian	2780439
+大岗	da gang	2779950
+石埠	shi bu	2779461
+科研区	ke yan qu	2778972
+近场区	jin chang qu	2778483
+小白旗	xiao bai qi	2777994
+纽汉区	niu han qu	2777505
+以划区	yi hua qu	2777016
+平塘县	ping tang xian	2776527
+澄海区	cheng hai qu	2776038
+兴乐县	xing le xian	2775549
+曲周县	qu zhou xian	2775060
+限飞区	xian fei qu	2774571
+客语区	ke yu qu	2774082
+法占区	fa zhan qu	2773593
+徽语区	hui yu qu	2773104
+塞语区	sai yu qu	2772615
+完蓝区	wan lan qu	2772126
+大巴山区	da ba shan qu	2771637
+吉婆岛	ji po dao	2771148
+奥臻岛	ao zhen dao	2770659
+而槙岛	er dian dao	2770170
+尼亚岛	ni ya dao	2769681
+神津岛	shen jin dao	2769192
+维尔岛	wei er dao	2768703
+雷瓦岛	lei wa dao	2768214
+以槙岛	yi dian dao	2767725
+与槙岛	yu dian dao	2767236
+里下河	li xia he	2766747
+狗尿馆	gou niao guan	2766258
+关梦河	guan meng he	2765769
+巨角河	ju jiao he	2765280
+卫运河	wei yun he	2764791
+高蒙河	gao meng he	2764302
+特茹河	te ru he	2763813
+望建河	wang jian he	2763324
+校士馆	xiao shi guan	2762835
+山和河	shan he he	2762346
+奥里诺科河	ao li nuo ke he	2761857
+巩乃斯河	gong nai si he	2761368
+西凉州	xi liang zhou	2760879
+冀四州	ji si zhou	2760390
+徐二州	xu er zhou	2759901
+紫蒙州	zi meng zhou	2759412
+寇凉州	kou liang zhou	2758923
+方汉州	fang han zhou	2758434
+朔四州	shuo si zhou	2757945
+印第安那州	yin di an na zhou	2757456
+萧应宫	xiao ying gong	2756967
+寿禧宫	shou xi gong	2756478
+小凉宫	xiao liang gong	2755989
+飞鸾宫	fei luan gong	2755500
+北方省	bei fang sheng	2755011
+杭爱省	hang ai sheng	2754522
+来曼省	lai man sheng	2754033
+上处	shang chu	2753544
+突处	tu chu	2753055
+宽处	kuan chu	2752566
+如处	ru chu	2752077
+偏处	pian chu	2751588
+陆处	lu chu	2751099
+总处	zong chu	2750610
+胸处	xiong chu	2750121
+痴处	chi chu	2749632
+天处	tian chu	2749143
+穴处	xue chu	2748654
+韩处	han chu	2748165
+脚处	jiao chu	2747676
+矮处	ai chu	2747187
+水处	shui chu	2746698
+嘴处	zui chu	2746209
+值处	zhi chu	2745720
+按处	an chu	2745231
+键处	jian chu	2744742
+室处	shi chu	2744253
+精察处	jing cha chu	2743764
+消保处	xiao bao chu	2743275
+标黑处	biao hei chu	2742786
+从细处	cong xi chu	2742297
+断颈处	duan jing chu	2741808
+博尔斯克	bo er si ke	2741319
+朋迪榭里	peng di xie li	2740830
+达纳基尔	da na ji er	2740341
+柳芳	liu fang	2739852
+张郭庄	zhang guo zhuang	2739363
+闵行开发区	min xing kai fa qu	2738874
+春申路	chun shen lu	2738385
+国际客运中心	guo ji ke yun zhong xin	2737896
+北蔡	bei cai	2737407
+赵巷	zhao xiang	2736918
+东方绿舟	dong fang lv zhou	2736429
+黄边	huang bian	2735940
+市桥	shi qiao	2735451
+清塘	qing tang	2734962
+朱村	zhu cun	2734473
+赤湾	chi wan	2733984
+湖贝	hu bei	2733495
+龙胜	long sheng	2733006
+堤角	di jiao	2732517
+轻工大学	qing gong da xue	2732028
+仙林中心	xian lin zhong xin	2731539
+柯士甸	ke shi dian	2731050
+兆康	zhao kang	2730561
+黄花园	huang hua yuan	2730072
+寸滩	cun tan	2729583
+四河	si he	2729094
+广福	guang fu	2728605
+相门	xiang men	2728116
+苏锦	su jin	2727627
+眠山	mian shan	2727138
+浦里	pu li	2726649
+泊里	po li	2726160
+留村	liu cun	2725671
+干身区	gan shen qu	2725182
+星月旗	xing yue qi	2724693
+左半区	zuo ban qu	2724204
+食辣区	shi la qu	2723715
+右京区	you jing qu	2723226
+美占区	mei zhan qu	2722737
+道茵区	dao yin qu	2722248
+剑川县	jian chuan xian	2721759
+南部县	nan bu xian	2721270
+牙门旗	ya men qi	2720781
+湾仔区	wan zai qu	2720292
+邓春区	deng chun qu	2719803
+受拉区	shou la qu	2719314
+单籼区	dan xian qu	2718825
+俄控区	e kong qu	2718336
+德占区	de zhan qu	2717847
+温杯区	wen bei qu	2717358
+逆挂区	ni gua qu	2716869
+区和区	qu he qu	2716380
+立幡旗	li fan qi	2715891
+英占区	ying zhan qu	2715402
+进板区	jin ban qu	2714913
+曲逆县	qu ni xian	2714424
+造浪区	zao lang qu	2713935
+意语区	yi yu qu	2713446
+江八县	jiang ba xian	2712957
+仁多乡	ren duo xiang	2712468
+同谷县	tong gu xian	2711979
+小莱县	xiao lai xian	2711490
+守半区	shou ban qu	2711001
+观演区	guan yan qu	2710512
+武汉东湖开发区	wu han dong hu kai fa qu	2710023
+阿拉善旗	a la shan qi	2709534
+中国新疆地区	zhong guo xin jiang di qu	2709045
+运城地区	yun cheng di qu	2708556
+右荫桂旗	you yin gui qi	2708067
+海南特区	hai nan te qu	2707578
+接收缓冲区	jie shou huan chong qu	2707089
+清澜港	qing lan gang	2706600
+大逃港	da tao gang	2706111
+从灰港	cong hui gang	2705622
+察地港	cha di gang	2705133
+安徽省委	an hui sheng wei	2704644
+赵述岛	zhao shu dao	2704155
+西表岛	xi biao dao	2703666
+被槙岛	bei dian dao	2703177
+比主岛	bi zhu dao	2702688
+马代选岛	ma dai xuan dao	2702199
+泊言馆	po yan guan	2701710
+库拉河	ku la he	2701221
+协生馆	xie sheng guan	2700732
+德剑馆	de jian guan	2700243
+奥卡河	ao ka he	2699754
+涅曼河	nie man he	2699265
+再春馆	zai chun guan	2698776
+德尔河	de er he	2698287
+西洱河	xi er he	2697798
+鄂嫩河	e nen he	2697309
+北汝河	bei ru he	2696820
+编译馆	bian yi guan	2696331
+梭罗河	suo luo he	2695842
+炙川河	zhi chuan he	2695353
+冷残河	leng can he	2694864
+美茵河	mei yin he	2694375
+杨峪河	yang yu he	2693886
+威希河	wei xi he	2693397
+瓦罕河	wa han he	2692908
+美国国家档案馆	mei guo guo jia dang an guan	2692419
+俄罗斯国家图书馆	e luo si guo jia tu shu guan	2691930
+诸萨州	zhu sa zhou	2691441
+蒲慕州	pu mu zhou	2690952
+雍二州	yong er zhou	2690463
+迁舒州	qian shu zhou	2689974
+和凉州	he liang zhou	2689485
+于灵州	yu ling zhou	2688996
+余吾州	yu wu zhou	2688507
+盖二州	gai er zhou	2688018
+益二州	yi er zhou	2687529
+阿法州	a fa zhou	2687040
+杨善州	yang shan zhou	2686551
+在麟州	zai lin zhou	2686062
+在瀚州	zai han zhou	2685573
+围盐州	wei yan zhou	2685084
+为麟州	wei lin zhou	2684595
+驾寒宫	jia han gong	2684106
+幸植宫	xing zhi gong	2683617
+版凉宫	ban liang gong	2683128
+初进宫	chu jin gong	2682639
+秋筱宫	qiu xiao gong	2682150
+比罗宫	bi luo gong	2681661
+桂离宫	gui li gong	2681172
+庄孝宫	zhuang xiao gong	2680683
+昭台宫	zhao tai gong	2680194
+产业省	chan ye sheng	2679705
+开普省	kai pu sheng	2679216
+塞纳省	sai na sheng	2678727
+即多省	ji duo sheng	2678238
+省水省	sheng shui sheng	2677749
+要处	yao chu	2677260
+玄处	xuan chu	2676771
+底处	di chu	2676282
+歪处	wai chu	2675793
+野处	ye chu	2675304
+红处	hong chu	2674815
+重处	zhong chu	2674326
+电处	dian chu	2673837
+酣处	han chu	2673348
+沿处	yan chu	2672859
+虚处	xu chu	2672370
+包处	bao chu	2671881
+入处	ru chu	2671392
+轴处	zhou chu	2670903
+兴处	xing chu	2670414
+葬处	zang chu	2669925
+店处	dian chu	2669436
+卑处	bei chu	2668947
+稍处	shao chu	2668458
+疼处	teng chu	2667969
+框处	kuang chu	2667480
+得处	de chu	2666991
+坐处	zuo chu	2666502
+窗处	chuang chu	2666013
+老处	lao chu	2665524
+坡处	po chu	2665035
+字处	zi chu	2664546
+区处	qu chu	2664057
+节处	jie chu	2663568
+拟处	ni chu	2663079
+肘处	zhou chu	2662590
+响处	xiang chu	2662101
+杆处	gan chu	2661612
+光射处	guang she chu	2661123
+霍叔处	huo shu chu	2660634
+停车处	ting che chu	2660145
+滴酸处	di suan chu	2659656
+绝险处	jue xian chu	2659167
+冥灵处	ming ling chu	2658678
+鬼佛处	gui fu chu	2658189
+积粟处	ji su chu	2657700
+少数几处	shao shu ji chu	2657211
+和平里北街	he ping li bei jie	2656722
+黄渠	huang qu	2656233
+西小口	xi xiao kou	2655744
+枣营	zao ying	2655255
+徐泾东	xu jing dong	2654766
+剑川路	jian chuan lu	2654277
+塘坑	tang keng	2653788
+大沙地	da sha di	2653299
+双岗	shuang gang	2652810
+桂城	gui cheng	2652321
+世纪莲	shi ji lian	2651832
+岗厦	gang sha	2651343
+后瑞	hou rui	2650854
+正方中路	zheng fang zhong lu	2650365
+南大仙林校区	nan da xian lin xiao qu	2649876
+金鐘	jin zhong	2649387
+九龍塘	jiu long tang	2648898
+石硤尾	shi xia wei	2648409
+藍田	lan tian	2647920
+石門	shi men	2647431
+七堡	qi bao	2646942
+四号街	si hao jie	2646453
+黄泥川	huang ni chuan	2645964
+锦城广场	jin cheng guang chang	2645475
+惠王陵	hui wang ling	2644986
+十陵	shi ling	2644497
+簇锦	cu jin	2644008
+蠡口	li kou	2643519
+西山公园	xi shan gong yuan	2643030
+科技路	ke ji lu	2642541
+储酒区	chu jiu qu	2642052
+无猫区	wu mao qu	2641563
+程学旗	cheng xue qi	2641074
+恩和乡	en he xiang	2640585
+背崩乡	bei beng xiang	2640096
+宝博区	bao bo qu	2639607
+涉谷区	she gu qu	2639118
+燃卡区	ran ka qu	2638629
+伏见区	fu jian qu	2638140
+职言区	zhi yan qu	2637651
+冕宁县	mian ning xian	2637162
+动欲区	dong yu qu	2636673
+泰和县	tai he xian	2636184
+魏昌县	wei chang xian	2635695
+寿宁县	shou ning xian	2635206
+土阿区	tu a qu	2634717
+重复区	chong fu qu	2634228
+德庆县	de qing xian	2633739
+掌九旗	zhang jiu qi	2633250
+帅字旗	shuai zi qi	2632761
+濠江区	hao jiang qu	2632272
+盐埕区	yan cheng qu	2631783
+漠河县	mo he xian	2631294
+比余区	bi yu qu	2630805
+周耀旗	zhou yao qi	2630316
+班戈县	ban ge xian	2629827
+偃师县	yan shi xian	2629338
+杏林区	xing lin qu	2628849
+高原区	gao yuan qu	2628360
+对跖区	dui zhi qu	2627871
+德谟区	de mo qu	2627382
+跨膜区	kua mo qu	2626893
+落弹区	luo dan qu	2626404
+近用区	jin yong qu	2625915
+同天区	tong tian qu	2625426
+葛饰区	ge shi qu	2624937
+载云旗	zai yun qi	2624448
+主洗区	zhu xi qu	2623959
+洛交县	luo jiao xian	2623470
+紫雾区	zi wu qu	2622981
+钱银区	qian yin qu	2622492
+贫铬区	pin ge qu	2622003
+卡氏区	ka shi qu	2621514
+进端区	jin duan qu	2621025
+康柏拜区	kang bai bai qu	2620536
+中美洲地区	zhong mei zhou di qu	2620047
+土默特右旗	tu mo te you qi	2619558
+闽东地区	min dong di qu	2619069
+临沧地区	lin cang di qu	2618580
+缓冲地区	huan chong di qu	2618091
+苏联地区	su lian di qu	2617602
+北高加索地区	bei gao jia suo di qu	2617113
+吐鲁番地区	tu lu fan di qu	2616624
+坎纳港	kan na gang	2616135
+可留港	ke liu gang	2615646
+小破港	xiao po gang	2615157
+尊嘉港	zun jia gang	2614668
+纽约林肯中心	niu yue lin ken zhong xin	2614179
+珊瑚公园	shan hu gong yuan	2613690
+龙王潭公园	long wang tan gong yuan	2613201
+北子岛	bei zi dao	2612712
+张洪岛	zhang hong dao	2612223
+奥露岛	ao lu dao	2611734
+头田岛	tou tian dao	2611245
+利尻岛	li kao dao	2610756
+隐歧岛	yin qi dao	2610267
+乌敏岛	wu min dao	2609778
+合信岛	he xin dao	2609289
+长州岛	zhang zhou dao	2608800
+仙螺岛	xian luo dao	2608311
+班克岛	ban ke dao	2607822
+连槙岛	lian dian dao	2607333
+基日岛	ji ri dao	2606844
+东连岛	dong lian dao	2606355
+把槙岛	ba dian dao	2605866
+个主岛	ge zhu dao	2605377
+尼维斯岛	ni wei si dao	2604888
+格什姆岛	ge shen mu dao	2604399
+巴巴多斯岛	ba ba duo si dao	2603910
+瓜德罗普岛	gua de luo pu dao	2603421
+新加坡岛	xin jia po dao	2602932
+特立尼达岛	te li ni da dao	2602443
+优卑亚岛	you bei ya dao	2601954
+玩卡坦岛	wan ka tan dao	2601465
+亚博馆	ya bo guan	2600976
+横尾馆	heng wei guan	2600487
+纳林河	na lin he	2599998
+印会河	yin hui he	2599509
+伊巴河	yi ba he	2599020
+裸游馆	luo you guan	2598531
+冷面馆	leng mian guan	2598042
+维纳河	wei na he	2597553
+北洛河	bei luo he	2597064
+比吉河	bi ji he	2596575
+萨尔河	sa er he	2596086
+恋声馆	lian sheng guan	2595597
+曾峰馆	ceng feng guan	2595108
+东拉河	dong la he	2594619
+启真馆	qi zhen guan	2594130
+索恩河	suo en he	2593641
+呼沱河	hu tuo he	2593152
+莘元馆	shen yuan guan	2592663
+盖孜河	gai zi he	2592174
+清姜河	qing jiang he	2591685
+伊吉密河	yi ji mi he	2591196
+乌裕尔河	wu yu er he	2590707
+克孜勒河	ke zi lei he	2590218
+冈比亚河	gang bi ya he	2589729
+强渡江河	qiang du jiang he	2589240
+卡齐尔河	ka qi er he	2588751
+托什干河	tuo shen gan he	2588262
+安西州	an xi zhou	2587773
+治朗州	zhi lang zhou	2587284
+桑那州	sang na zhou	2586795
+知和州	zhi he zhou	2586306
+宁江州	ning jiang zhou	2585817
+征长州	zheng zhang zhou	2585328
+西盐州	xi yan zhou	2584839
+交三州	jiao san zhou	2584350
+潞二州	lu er zhou	2583861
+莫瑞州	mo rui zhou	2583372
+对镜州	dui jing zhou	2582883
+知英州	zhi ying zhou	2582394
+至邠州	zhi bin zhou	2581905
+座军州	zuo jun zhou	2581416
+美亥美州	mei hai mei zhou	2580927
+奇瓦瓦州	qi wa wa zhou	2580438
+能进宫	neng jin gong	2579949
+景佑宫	jing you gong	2579460
+悬铃宫	xuan ling gong	2578971
+望夷宫	wang yi gong	2578482
+林光宫	lin guang gong	2577993
+对凉宫	dui liang gong	2577504
+遇真宫	yu zhen gong	2577015
+钩弋宫	gou yi gong	2576526
+宫宫宫	gong gong gong	2576037
+往寿禧宫	wang shou xi gong	2575548
+想拿省	xiang na sheng	2575059
+和湾省	he wan sheng	2574570
+藤井省	teng jing sheng	2574081
+帝尔省	di er sheng	2573592
+青函省	qing han sheng	2573103
+发人省	fa ren sheng	2572614
+库斯科省	ku si ke sheng	2572125
+中处	zhong chu	2571636
+心处	xin chu	2571147
+末处	mo chu	2570658
+界处	jie chu	2570169
+漏处	lou chu	2569680
+郭处	guo chu	2569191
+木处	mu chu	2568702
+失处	shi chu	2568213
+宜处	yi chu	2567724
+扭处	niu chu	2567235
+帮处	bang chu	2566746
+双处	shuang chu	2566257
+蒂处	di chu	2565768
+征处	zheng chu	2565279
+凸处	tu chu	2564790
+残处	can chu	2564301
+病处	bing chu	2563812
+聚处	ju chu	2563323
+建处	jian chu	2562834
+易处	yi chu	2562345
+脊处	ji chu	2561856
+闪处	shan chu	2561367
+寻处	xun chu	2560878
+藏处	cang chu	2560389
+度处	du chu	2559900
+少处	shao chu	2559411
+租处	zu chu	2558922
+衣处	yi chu	2558433
+乙处	yi chu	2557944
+整处	zheng chu	2557455
+公处	gong chu	2556966
+批处	pi chu	2556477
+保处	bao chu	2555988
+风处	feng chu	2555499
+优处	you chu	2555010
+转处	zhuan chu	2554521
+游处	you chu	2554032
+找处	zhao chu	2553543
+清处	qing chu	2553054
+混处	hun chu	2552565
+软处	ruan chu	2552076
+万处	wan chu	2551587
+觅处	mi chu	2551098
+慢处	man chu	2550609
+幽处	you chu	2550120
+便处	bian chu	2549631
+遣处	qian chu	2549142
+阔处	kuo chu	2548653
+门处	men chu	2548164
+首处	shou chu	2547675
+遍处	bian chu	2547186
+网处	wang chu	2546697
+酒处	jiu chu	2546208
+矿处	kuang chu	2545719
+误处	wu chu	2545230
+付款处	fu kuan chu	2544741
+水穷处	shui qiong chu	2544252
+弓根处	gong gen chu	2543763
+柳密处	liu mi chu	2543274
+昨战处	zuo zhan chu	2542785
+实游处	shi you chu	2542296
+扣合处	kou he chu	2541807
+无藏处	wu cang chu	2541318
+隐修处	yin xiu chu	2540829
+球窝处	qiu wo chu	2540340
+品丝处	pin si chu	2539851
+心归处	xin gui chu	2539362
+情归何处	qing gui he chu	2538873
+车公庄西	che gong zhuang xi	2538384
+广渠门外	guang qu men wai	2537895
+阜通	fu tong	2537406
+花梨坎	hua li kan	2536917
+安立路	an li lu	2536428
+十三陵景区	shi san ling jing qu	2535939
+海天三路	hai tian san lu	2535450
+刘行	liu xing	2534961
+洞泾	dong jing	2534472
+紫藤路	zi teng lu	2533983
+杨高北路	yang gao bei lu	2533494
+丰庄	feng zhuang	2533005
+中科路	zhong ke lu	2532516
+周浦东	zhou pu dong	2532027
+杨箕	yang ji	2531538
+昌岗	chang gang	2531049
+滘口	jiao kou	2530560
+区庄	qu zhuang	2530071
+沙贝	sha bei	2529582
+磨碟沙	mo die sha	2529093
+白江	bai jiang	2528604
+深康	shen kang	2528115
+爱联	ai lian	2527626
+长岭陂	zhang ling bei	2527137
+上水径	shang shui jing	2526648
+深湾	shen wan	2526159
+苗栗路	miao li lu	2525670
+大花岭	da hua ling	2525181
+谭鑫培公园	tan xin pei gong yuan	2524692
+吴侯街	wu hou jie	2524203
+中胜	zhong sheng	2523714
+海洋公園	hai yang gong yuan	2523225
+油塘	you tang	2522736
+石油路	shi you lu	2522247
+石井坡	shi jing po	2521758
+双碑	shuang bei	2521269
+二塘	er tang	2520780
+龙头寺	long tou si	2520291
+金渝	jin yu	2519802
+回兴	hui xing	2519313
+礼嘉	li jia	2518824
+状元碑	zhuang yuan bei	2518335
+中央公园西	zhong yang gong yuan xi	2517846
+建国北路	jian guo bei lu	2517357
+北陵公园	bei ling gong yuan	2516868
+市府广场	shi fu guang chang	2516379
+千山路	qian shan lu	2515890
+大医二院	da yi er yuan	2515401
+大连火车站	da lian huo che zhan	2514912
+旅顺新港	lv shun xin gang	2514423
+中医大省医院	zhong yi da sheng yi yuan	2513934
+牛市口	niu shi kou	2513445
+武侯立交	wu hou li jiao	2512956
+高朋大道	gao peng da dao	2512467
+越溪	yue xi	2511978
+北部汽车站	bei bu qi che zhan	2511489
+石咀	shi ju	2511000
+皂河	zao he	2510511
+凤栖原	feng qi yuan	2510022
+纬一街	wei yi jie	2509533
+浐灞中心	chan ba zhong xin	2509044
+飞天路	fei tian lu	2508555
+万家丽广场	wan jia li guang chang	2508066
+栎社	li she	2507577
+大通桥	da tong qiao	2507088
+柏庄	bai zhuang	2506599
+浮山所	fu shan suo	2506110
+太平角公园	tai ping jiao gong yuan	2505621
+青岛科大	qing dao ke da	2505132
+上藤	shang teng	2504643
+西津	xi jin	2504154
+岩内	yan nei	2503665
+高里区	gao li qu	2503176
+云唱区	yun chang qu	2502687
+浅染区	qian ran qu	2502198
+兔窝区	tu wo qu	2501709
+宽线区	kuan xian qu	2501220
+红半区	hong ban qu	2500731
+外十县	wai shi xian	2500242
+下蓝区	xia lan qu	2499753
+助浴区	zhu yu qu	2499264
+建二旗	jian er qi	2498775
+低氟区	di fu qu	2498286
+木字区	mu zi qu	2497797
+立四旗	li si qi	2497308
+荒漠区	huang mo qu	2496819
+同半区	tong ban qu	2496330
+浪速区	lang su qu	2495841
+航落区	hang luo qu	2495352
+无铜区	wu tong qu	2494863
+牧业区	mu ye qu	2494374
+鬼萸区	gui yu qu	2493885
+文瀛区	wen ying qu	2493396
+粮运县	liang yun xian	2492907
+看兔区	kan tu qu	2492418
+胸肋区	xiong le qu	2491929
+禁建区	jin jian qu	2491440
+流雪区	liu xue qu	2490951
+下町区	xia ting qu	2490462
+近膜区	jin mo qu	2489973
+漂移区	piao yi qu	2489484
+提副县	ti fu xian	2488995
+下京区	xia jing qu	2488506
+汪清县	wang qing xian	2488017
+郧西县	yun xi xian	2487528
+视远区	shi yuan qu	2487039
+视近区	shi jin qu	2486550
+揭西县	jie xi xian	2486061
+盛盘区	sheng pan qu	2485572
+夹江县	jia jiang xian	2485083
+黔西县	qian xi xian	2484594
+丁青县	ding qing xian	2484105
+章纳乡	zhang na xiang	2483616
+水茜乡	shui qian xiang	2483127
+边境区	bian jing qu	2482638
+面池区	mian chi qu	2482149
+榕江县	rong jiang xian	2481660
+释压区	shi ya qu	2481171
+帕蓬区	pa peng qu	2480682
+临澧县	lin li xian	2480193
+重刹区	zhong sha qu	2479704
+居一县	ju yi xian	2479215
+放衣区	fang yi qu	2478726
+鬼容区	gui rong qu	2478237
+领包区	ling bao qu	2477748
+农垦区	nong ken qu	2477259
+存板区	cun ban qu	2476770
+盆唐区	pen tang qu	2476281
+重辣区	zhong la qu	2475792
+田林县	tian lin xian	2475303
+轻食区	qing shi qu	2474814
+解良县	jie liang xian	2474325
+深山区	shen shan qu	2473836
+全监区	quan jian qu	2473347
+冯翊县	feng yi xian	2472858
+浮山县	fu shan xian	2472369
+要塞区	yao sai qu	2471880
+标志旗	biao zhi qi	2471391
+乌什县	wu shen xian	2470902
+泽普县	ze pu xian	2470413
+从塔县	cong ta xian	2469924
+大同乡	da tong xiang	2469435
+整货区	zheng huo qu	2468946
+江城区	jiang cheng qu	2468457
+装干区	zhuang gan qu	2467968
+沙湾区	sha wan qu	2467479
+双峰县	shuang feng xian	2466990
+故营旗	gu ying qi	2466501
+王大旗	wang da qi	2466012
+展陈区	zhan chen qu	2465523
+创艺区	chuang yi qu	2465034
+共春旗	gong chun qi	2464545
+虹口乡	hong kou xiang	2464056
+天术区	tian shu qu	2463567
+中阳县	zhong yang xian	2463078
+热效区	re xiao qu	2462589
+大埔县	da bu xian	2462100
+正阳县	zheng yang xian	2461611
+日多乡	ri duo xiang	2461122
+内黄县	nei huang xian	2460633
+年腾县	nian teng xian	2460144
+回余区	hui yu qu	2459655
+受光区	shou guang qu	2459166
+巍山县	wei shan xian	2458677
+昌宁县	chang ning xian	2458188
+尚勇乡	shang yong xiang	2457699
+武山县	wu shan xian	2457210
+苇帕乡	wei pa xiang	2456721
+黄陂县	huang pi xian	2456232
+养酒区	yang jiu qu	2455743
+皋兰县	gao lan xian	2455254
+龙门县	long men xian	2454765
+许木乡	xu mu xiang	2454276
+巨木旗	ju mu qi	2453787
+中仓乡	zhong cang xiang	2453298
+竹峪乡	zhu yu xiang	2452809
+况其县	kuang qi xian	2452320
+印太区	yin tai qu	2451831
+顺政县	shun zheng xian	2451342
+砖坪县	zhuan ping xian	2450853
+重明县	zhong ming xian	2450364
+日瓦乡	ri wa xiang	2449875
+贵品区	gui pin qu	2449386
+赤溪县	chi xi xian	2448897
+双籼区	shuang xian qu	2448408
+细表区	xi biao qu	2447919
+高湿区	gao shi qu	2447430
+立十旗	li shi qi	2446941
+藤纹旗	teng wen qi	2446452
+远用区	yuan yong qu	2445963
+转阿区	zhuan a qu	2445474
+岷泽县	min ze xian	2444985
+炸制区	zha zhi qu	2444496
+配叶区	pei ye qu	2444007
+某小县	mou xiao xian	2443518
+低纬区	di wei qu	2443029
+黑和旗	hei he qi	2442540
+集宿区	ji su qu	2442051
+非航区	fei hang qu	2441562
+昂多乡	ang duo xiang	2441073
+正狼旗	zheng lang qi	2440584
+恒扭区	heng niu qu	2440095
+息二县	xi er xian	2439606
+插根旗	cha gen qi	2439117
+为阳区	wei yang qu	2438628
+树一旗	shu yi qi	2438139
+伏陆县	fu lu xian	2437650
+阳周县	yang zhou xian	2437161
+发送缓冲区	fa song huan chong qu	2436672
+然吾居乡	ran wu ju xiang	2436183
+科学园区	ke xue yuan qu	2435694
+呼图壁县	hu tu bi xian	2435205
+亚洲太平洋地区	ya zhou tai ping yang di qu	2434716
+大湖地区	da hu di qu	2434227
+新巴尔虎右旗	xin ba er hu you qi	2433738
+大厂回族自治县	da chang hui zu zi zhi xian	2433249
+亚丁港	ya ding gang	2432760
+北大港	bei da gang	2432271
+引翔港	yin xiang gang	2431782
+吉达港	ji da gang	2431293
+新藏港	xin cang gang	2430804
+采淘港	cai tao gang	2430315
+罗德港	luo de gang	2429826
+马洪港	ma hong gang	2429337
+杨泗港	yang si gang	2428848
+阜姆港	fu mu gang	2428359
+回冷港	hui leng gang	2427870
+国际小行星中心	guo ji xiao xing xing zhong xin	2427381
+中共河南省委	zhong gong he nan sheng wei	2426892
+罗亚尔港	luo ya er gang	2426403
+中国国际贸易中心	zhong guo guo ji mao yi zhong xin	2425914
+新罗西斯克港	xin luo xi si ke gang	2425425
+去晨岛	qu chen dao	2424936
+但五岛	dan wu dao	2424447
+南子岛	nan zi dao	2423958
+南钥岛	nan yao dao	2423469
+晋卿岛	jin qing dao	2422980
+西岱岛	xi dai dao	2422491
+由利岛	you li dao	2422002
+环牛岛	huan niu dao	2421513
+艾莱岛	ai lai dao	2421024
+弓忒岛	gong te dao	2420535
+麦凯岛	mai kai dao	2420046
+以浦岛	yi pu dao	2419557
+回形岛	hui xing dao	2419068
+奎岛岛	kui dao dao	2418579
+夏幕岛	xia mu dao	2418090
+巨文岛	ju wen dao	2417601
+斗帽岛	dou mao dao	2417112
+银龙岛	yin long dao	2416623
+宋吕岛	song lv dao	2416134
+海祁岛	hai qi dao	2415645
+去奎岛	qu kui dao	2415156
+库叶岛	ku ye dao	2414667
+海祈岛	hai qi dao	2414178
+幻灵岛	huan ling dao	2413689
+答田岛	da tian dao	2413200
+南薰岛	nan xun dao	2412711
+蒂芬岛	di fen dao	2412222
+庞克岛	pang ke dao	2411733
+吉柯岛	ji ke dao	2411244
+拔摩岛	ba mo dao	2410755
+管彦岛	guan yan dao	2410266
+柯艾岛	ke ai dao	2409777
+由君岛	you jun dao	2409288
+赫科岛	he ke dao	2408799
+当水岛	dang shui dao	2408310
+让槙岛	rang dian dao	2407821
+蒂克岛	di ke dao	2407332
+把鹅岛	ba e dao	2406843
+原加雅岛	yuan jia ya dao	2406354
+埃及西奈半岛	ai ji xi nai ban dao	2405865
+穆瑞亚岛	mu rui ya dao	2405376
+塔拉瓦岛	ta la wa dao	2404887
+马拉若岛	ma la ruo dao	2404398
+科迪亚克岛	ke di ya ke dao	2403909
+弓闾河	gong lv he	2403420
+阿勒河	a lei he	2402931
+大燮河	da xie he	2402442
+老人河	lao ren he	2401953
+乌浒河	wu hu he	2401464
+汤泽馆	tang ze guan	2400975
+唐峪河	tang yu he	2400486
+巴生河	ba sheng he	2399997
+黑曜馆	hei yao guan	2399508
+英金河	ying jin he	2399019
+湖和河	hu he he	2398530
+季节河	ji jie he	2398041
+库班河	ku ban he	2397552
+阿诺河	a nuo he	2397063
+看秋河	kan qiu he	2396574
+李君河	li jun he	2396085
+和献河	he xian he	2395596
+当茵河	dang yin he	2395107
+陈莲河	chen lian he	2394618
+慕植馆	mu zhi guan	2394129
+比亚河	bi ya he	2393640
+拉克河	la ke he	2393151
+巴柔馆	ba rou guan	2392662
+双博馆	shuang bo guan	2392173
+荷仙馆	he xian guan	2391684
+川杨河	chuan yang he	2391195
+陀陀河	tuo tuo he	2390706
+红膜馆	hong mo guan	2390217
+今赤馆	jin chi guan	2389728
+洛古河	luo gu he	2389239
+额敏河	e min he	2388750
+大淖河	da nao he	2388261
+张锦河	zhang jin he	2387772
+瓷像馆	ci xiang guan	2387283
+乔贝河	qiao bei he	2386794
+国训馆	guo xun guan	2386305
+开五馆	kai wu guan	2385816
+凡五馆	fan wu guan	2385327
+海咸河	hai xian he	2384838
+白志河	bai zhi he	2384349
+栾景河	luan jing he	2383860
+其论馆	qi lun guan	2383371
+申活馆	shen huo guan	2382882
+马仲河	ma zhong he	2382393
+嘉隆河	jia long he	2381904
+利菲河	li fei he	2381415
+扎卜河	zha bo he	2380926
+漳卫河	zhang wei he	2380437
+流晶河	liu jing he	2379948
+萨班河	sa ban he	2379459
+航理河	hang li he	2378970
+出前馆	chu qian guan	2378481
+出浇河	chu jiao he	2377992
+次岩馆	ci yan guan	2377503
+拾人馆	shi ren guan	2377014
+亚韦河	ya wei he	2376525
+甲扎岗噶河	jia zha gang ga he	2376036
+普鲁特河	pu lu te he	2375547
+中央文史馆	zhong yang wen shi guan	2375058
+中国驻南使馆	zhong guo zhu nan shi guan	2374569
+中央文史研究馆	zhong yang wen shi yan jiu guan	2374080
+京师大学堂师范馆	jing shi da xue tang shi fan guan	2373591
+阿肯色河	a ken se he	2373102
+沃巴什河	wo ba shen he	2372613
+詹姆斯河	zhan mu si he	2372124
+安瑟尔河	an se er he	2371635
+阿拉斯河	a la si he	2371146
+日本驻华使馆	ri ben zhu hua shi guan	2370657
+西德维纳河	xi de wei na he	2370168
+利哈依河	li ha yi he	2369679
+据朗州	ju lang zhou	2369190
+而镜州	er jing zhou	2368701
+定等州	ding deng zhou	2368212
+攻潞州	gong lu zhou	2367723
+解潞州	jie lu zhou	2367234
+至恒州	zhi heng zhou	2366745
+诸塞州	zhu sai zhou	2366256
+张镇州	zhang zhen zhou	2365767
+从藤州	cong teng zhou	2365278
+冀六州	ji liu zhou	2364789
+豫四州	yu si zhou	2364300
+石荷州	shi he zhou	2363811
+西二州	xi er zhou	2363322
+中美州	zhong mei zhou	2362833
+莫二州	mo er zhou	2362344
+任蜀州	ren shu zhou	2361855
+有始州	you shi zhou	2361366
+应四州	ying si zhou	2360877
+岑嘉州	cen jia zhou	2360388
+抚三州	fu san zhou	2359899
+东盐州	dong yan zhou	2359410
+调廉州	diao lian zhou	2358921
+易二州	yi er zhou	2358432
+邕二州	yong er zhou	2357943
+黎二州	li er zhou	2357454
+恭二州	gong er zhou	2356965
+寇茂州	kou mao zhou	2356476
+河等州	he deng zhou	2355987
+为十州	wei shi zhou	2355498
+尽复州	jin fu zhou	2355009
+廓十州	kuo shi zhou	2354520
+靖二州	jing er zhou	2354031
+至峰州	zhi feng zhou	2353542
+行辽州	xing liao zhou	2353053
+诺斯州	nuo si zhou	2352564
+这三州	zhe san zhou	2352075
+罗伏州	luo fu zhou	2351586
+哥勿州	ge wu zhou	2351097
+任登州	ren deng zhou	2350608
+博三州	bo san zhou	2350119
+到朗州	dao lang zhou	2349630
+原京州	yuan jing zhou	2349141
+寇并州	kou bing zhou	2348652
+于卫州	yu wei zhou	2348163
+宁二州	ning er zhou	2347674
+市和州	shi he zhou	2347185
+鸡鹿州	ji lu zhou	2346696
+由长州	you zhang zhou	2346207
+领一州	ling yi zhou	2345718
+镇泾州	zhen jing zhou	2345229
+置义州	zhi yi zhou	2344740
+为卫州	wei wei zhou	2344251
+举一州	ju yi zhou	2343762
+贬英州	bian ying zhou	2343273
+易等州	yi deng zhou	2342784
+贺牛州	he niu zhou	2342295
+任吕州	ren lv zhou	2341806
+鸟飞州	niao fei zhou	2341317
+改合州	gai he zhou	2340828
+魏博六州	wei bo liu zhou	2340339
+封连四州	feng lian si zhou	2339850
+杀方汉州	sha fang han zhou	2339361
+那罗亚州	na luo ya zhou	2338872
+克麦罗沃州	ke mai luo wo zhou	2338383
+配玄宫	pei xuan gong	2337894
+夏悠宫	xia you gong	2337405
+特兰宫	te lan gong	2336916
+大极宫	da ji gong	2336427
+小破宫	xiao po gong	2335938
+王蜀宫	wang shu gong	2335449
+射吾宫	she wu gong	2334960
+慈庆宫	ci qing gong	2334471
+在戌宫	zai xu gong	2333982
+掩攒宫	yan zan gong	2333493
+仁智宫	ren zhi gong	2333004
+高圆宫	gao yuan gong	2332515
+天福宫	tian fu gong	2332026
+满六宫	man liu gong	2331537
+年凉宫	nian liang gong	2331048
+有六宫	you liu gong	2330559
+长穗宫	zhang sui gong	2330070
+入寿宫	ru shou gong	2329581
+神和宫	shen he gong	2329092
+线森宫	xian sen gong	2328603
+看凉宫	kan liang gong	2328114
+当凉宫	dang liang gong	2327625
+弘训宫	hong xun gong	2327136
+居一宫	ju yi gong	2326647
+金枕宫	jin zhen gong	2326158
+北京民族文化宫	bei jing min zu wen hua gong	2325669
+表正六宫	biao zheng liu gong	2325180
+诸行省	zhu xing sheng	2324691
+威木省	wei mu sheng	2324202
+戈公省	ge gong sheng	2323713
+北太省	bei tai sheng	2323224
+经产省	jing chan sheng	2322735
+东方省	dong fang sheng	2322246
+年豫省	nian yu sheng	2321757
+云可省	yun ke sheng	2321268
+刘占省	liu zhan sheng	2320779
+非魁省	fei kui sheng	2320290
+从稚省	cong zhi sheng	2319801
+郝振省	hao zhen sheng	2319312
+恩加省	en jia sheng	2318823
+钱不省	qian bu sheng	2318334
+乌兰察布草原	wu lan cha bu cao yuan	2317845
+有处	you chu	2317356
+会处	hui chu	2316867
+时处	shi chu	2316378
+毕处	bi chu	2315889
+罗处	luo chu	2315400
+勺处	shao chu	2314911
+集处	ji chu	2314422
+经处	jing chu	2313933
+坑处	keng chu	2313444
+肩处	jian chu	2312955
+土处	tu chu	2312466
+克处	ke chu	2311977
+浓处	nong chu	2311488
+伸处	shen chu	2310999
+寝处	qin chu	2310510
+砧处	zhen chu	2310021
+古处	gu chu	2309532
+悲处	bei chu	2309043
+动处	dong chu	2308554
+因处	yin chu	2308065
+退处	tui chu	2307576
+显处	xian chu	2307087
+环处	huan chu	2306598
+胜处	sheng chu	2306109
+全处	quan chu	2305620
+羞处	xiu chu	2305131
+京处	jing chu	2304642
+盆处	pen chu	2304153
+翻处	fan chu	2303664
+豆处	dou chu	2303175
+亲处	qin chu	2302686
+险处	xian chu	2302197
+校处	xiao chu	2301708
+事处	shi chu	2301219
+倒处	dao chu	2300730
+粗处	cu chu	2300241
+作处	zuo chu	2299752
+刚处	gang chu	2299263
+宅处	zhai chu	2298774
+张处	zhang chu	2298285
+攸处	you chu	2297796
+命处	ming chu	2297307
+悟处	wu chu	2296818
+必处	bi chu	2296329
+疏处	shu chu	2295840
+船处	chuan chu	2295351
+拍处	pai chu	2294862
+结处	jie chu	2294373
+蒋处	jiang chu	2293884
+创处	chuang chu	2293395
+商处	shang chu	2292906
+恰处	qia chu	2292417
+拐处	guai chu	2291928
+扬处	yang chu	2291439
+拂处	fu chu	2290950
+日处	ri chu	2290461
+名处	ming chu	2289972
+眼处	yan chu	2289483
+咽处	yan chu	2288994
+恶处	e chu	2288505
+故处	gu chu	2288016
+脏处	zang chu	2287527
+饮处	yin chu	2287038
+微处	wei chu	2286549
+千处	qian chu	2286060
+快处	kuai chu	2285571
+互处	hu chu	2285082
+标处	biao chu	2284593
+销处	xiao chu	2284104
+半处	ban chu	2283615
+橘处	ju chu	2283126
+通处	tong chu	2282637
+永处	yong chu	2282148
+卤处	lu chu	2281659
+甲处	jia chu	2281170
+山处	shan chu	2280681
+腱处	jian chu	2280192
+移处	yi chu	2279703
+睡处	shui chu	2279214
+翁处	weng chu	2278725
+旗处	qi chu	2278236
+卷处	juan chu	2277747
+荷处	he chu	2277258
+条处	tiao chu	2276769
+医处	yi chu	2276280
+云处	yun chu	2275791
+巧处	qiao chu	2275302
+照处	zhao chu	2274813
+旁处	pang chu	2274324
+层处	ceng chu	2273835
+废处	fei chu	2273346
+欲处	yu chu	2272857
+奶处	nai chu	2272368
+湖处	hu chu	2271879
+预处	yu chu	2271390
+栏处	lan chu	2270901
+兽处	shou chu	2270412
+旧处	jiu chu	2269923
+棱处	leng chu	2269434
+止处	zhi chu	2268945
+边处	bian chu	2268456
+针处	zhen chu	2267967
+迹处	ji chu	2267478
+淡处	dan chu	2266989
+涡心处	wo xin chu	2266500
+此佳处	ci jia chu	2266011
+更青处	geng qing chu	2265522
+搭铁处	da tie chu	2265033
+掌根处	zhang gen chu	2264544
+粘毛处	zhan mao chu	2264055
+之钉处	zhi ding chu	2263566
+号门处	hao men chu	2263077
+有归处	you gui chu	2262588
+标蓝处	biao lan chu	2262099
+标绿处	biao lv chu	2261610
+桥心处	qiao xin chu	2261121
+长藓处	zhang xian chu	2260632
+扣弦处	kou xian chu	2260143
+摆陀处	bai tuo chu	2259654
+俾躬处	bi gong chu	2259165
+叶根处	ye gen chu	2258676
+云开处	yun kai chu	2258187
+从甲处	cong jia chu	2257698
+腰骶处	yao di chu	2257209
+袁绍处	yuan shao chu	2256720
+无著处	wu zhu chu	2256231
+领字处	ling zi chu	2255742
+名而处	ming er chu	2255253
+眉角处	mei jiao chu	2254764
+虽略处	sui lve chu	2254275
+萧瑟处	xiao se chu	2253786
+住院处	zhu yuan chu	2253297
+善射处	shan she chu	2252808
+灯尾处	deng wei chu	2252319
+冰潜处	bing qian chu	2251830
+表冠处	biao guan chu	2251341
+无安处	wu an chu	2250852
+挡水处	dang shui chu	2250363
+刷酸处	shua suan chu	2249874
+旗开处	qi kai chu	2249385
+往细处	wang xi chu	2248896
+阳角处	yang jiao chu	2248407
+指根处	zhi gen chu	2247918
+大念处	da nian chu	2247429
+更北处	geng bei chu	2246940
+鼻垫处	bi dian chu	2246451
+指宽处	zhi kuan chu	2245962
+神葬处	shen zang chu	2245473
+经参处	jing can chu	2244984
+腰窝处	yao wo chu	2244495
+从田艳处	cong tian yan chu	2244006
+通州北关	tong zhou bei guan	2243517
+桥湾	qiao wan	2243028
+海户屯	hai hu tun	2242539
+西局	xi ju	2242050
+光熙门	guang xi men	2241561
+善各庄	shan ge zhuang	2241072
+北工大西门	bei gong da xi men	2240583
+后沙峪	hou sha yu	2240094
+马泉营	ma quan ying	2239605
+富锦路	fu jin lu	2239116
+凌空路	ling kong lu	2238627
+水产路	shui chan lu	2238138
+东宝兴路	dong bao xing lu	2237649
+金平路	jin ping lu	2237160
+高青路	gao qing lu	2236671
+源深体育中心	yuan shen ti yu zhong xin	2236182
+德平路	de ping lu	2235693
+场中路	chang zhong lu	2235204
+祁华路	qi hua lu	2234715
+罗南新村	luo nan xin cun	2234226
+芦恒路	lu heng lu	2233737
+西藏北路	xi zang bei lu	2233248
+顾唐路	gu tang lu	2232759
+台儿庄路	tai er zhuang lu	2232270
+松江体育中心	song jiang ti yu zhong xin	2231781
+醉白池	zui bai chi	2231292
+邮电新村	you dian xin cun	2230803
+嘉定西	jia ding xi	2230314
+龙耀路	long yao lu	2229825
+三林东	san lin dong	2229336
+罗山路	luo shan lu	2228847
+康新公路	kang xin gong lu	2228358
+七莘路	qi shen lu	2227869
+虹漕路	hong cao lu	2227380
+金运路	jin yun lu	2226891
+惠南东	hui nan dong	2226402
+徐盈路	xu ying lu	2225913
+淀山湖大道	dian shan hu da dao	2225424
+汇臻路	hui zhen lu	2224935
+市二宫	shi er gong	2224446
+海珠广场	hai zhu guang chang	2223957
+沥滘	li jiao	2223468
+石碁	shi qi	2222979
+坦尾	tan wei	2222490
+沙河顶	sha he ding	2222001
+员岗	yuan gang	2221512
+清布	qing bu	2221023
+夏园	xia yuan	2220534
+燕岗	yan gang	2220045
+鹤洞	he dong	2219556
+菊树	ju shu	2219067
+登良	deng liang	2218578
+红树湾南	hong shu wan nan	2218089
+莲花西	lian hua xi	2217600
+岗厦北	gang sha bei	2217111
+田贝	tian bei	2216622
+草埔	cao pu	2216133
+洪浪北	hong lang bei	2215644
+杨美	yang mei	2215155
+怡景	yi jing	2214666
+红岭北	hong ling bei	2214177
+梅景	mei jing	2213688
+碧头	bi tou	2213199
+宗关	zong guan	2212710
+汉西一路	han xi yi lu	2212221
+古田四路	gu tian si lu	2211732
+竹叶海	zhu ye hai	2211243
+珞雄路	luo xiong lu	2210754
+王家墩东	wang jia dun dong	2210265
+航空总部	hang kong zong bu	2209776
+汉阳火车站	han yang huo che zhan	2209287
+唐家墩	tang jia dun	2208798
+光谷四路	guang gu si lu	2208309
+百步亭花园路	bai bu ting hua yuan lu	2207820
+李楼	li lou	2207331
+广开四马路	guang kai si ma lu	2206842
+周邓纪念馆	zhou deng ji nian guan	2206353
+中医一附院	zhong yi yi fu yuan	2205864
+月牙河	yue ya he	2205375
+太湖路	tai hu lu	2204886
+军粮城	jun liang cheng	2204397
+南京交院	nan jing jiao yuan	2203908
+高庙路	gao miao lu	2203419
+铁心桥	tie xin qiao	2202930
+秣周东路	mo zhou dong lu	2202441
+雨花门	yu hua men	2201952
+东大成贤学院	dong da cheng xian xue yuan	2201463
+星火路	xing huo lu	2200974
+蒋王庙	jiang wang miao	2200485
+葛塘	ge tang	2199996
+龙华路	long hua lu	2199507
+欣澳	xin ao	2199018
+筲箕灣	shao ji wan	2198529
+荃灣	quan wan	2198040
+將軍澳	jiang jun ao	2197551
+寶琳	bao lin	2197062
+黃大仙	huang da xian	2196573
+鑽石山	zuan shi shan	2196084
+恆安	heng an	2195595
+馬鞍山	ma an shan	2195106
+高庙村	gao miao cun	2194617
+马家岩	ma jia yan	2194128
+赖家桥	lai jia qiao	2193639
+大堰村	da yan cun	2193150
+马王场	ma wang chang	2192661
+唐家院子	tang jia yuan zi	2192172
+狮子坪	shi zi ping	2191683
+金童路	jin tong lu	2191194
+丹鹤	dan he	2190705
+龙头寺公园	long tou si gong yuan	2190216
+婺江路	wu jiang lu	2189727
+文泽路	wen ze lu	2189238
+南市场	nan shi chang	2188749
+陵西	ling xi	2188260
+工业展览馆	gong ye zhan lan guan	2187771
+友好广场	you hao guang chang	2187282
+金家街	jin jia jie	2186793
+十九局	shi jiu ju	2186304
+马超西路	ma chao xi lu	2185815
+非遗博览园	fei yi bo lan yuan	2185326
+南熏大道	nan xun da dao	2184837
+花照壁	hua zhao bi	2184348
+双丰	shuang feng	2183859
+广济南路	guang ji nan lu	2183370
+富元路	fu yuan lu	2182881
+金尚路	jin shang lu	2182392
+三元坊	san yuan fang	2181903
+春融街	chun rong jie	2181414
+车家壁	che jia bi	2180925
+普坪村	pu ping cun	2180436
+大明宫西	da ming gong xi	2179947
+辛家庙	xin jia miao	2179458
+广泰门	guang tai men	2178969
+文景路	wen jing lu	2178480
+燕庄	yan zhuang	2177991
+锦泰广场	jin tai guang chang	2177502
+沙湾公园	sha wan gong yuan	2177013
+路林	lu lin	2176524
+金匮公园	jin gui gong yuan	2176035
+石老人浴场	shi lao ren yu chang	2175546
+海川路	hai chuan lu	2175057
+人民会堂	ren min hui tang	2174568
+孔目湖	kong mu hu	2174079
+师大南路	shi da nan lu	2173590
+鸿福路	hong fu lu	2173101
+虎门火车站	hu men huo che zhan	2172612
+苏卢	su lu	2172123
+三十三中	san shi san zhong	2171634
+高王	gao wang	2171145
+蜀山西	shu shan xi	2170656
+八鸽岩	ba ge yan	2170167
+国际生态会议中心	guo ji sheng tai hui yi zhong xin	2169678
+杏锦路	xing jin lu	2169189
+和兴路	he xing lu	2168700
+蕲春县	qi chun xian	2168211
+甲玛乡	jia ma xiang	2167722
+孙连乡	sun lian xiang	2167233
+战坪区	zhan ping qu	2166744
+总领区	zong ling qu	2166255
+吴树旗	wu shu qi	2165766
+淡染区	dan ran qu	2165277
+此六县	ci liu xian	2164788
+即捺区	ji na qu	2164299
+军和区	jun he qu	2163810
+蓄奴区	xu nu qu	2163321
+湿陷区	shi xian qu	2162832
+镶兰旗	xiang lan qi	2162343
+援金旗	yuan jin qi	2161854
+金援旗	jin yuan qi	2161365
+萌虎旗	meng hu qi	2160876
+热萨乡	re sa xiang	2160387
+兰巨乡	lan ju xiang	2159898
+宅舞区	zhai wu qu	2159409
+连文区	lian wen qu	2158920
+指开区	zhi kai qu	2158431
+连城县	lian cheng xian	2157942
+以破乡	yi po xiang	2157453
+棚窝区	peng wo qu	2156964
+芦芝乡	lu zhi xiang	2156475
+潮阳县	chao yang xian	2155986
+产豆区	chan dou qu	2155497
+其航区	qi hang qu	2155008
+霞谷县	xia gu xian	2154519
+这三旗	zhe san qi	2154030
+老商区	lao shang qu	2153541
+夹装区	jia zhuang qu	2153052
+举铁区	ju tie qu	2152563
+点和区	dian he qu	2152074
+离圣区	li sheng qu	2151585
+站坪区	zhan ping qu	2151096
+蓝半区	lan ban qu	2150607
+乱浪区	luan lang qu	2150118
+阎统区	yan tong qu	2149629
+迎檀乡	ying tan xiang	2149140
+和辖县	he xia xian	2148651
+夹珠旗	jia zhu qi	2148162
+车万区	che wan qu	2147673
+米系旗	mi xi qi	2147184
+丁叔旗	ding shu qi	2146695
+使亮区	shi liang qu	2146206
+陈塘县	chen tang xian	2145717
+近壁区	jin bi qu	2145228
+美泉区	mei quan qu	2144739
+非蚕乡	fei can xiang	2144250
+塔力区	ta li qu	2143761
+灯和旗	deng he qi	2143272
+临榆县	lin yu xian	2142783
+贫碘区	pin dian qu	2142294
+新沓县	xin da xian	2141805
+何兴区	he xing qu	2141316
+受术区	shou shu qu	2140827
+及泰区	ji tai qu	2140338
+白桑乡	bai sang xiang	2139849
+正乐县	zheng le xian	2139360
+举七县	ju qi xian	2138871
+削六县	xue liu xian	2138382
+有守区	you shou qu	2137893
+正弘旗	zheng hong qi	2137404
+凌总旗	ling zong qi	2136915
+冻货区	dong huo qu	2136426
+至洛旗	zhi luo qi	2135937
+食四县	shi si xian	2135448
+食六县	shi liu xian	2134959
+但洛旗	dan luo qi	2134470
+来来区	lai lai qu	2133981
+照汉旗	zhao han qi	2133492
+兵门旗	bing men qi	2133003
+明档区	ming dang qu	2132514
+无冰区	wu bing qu	2132025
+土字区	tu zi qu	2131536
+有菌区	you jun qu	2131047
+解幡旗	jie fan qi	2130558
+凡教旗	fan jiao qi	2130069
+以甜区	yi tian qu	2129580
+对桥区	dui qiao qu	2129091
+轩阁区	xuan ge qu	2128602
+裴盖区	pei gai qu	2128113
+懂虎区	dong hu qu	2127624
+博莱县	bo lai xian	2127135
+西南乡	xi nan xiang	2126646
+坚倭旗	jian wo qi	2126157
+芦溪县	lu xi xian	2125668
+重丘区	zhong qiu qu	2125179
+接雪区	jie xue qu	2124690
+荣成县	rong cheng xian	2124201
+受二县	shou er xian	2123712
+克滕旗	ke teng qi	2123223
+需持区	xu chi qu	2122734
+南极区	nan ji qu	2122245
+协作区	xie zuo qu	2121756
+足其县	zu qi xian	2121267
+北镇县	bei zhen xian	2120778
+招副县	zhao fu xian	2120289
+高扭区	gao niu qu	2119800
+进雪区	jin xue qu	2119311
+重冰区	zhong bing qu	2118822
+寿井区	shou jing qu	2118333
+梧亭区	wu ting qu	2117844
+处仁区	chu ren qu	2117355
+器兴区	qi xing qu	2116866
+水枝区	shui zhi qu	2116377
+利津县	li jin xian	2115888
+冰渍区	bing zi qu	2115399
+后苑区	hou yuan qu	2114910
+别板区	bie ban qu	2114421
+奇科区	qi ke qu	2113932
+穆族区	mu zu qu	2113443
+分掌区	fen zhang qu	2112954
+换半区	huan ban qu	2112465
+后虎旗	hou hu qi	2111976
+凌云县	ling yun xian	2111487
+靡云旗	mi yun qi	2110998
+广济县	guang ji xian	2110509
+宣化县	xuan hua xian	2110020
+产铜区	chan tong qu	2109531
+练龙旗	lian long qi	2109042
+练人旗	lian ren qi	2108553
+较亮区	jiao liang qu	2108064
+适栽区	shi zai qu	2107575
+突泉县	tu quan xian	2107086
+逊克县	xun ke xian	2106597
+惠山区	hui shan qu	2106108
+彭山县	peng shan xian	2105619
+前囊区	qian nang qu	2105130
+黑山县	hei shan xian	2104641
+南涧县	nan jian xian	2104152
+有卑县	you bei xian	2103663
+而卑县	er bei xian	2103174
+清流县	qing liu xian	2102685
+如闽县	ru min xian	2102196
+通海县	tong hai xian	2101707
+易门县	yi men xian	2101218
+选书区	xuan shu qu	2100729
+黑甜乡	hei tian xiang	2100240
+碾伯县	nian bo xian	2099751
+漫文区	man wen qu	2099262
+水耕区	shui geng qu	2098773
+卫荷区	wei he qu	2098284
+知三旗	zhi san qi	2097795
+望谟县	wang mo xian	2097306
+刷术区	shua shu qu	2096817
+昭觉县	zhao jue xian	2096328
+叶材区	ye cai qu	2095839
+可视区	ke shi qu	2095350
+澄迈县	cheng mai xian	2094861
+懒如区	lan ru qu	2094372
+已盛旗	yi sheng qi	2093883
+回浦县	hui pu xian	2093394
+呈贡县	cheng gong xian	2092905
+文脏区	wen zang qu	2092416
+绿地区	lv di qu	2091927
+奥风区	ao feng qu	2091438
+纹状区	wen zhuang qu	2090949
+烧融区	shao rong qu	2090460
+年龙旗	nian long qi	2089971
+兴福区	xing fu qu	2089482
+孟葑乡	meng feng xiang	2088993
+澄溪乡	cheng xi xiang	2088504
+以龙旗	yi long qi	2088015
+保塞县	bao sai xian	2087526
+深乐区	shen le qu	2087037
+神坑区	shen keng qu	2086548
+洛韦区	luo wei qu	2086059
+深雪区	shen xue qu	2085570
+南阳县	nan yang xian	2085081
+泰顺县	tai shun xian	2084592
+圆毯区	yuan tan qu	2084103
+相领区	xiang ling qu	2083614
+做龙旗	zuo long qi	2083125
+交龙旗	jiao long qi	2082636
+乐亭县	lao ting xian	2082147
+汤博区	tang bo qu	2081658
+昌邑区	chang yi qu	2081169
+衡阳县	heng yang xian	2080680
+手作区	shou zuo qu	2080191
+北郊区	bei jiao qu	2079702
+要算旗	yao suan qi	2079213
+至暖区	zhi nuan qu	2078724
+选天区	xuan tian qu	2078235
+比澳区	bi ao qu	2077746
+车江乡	che jiang xiang	2077257
+鼎湖区	ding hu qu	2076768
+克东县	ke dong xian	2076279
+看镖旗	kan biao qi	2075790
+朱牛乡	zhu niu xiang	2075301
+庆城县	qing cheng xian	2074812
+但珠区	dan zhu qu	2074323
+高邑县	gao yi xian	2073834
+内丘县	nei qiu xian	2073345
+达木乡	da mu xiang	2072856
+帮辛乡	bang xin xiang	2072367
+华帝区	hua di qu	2071878
+居延县	ju yan xian	2071389
+青阳县	qing yang xian	2070900
+令高旗	ling gao qi	2070411
+河北乡	he bei xiang	2069922
+鹿城区	lu cheng qu	2069433
+米角区	mi jiao qu	2068944
+令二旗	ling er qi	2068455
+锚头区	mao tou qu	2067966
+抱臂区	bao bi qu	2067477
+翻云旗	fan yun qi	2066988
+结桂旗	jie gui qi	2066499
+回监区	hui jian qu	2066010
+沙湾县	sha wan xian	2065521
+查务乡	cha wu xiang	2065032
+托里县	tuo li xian	2064543
+回塔县	hui ta xian	2064054
+半岩区	ban yan qu	2063565
+岱山县	dai shan xian	2063076
+真符县	zhen fu xian	2062587
+黎木县	li mu xian	2062098
+将汉旗	jiang han qi	2061609
+康铁县	kang tie xian	2061120
+富奥区	fu ao qu	2060631
+靖绥区	jing sui qu	2060142
+椰叶区	ye ye qu	2059653
+获鹿县	huo lu xian	2059164
+铁钱区	tie qian qu	2058675
+王佐乡	wang zuo xiang	2058186
+冬麦区	dong mai qu	2057697
+南压区	nan ya qu	2057208
+奄有区	yan you qu	2056719
+耿达乡	geng da xiang	2056230
+岗尼乡	gang ni xiang	2055741
+色务乡	se wu xiang	2055252
+玛荣乡	ma rong xiang	2054763
+聂荣县	nie rong xian	2054274
+永曲乡	yong qu xiang	2053785
+查当乡	cha dang xiang	2053296
+巴青县	ba qing xian	2052807
+玛如乡	ma ru xiang	2052318
+江绵乡	jiang mian xiang	2051829
+全温区	quan wen qu	2051340
+名柯区	ming ke qu	2050851
+没拜县	mei bai xian	2050362
+斗门区	dou men qu	2049873
+两控区	liang kong qu	2049384
+名岩区	ming yan qu	2048895
+前金区	qian jin qu	2048406
+尚志县	shang zhi xian	2047917
+由居乡	you ju xiang	2047428
+盐溪县	yan xi xian	2046939
+织金县	zhi jin xian	2046450
+黑斯区	hei si qu	2045961
+梵木区	fan mu qu	2045472
+弧柱区	hu zhu qu	2044983
+安泽县	an ze xian	2044494
+台和区	tai he qu	2044005
+下南旗	xia nan qi	2043516
+蒙自县	meng zi xian	2043027
+老舞区	lao wu qu	2042538
+禄劝县	lu quan xian	2042049
+取六县	qu liu xian	2041560
+杜衍县	du yan xian	2041071
+瞎蹦区	xia beng qu	2040582
+蒲淞区	pu song qu	2040093
+洗簌区	xi su qu	2039604
+黎平县	li ping xian	2039115
+为鹅县	wei e xian	2038626
+香坊区	xiang fang qu	2038137
+物贩区	wu fan qu	2037648
+叫书旗	jiao shu qi	2037159
+江尾乡	jiang wei xiang	2036670
+立吞区	li tun qu	2036181
+小破县	xiao po xian	2035692
+暂存区	zan cun qu	2035203
+亚服区	ya fu qu	2034714
+含龙旗	han long qi	2034225
+南充县	nan chong xian	2033736
+富陂县	fu bei xian	2033247
+仁丰区	ren feng qu	2032758
+芳田乡	fang tian xiang	2032269
+江华县	jiang hua xian	2031780
+绿点区	lv dian qu	2031291
+限放区	xian fang qu	2030802
+左戎旗	zuo rong qi	2030313
+温江县	wen jiang xian	2029824
+望城县	wang cheng xian	2029335
+可辖县	ke xia xian	2028846
+不辖县	bu xia xian	2028357
+盟部旗	meng bu qi	2027868
+系膜区	xi mo qu	2027379
+雷镕旗	lei rong qi	2026890
+孙吴县	sun wu xian	2026401
+侯本旗	hou ben qi	2025912
+大语区	da yu qu	2025423
+离公区	li gong qu	2024934
+汉寿县	han shou xian	2024445
+改其县	gai qi xian	2023956
+反万旗	fan wan qi	2023467
+从端区	cong duan qu	2022978
+比阁区	bi ge qu	2022489
+而阁区	er ge qu	2022000
+比乔区	bi qiao qu	2021511
+奉明县	feng ming xian	2021022
+邢邑县	xing yi xian	2020533
+隋昌县	sui chang xian	2020044
+嗜辣区	shi la qu	2019555
+岳阳县	yue yang xian	2019066
+优麦区	you mai qu	2018577
+没板区	mei ban qu	2018088
+博山区	bo shan qu	2017599
+文江县	wen jiang xian	2017110
+列解区	lie jie qu	2016621
+京当乡	jing dang xiang	2016132
+静乐县	jing le xian	2015643
+师宗县	shi zong xian	2015154
+后范县	hou fan xian	2014665
+亚尔乡	ya er xiang	2014176
+双占区	shuang zhan qu	2013687
+马灿区	ma can qu	2013198
+修远区	xiu yuan qu	2012709
+而暖区	er nuan qu	2012220
+断桨区	duan jiang qu	2011731
+官语区	guan yu qu	2011242
+肇源县	zhao yuan xian	2010753
+阿城县	a cheng xian	2010264
+北关区	bei guan qu	2009775
+耳和区	er he qu	2009286
+乌恰县	wu qia xian	2008797
+布雷区	bu lei qu	2008308
+于津乡	yu jin xiang	2007819
+岩斜区	yan xie qu	2007330
+物打区	wu da qu	2006841
+曹统区	cao tong qu	2006352
+刘统区	liu tong qu	2005863
+孙统区	sun tong qu	2005374
+燕尾旗	yan wei qi	2004885
+洛语区	luo yu qu	2004396
+项城县	xiang cheng xian	2003907
+先与区	xian yu qu	2003418
+团票区	tuan piao qu	2002929
+南港区	nan gang qu	2002440
+昏界县	hun jie xian	2001951
+想霸区	xiang ba qu	2001462
+长挂区	zhang gua qu	2000973
+西畴县	xi chou xian	2000484
+营山县	ying shan xian	1999995
+富糖区	fu tang qu	1999506
+急冷区	ji leng qu	1999017
+度天区	du tian qu	1998528
+孝昌县	xiao chang xian	1998039
+斯奥区	si ao qu	1997550
+达茂旗	da mao qi	1997061
+厚冰区	hou bing qu	1996572
+那光区	na guang qu	1996083
+崇仁县	chong ren xian	1995594
+或澄县	huo cheng xian	1995105
+俄热乡	e re xiang	1994616
+郾城县	yan cheng xian	1994127
+高明区	gao ming qu	1993638
+叫亚区	jiao ya qu	1993149
+产铁区	chan tie qu	1992660
+前弦区	qian xian qu	1992171
+封八县	feng ba xian	1991682
+常宁县	chang ning xian	1991193
+县比乡	xian bi xiang	1990704
+翠凤旗	cui feng qi	1990215
+射龙旗	she long qi	1989726
+魏占区	wei zhan qu	1989237
+吴占区	wu zhan qu	1988748
+奇亚区	qi ya qu	1988259
+往术区	wang shu qu	1987770
+掌一县	zhang yi xian	1987281
+绕板区	rao ban qu	1986792
+有七县	you qi xian	1986303
+国占区	guo zhan qu	1985814
+恒功区	heng gong qu	1985325
+正狮旗	zheng shi qi	1984836
+压深区	ya shen qu	1984347
+预洗区	yu xi qu	1983858
+株洲县	zhu zhou xian	1983369
+居发区	ju fa qu	1982880
+城灰区	cheng hui qu	1982391
+落箭区	luo jian qu	1981902
+介稳区	jie wen qu	1981413
+继希区	ji xi qu	1980924
+适悖区	shi bei qu	1980435
+德安县	de an xian	1979946
+酉阳县	you yang xian	1979457
+遇旺乡	yu wang xiang	1978968
+洞头县	dong tou xian	1978479
+温岭县	wen ling xian	1977990
+铜梁县	tong liang xian	1977501
+南浔区	nan xun qu	1977012
+绿幕区	lv mu qu	1976523
+白连旗	bai lian qi	1976034
+武里区	wu li qu	1975545
+西丰县	xi feng xian	1975056
+嘉陵区	jia ling qu	1974567
+龙湖区	long hu qu	1974078
+大冶县	da ye xian	1973589
+郡七县	jun qi xian	1973100
+左贡县	zuo gong xian	1972611
+市屑县	shi xie xian	1972122
+或康区	huo kang qu	1971633
+为暖区	wei nuan qu	1971144
+海南区	hai nan qu	1970655
+康乐县	kang le xian	1970166
+兼播区	jian bo qu	1969677
+歧埠县	qi bu xian	1969188
+巫溪县	wu xi xian	1968699
+吨粮县	dun liang xian	1968210
+进阵区	jin zhen qu	1967721
+高税区	gao shui qu	1967232
+凤山县	feng shan xian	1966743
+入二县	ru er xian	1966254
+清定区	qing ding qu	1965765
+惟清区	wei qing qu	1965276
+内卡县	nei ka xian	1964787
+贾洛乡	jia luo xiang	1964298
+各莫乡	ge mo xiang	1963809
+区七县	qu qi xian	1963320
+日首区	ri shou qu	1962831
+晋江县	jin jiang xian	1962342
+乌甸县	wu dian xian	1961853
+魏字旗	wei zi qi	1961364
+比官旗	bi guan qi	1960875
+马啸乡	ma xiao xiang	1960386
+如磨旗	ru mo qi	1959897
+黄圆旗	huang yuan qi	1959408
+荣河县	rong he xian	1958919
+商丘县	shang qiu xian	1958430
+那塔县	na ta xian	1957941
+广南县	guang nan xian	1957452
+易涝区	yi lao qu	1956963
+师灵乡	shi ling xiang	1956474
+指令区	zhi ling qu	1955985
+前颈区	qian jing qu	1955496
+脑窝区	nao wo qu	1955007
+油旺区	you wang qu	1954518
+曹岗乡	cao gang xiang	1954029
+患牙区	huan ya qu	1953540
+缺碘区	que dian qu	1953051
+适碘区	shi dian qu	1952562
+克山县	ke shan xian	1952073
+荥阳县	xing yang xian	1951584
+擎龙旗	qing long qi	1951095
+光福县	guang fu xian	1950606
+穷破区	qiong po qu	1950117
+切备区	qie bei qu	1949628
+郡九县	jun jiu xian	1949139
+永年县	yong nian xian	1948650
+枞阳县	zong yang xian	1948161
+潘纳区	pan na qu	1947672
+做公区	zuo gong qu	1947183
+令诸乡	ling zhu xiang	1946694
+看文区	kan wen qu	1946205
+极尖区	ji jian qu	1945716
+富文乡	fu wen xiang	1945227
+治一县	zhi yi xian	1944738
+两熟区	liang shu qu	1944249
+崎玉县	qi yu xian	1943760
+试饮区	shi yin qu	1943271
+仪反旗	yi fan qi	1942782
+质密区	zhi mi qu	1942293
+必游区	bi you qu	1941804
+外上区	wai shang qu	1941315
+或洋区	huo yang qu	1940826
+楚阿县	chu a xian	1940337
+今略区	jin lve qu	1939848
+宗喀乡	zong ka xiang	1939359
+紫端区	zi duan qu	1938870
+进舍区	jin she qu	1938381
+经扶县	jing fu xian	1937892
+面龙旗	mian long qi	1937403
+平论区	ping lun qu	1936914
+胶南县	jiao nan xian	1936425
+刘浩乡	liu hao xiang	1935936
+东余乡	dong yu xiang	1935447
+烟雪区	yan xue qu	1934958
+军普区	jun pu qu	1934469
+干阳区	gan yang qu	1933980
+巨陵乡	ju ling xiang	1933491
+柴岗乡	chai gang xiang	1933002
+王孟乡	wang meng xiang	1932513
+热斑区	re ban qu	1932024
+低碘区	di dian qu	1931535
+降王旗	jiang wang qi	1931046
+黑魂区	hei hun qu	1930557
+过其县	guo qi xian	1930068
+见无旗	jian wu qi	1929579
+属柜县	shu gui xian	1929090
+祝其县	zhu qi xian	1928601
+这四县	zhe si xian	1928112
+即小县	ji xiao xian	1927623
+重训区	zhong xun qu	1927134
+土沃乡	tu wo xiang	1926645
+江滋县	jiang zi xian	1926156
+杜城县	du cheng xian	1925667
+改葭县	gai jia xian	1925178
+梁泉县	liang quan xian	1924689
+中温区	zhong wen qu	1924200
+事诸旗	shi zhu qi	1923711
+至雾区	zhi wu qu	1923222
+屯阳乡	tun yang xiang	1922733
+从择区	cong ze qu	1922244
+做冰区	zuo bing qu	1921755
+高引区	gao yin qu	1921266
+保农县	bao nong xian	1920777
+夺火乡	duo huo xiang	1920288
+好座区	hao zuo qu	1919799
+里仁乡	li ren xiang	1919310
+传一旗	chuan yi qi	1918821
+知海澄县	zhi hai cheng xian	1918332
+以斯佩塞区	yi si pei sai qu	1917843
+争汉鼓旗	zheng han gu qi	1917354
+影卫莫旗	ying wei mo qi	1916865
+祭吾之旗	ji wu zhi qi	1916376
+泌酸腺区	mi suan xian qu	1915887
+乌拉尔军区	wu la er jun qu	1915398
+城灰民区	cheng hui min qu	1914909
+宝国吐乡	bao guo tu xiang	1914420
+从仁多乡	cong ren duo xiang	1913931
+加卢佐区	jia lu zuo qu	1913442
+东乌珠穆沁旗	dong wu zhu mu qin qi	1912953
+新疆吐鲁番地区	xin jiang tu lu fan di qu	1912464
+玛纳斯县	ma na si xian	1911975
+长阳土家族自治县	zhang yang tu jia zu zi zhi xian	1911486
+香蚁翠旗	xiang yi cui qi	1910997
+看文脏区	kan wen zang qu	1910508
+大渡口区	da du kou qu	1910019
+引黄灌区	yin huang guan qu	1909530
+复立汉旗	fu li han qi	1909041
+喀勒沁旗	ka lei qin qi	1908552
+白碱滩区	bai jian tan qu	1908063
+岳普湖县	yue pu hu xian	1907574
+英吉沙县	ying ji sha xian	1907085
+盟民木旗	meng min mu qi	1906596
+井陉矿区	jing xing kuang qu	1906107
+峰峰矿区	feng feng kuang qu	1905618
+金口河区	jin kou he qu	1905129
+当木江乡	dang mu jiang xiang	1904640
+东乡族自治县	dong xiang zu zi zhi xian	1904151
+鄂温克族自治旗	e wen ke zu zi zhi qi	1903662
+榔科和区	lang ke he qu	1903173
+西乌珠穆沁旗	xi wu zhu mu qin qi	1902684
+太行军区	tai xing jun qu	1902195
+龙马潭区	long ma tan qu	1901706
+散州辖县	san zhou xia xian	1901217
+前南斯拉夫地区	qian nan si la fu di qu	1900728
+布理渊区	bu li yuan qu	1900239
+融水苗族自治县	rong shui miao zu zi zhi xian	1899750
+鄱阳湖自然保护区	po yang hu zi ran bao hu qu	1899261
+今蒙公乡	jin meng gong xiang	1898772
+入乡随乡	ru xiang sui xiang	1898283
+贵州省铜仁地区	gui zhou sheng tong ren di qu	1897794
+丰和小县	feng he xiao xian	1897305
+吉安地区	ji an di qu	1896816
+哇尔玛乡	wa er ma xiang	1896327
+策讨六县	ce tao liu xian	1895838
+华侨之乡	hua qiao zhi xiang	1895349
+景宁畲族自治县	jing ning she zu zi zhi xian	1894860
+在琦玉区	zai qi yu qu	1894371
+思茅地区	si mao di qu	1893882
+人比虚区	ren bi xu qu	1893393
+东鲁武县	dong lu wu xian	1892904
+流小破县	liu xiao po xian	1892415
+直罗二县	zhi luo er xian	1891926
+置义川县	zhi yi chuan xian	1891437
+威辛港	wei xin gang	1890948
+最正港	zui zheng gang	1890459
+潭门港	tan men gang	1889970
+人工港	ren gong gang	1889481
+广和港	guang he gang	1888992
+邵甸港	shao dian gang	1888503
+全风港	quan feng gang	1888014
+对粟港	dui su gang	1887525
+而粟港	er su gang	1887036
+吉德港	ji de gang	1886547
+仅英港	jin ying gang	1886058
+现留港	xian liu gang	1885569
+海亨港	hai heng gang	1885080
+水佐港	shui zuo gang	1884591
+韦柳港	wei liu gang	1884102
+英治港	ying zhi gang	1883613
+皮兰港	pi lan gang	1883124
+乘灰港	cheng hui gang	1882635
+美和港	mei he gang	1882146
+陈港港	chen gang gang	1881657
+当乱港	dang luan gang	1881168
+牛岛港	niu dao gang	1880679
+黎乱港	li luan gang	1880190
+人归港	ren gui gang	1879701
+沙格港	sha ge gang	1879212
+波季港	bo ji gang	1878723
+上无港	shang wu gang	1878234
+港叔港	gang shu gang	1877745
+菲诺港	fei nuo gang	1877256
+乌格港	wu ge gang	1876767
+珠港港	zhu gang gang	1876278
+北海港	bei hai gang	1875789
+田庭港	tian ting gang	1875300
+集疏港	ji shu gang	1874811
+停货港	ting huo gang	1874322
+进口港	jin kou gang	1873833
+黄埔港	huang pu gang	1873344
+池田港	chi tian gang	1872855
+因乱港	yin luan gang	1872366
+修木港	xiu mu gang	1871877
+自一港	zi yi gang	1871388
+陈庆港	chen qing gang	1870899
+吼头港	hou tou gang	1870410
+伊班港	yi ban gang	1869921
+巴葛港	ba ge gang	1869432
+广卅港	guang sa gang	1868943
+按正港	an zheng gang	1868454
+船无港	chuan wu gang	1867965
+罗得港	luo de gang	1867476
+诉蓝港	su lan gang	1866987
+鲁塞港	lu sai gang	1866498
+维丁港	wei ding gang	1866009
+贝拉港	bei la gang	1865520
+年港港	nian gang gang	1865031
+露萨港	lu sa gang	1864542
+赛得港	sai de gang	1864053
+多和港	duo he gang	1863564
+天然港	tian ran gang	1863075
+主冲港	zhu chong gang	1862586
+罗先港	luo xian gang	1862097
+集电港	ji dian gang	1861608
+邱桂港	qiu gui gang	1861119
+镇海港	zhen hai gang	1860630
+秀屿港	xiu yu gang	1860141
+看陇港	kan long gang	1859652
+从潭门港	cong tan men gang	1859163
+布莱尔港	bu lai er gang	1858674
+东交民港	dong jiao min gang	1858185
+腓特列港	fei te lie gang	1857696
+中共甘肃省委	zhong gong gan su sheng wei	1857207
+新二和港	xin er he gang	1856718
+奥克兰港	ao ke lan gang	1856229
+别尔江斯克港	bie er jiang si ke gang	1855740
+蒙巴萨港	meng ba sa gang	1855251
+西陵长江大桥	xi ling chang jiang da qiao	1854762
+滨河公园	bin he gong yuan	1854273
+淮海公园	huai hai gong yuan	1853784
+当槙岛	dang dian dao	1853295
+说槙岛	shuo dian dao	1852806
+度槙岛	du dian dao	1852317
+趁槙岛	chen dian dao	1851828
+迪翁岛	di weng dao	1851339
+丽士岛	li shi dao	1850850
+帕如岛	pa ru dao	1850361
+自歌岛	zi ge dao	1849872
+而五岛	er wu dao	1849383
+对五岛	dui wu dao	1848894
+东引岛	dong yin dao	1848405
+高登岛	gao deng dao	1847916
+赞特岛	zan te dao	1847427
+北兰岛	bei lan dao	1846938
+鹿灵岛	lu ling dao	1846449
+西月岛	xi yue dao	1845960
+费信岛	fei xin dao	1845471
+景宏岛	jing hong dao	1844982
+谷偷岛	gu tou dao	1844493
+秋津岛	qiu jin dao	1844004
+伊露岛	yi lu dao	1843515
+拔作岛	ba zuo dao	1843026
+马雷岛	ma lei dao	1842537
+卓武岛	zhuo wu dao	1842048
+因主岛	yin zhu dao	1841559
+拉央岛	la yang dao	1841070
+从晨岛	cong chen dao	1840581
+奇亚岛	qi ya dao	1840092
+奥兰岛	ao lan dao	1839603
+能运岛	neng yun dao	1839114
+空冷岛	kong leng dao	1838625
+琴麻岛	qin ma dao	1838136
+从浦岛	cong pu dao	1837647
+说浦岛	shuo pu dao	1837158
+俄尼岛	e ni dao	1836669
+叫浦岛	jiao pu dao	1836180
+将慎岛	jiang shen dao	1835691
+克魔岛	ke mo dao	1835202
+里秋岛	li qiu dao	1834713
+过秋岛	guo qiu dao	1834224
+埃雷岛	ai lei dao	1833735
+蓝兰岛	lan lan dao	1833246
+打特岛	da te dao	1832757
+伊班岛	yi ban dao	1832268
+布鹅岛	bu e dao	1831779
+人魔岛	ren mo dao	1831290
+科弗岛	ke fu dao	1830801
+从奎岛	cong kui dao	1830312
+水和岛	shui he dao	1829823
+延坪岛	yan ping dao	1829334
+雾蜃岛	wu shen dao	1828845
+斯旺岛	si wang dao	1828356
+明霞岛	ming xia dao	1827867
+权令岛	quan ling dao	1827378
+光撞岛	guang zhuang dao	1826889
+自开岛	zi kai dao	1826400
+嫌槙岛	xian dian dao	1825911
+而君岛	er jun dao	1825422
+库雷岛	ku lei dao	1824933
+基优岛	ji you dao	1824444
+从暖岛	cong nuan dao	1823955
+得文岛	de wen dao	1823466
+米尔岛	mi er dao	1822977
+叫槙岛	jiao dian dao	1822488
+塔埃岛	ta ai dao	1821999
+奥静岛	ao jing dao	1821510
+咖那岛	ka na dao	1821021
+首味岛	shou wei dao	1820532
+钱买岛	qian mai dao	1820043
+某子岛	mou zi dao	1819554
+花岙岛	hua ao dao	1819065
+陵兰岛	ling lan dao	1818576
+流炎岛	liu yan dao	1818087
+障壁岛	zhang bi dao	1817598
+大龟岛	da gui dao	1817109
+姐真岛	jie zhen dao	1816620
+班丹岛	ban dan dao	1816131
+尼豪岛	ni hao dao	1815642
+下鹅岛	xia e dao	1815153
+科斯岛	ke si dao	1814664
+癸亚岛	gui ya dao	1814175
+南竿岛	nan gan dao	1813686
+基迪岛	ji di dao	1813197
+因沉岛	yin chen dao	1812708
+到奎岛	dao kui dao	1812219
+叫巴岛	jiao ba dao	1811730
+海和岛	hai he dao	1811241
+乔姆岛	qiao mu dao	1810752
+由水岛	you shui dao	1810263
+塞柏岛	sai bai dao	1809774
+从水岛	cong shui dao	1809285
+而水岛	er shui dao	1808796
+小公岛	xiao gong dao	1808307
+来犬岛	lai quan dao	1807818
+劳宾岛	lao bin dao	1807329
+马祖岛	ma zu dao	1806840
+福留岛	fu liu dao	1806351
+鬼颜岛	gui yan dao	1805862
+吉鲁岛	ji lu dao	1805373
+依夫岛	yi fu dao	1804884
+或槙岛	huo dian dao	1804395
+变鹅岛	bian e dao	1803906
+姆克岛	mu ke dao	1803417
+题战岛	ti zhan dao	1802928
+但槙岛	dan dian dao	1802439
+指槙岛	zhi dian dao	1801950
+落槙岛	luo dian dao	1801461
+猜槙岛	cai dian dao	1800972
+索维岛	suo wei dao	1800483
+从晓岛	cong xiao dao	1799994
+跟晓岛	gen xiao dao	1799505
+中舞岛	zhong wu dao	1799016
+如牛岛	ru niu dao	1798527
+和莱岛	he lai dao	1798038
+如槙岛	ru dian dao	1797549
+从槙岛	cong dian dao	1797060
+那槙岛	na dian dao	1796571
+真封岛	zhen feng dao	1796082
+看藤岛	kan teng dao	1795593
+调宾岛	diao bin dao	1795104
+戈雷岛	ge lei dao	1794615
+点翠岛	dian cui dao	1794126
+艾丘岛	ai qiu dao	1793637
+北州岛	bei zhou dao	1793148
+鬼岩岛	gui yan dao	1792659
+西翁岛	xi weng dao	1792170
+贾尼岛	jia ni dao	1791681
+武公岛	wu gong dao	1791192
+受城岛	shou cheng dao	1790703
+里奎岛	li kui dao	1790214
+维提岛	wei ti dao	1789725
+巴里岛	ba li dao	1789236
+哥雷岛	ge lei dao	1788747
+地朝岛	di chao dao	1788258
+罗门岛	luo men dao	1787769
+割喉岛	ge hou dao	1787280
+喀托岛	ka tuo dao	1786791
+西苔岛	xi tai dao	1786302
+岩根岛	yan gen dao	1785813
+赤岩岛	chi yan dao	1785324
+银岩岛	yin yan dao	1784835
+超玩岛	chao wan dao	1784346
+玛纳岛	ma na dao	1783857
+美乃岛	mei nai dao	1783368
+令鹅岛	ling e dao	1782879
+拉哇岛	la wa dao	1782390
+相牧岛	xiang mu dao	1781901
+鸟白岛	niao bai dao	1781412
+来罗岛	lai luo dao	1780923
+戈达岛	ge da dao	1780434
+物久岛	wu jiu dao	1779945
+法法岛	fa fa dao	1779456
+瑶亚岛	yao ya dao	1778967
+恶系岛	e xi dao	1778478
+加鲁岛	jia lu dao	1777989
+保和岛	bao he dao	1777500
+从索岛	cong suo dao	1777011
+厄兰岛	e lan dao	1776522
+默恩岛	mo en dao	1776033
+帕延岛	pa yan dao	1775544
+那尔岛	na er dao	1775055
+跟鹅岛	gen e dao	1774566
+航两岛	hang liang dao	1774077
+来爱岛	lai ai dao	1773588
+东甲岛	dong jia dao	1773099
+雷王岛	lei wang dao	1772610
+经汤岛	jing tang dao	1772121
+澄月岛	cheng yue dao	1771632
+对摩岛	dui mo dao	1771143
+为摩岛	wei mo dao	1770654
+洋湾岛	yang wan dao	1770165
+拉鲁岛	la lu dao	1769676
+厄巴岛	e ba dao	1769187
+称先岛	cheng xian dao	1768698
+星岬岛	xing jia dao	1768209
+冶下岛	ye xia dao	1767720
+从和槙岛	cong he dian dao	1767231
+选奥臻岛	xuan ao zhen dao	1766742
+以拉鲁岛	yi la lu dao	1766253
+渡嘉敷岛	du jia fu dao	1765764
+原加亚岛	yuan jia ya dao	1765275
+托洛缪岛	tuo luo mou dao	1764786
+过旗津岛	guo qi jin dao	1764297
+斯卡易岛	si ka yi dao	1763808
+狗和鹅岛	gou he e dao	1763319
+诺福克岛	nuo fu ke dao	1762830
+于茂伊岛	yu mao yi dao	1762341
+以布鹅岛	yi bu e dao	1761852
+对夏暮岛	dui xia mu dao	1761363
+拉央拉央岛	la yang la yang dao	1760874
+马霍卡岛	ma huo ka dao	1760385
+奥尔洪岛	ao er hong dao	1759896
+曼狄尔岛	man di er dao	1759407
+江神二岛	jiang shen er dao	1758918
+猫和鹅岛	mao he e dao	1758429
+西普莱岛	xi pu lai dao	1757940
+米洛斯岛	mi luo si dao	1757451
+布干维尔岛	bu gan wei er dao	1756962
+多米尼加岛	duo mi ni jia dao	1756473
+安提瓜岛	an ti gua dao	1755984
+圣勒拿岛	sheng lei na dao	1755495
+倘把槙岛	tang ba dian dao	1755006
+以卡坦岛	yi ka tan dao	1754517
+马约特岛	ma yue te dao	1754028
+比云虚岛	bi yun xu dao	1753539
+果特兰岛	guo te lan dao	1753050
+从夏暮岛	cong xia mu dao	1752561
+奥埃诺岛	ao ai nuo dao	1752072
+圣赫拿岛	sheng he na dao	1751583
+木伦河	mu lun he	1751094
+达尔河	da er he	1750605
+机擎河	ji qing he	1750116
+照万河	zhao wan he	1749627
+沙摊馆	sha tan guan	1749138
+陈连河	chen lian he	1748649
+血之河	xue zhi he	1748160
+全忠馆	quan zhong guan	1747671
+萨宾河	sa bin he	1747182
+光之河	guang zhi he	1746693
+竞放馆	jing fang guan	1746204
+廉凉河	lian liang he	1745715
+沙默河	sha mo he	1745226
+这石馆	zhe shi guan	1744737
+王瑞河	wang rui he	1744248
+哈萨河	ha sa he	1743759
+和阗河	he tian he	1743270
+乔罗河	qiao luo he	1742781
+制科馆	zhi ke guan	1742292
+樟田河	zhang tian he	1741803
+小臭河	xiao chou he	1741314
+小浊河	xiao zhuo he	1740825
+冯瑞河	feng rui he	1740336
+罗伊河	luo yi he	1739847
+称此河	cheng ci he	1739358
+饮干河	yin gan he	1738869
+胡卢河	hu lu he	1738380
+游和河	you he he	1737891
+苏拉河	su la he	1737402
+藤香馆	teng xiang guan	1736913
+眉公河	mei gong he	1736424
+辨奈河	bian nai he	1735935
+至奈河	zhi nai he	1735446
+过奈河	guo nai he	1734957
+而奈河	er nai he	1734468
+华颂馆	hua song guan	1733979
+青庄馆	qing zhuang guan	1733490
+尽枕河	jin zhen he	1733001
+特什河	te shen he	1732512
+梁恩河	liang en he	1732023
+蒂萨河	di sa he	1731534
+雷特河	lei te he	1731045
+伊列河	yi lie he	1730556
+金田河	jin tian he	1730067
+由卫河	you wei he	1729578
+接卫河	jie wei he	1729089
+无入馆	wu ru guan	1728600
+奇梦馆	qi meng guan	1728111
+以杜河	yi du he	1727622
+通博河	tong bo he	1727133
+下八河	xia ba he	1726644
+涑水河	su shui he	1726155
+斯贝河	si bei he	1725666
+西尽河	xi jin he	1725177
+鲁麻河	lu ma he	1724688
+亚耳河	ya er he	1724199
+赤之馆	chi zhi guan	1723710
+蒸味馆	zheng wei guan	1723221
+如决河	ru jue he	1722732
+安律河	an lv he	1722243
+大鱼河	da yu he	1721754
+洛州河	luo zhou he	1721265
+武里河	wu li he	1720776
+来大馆	lai da guan	1720287
+竹皮河	zhu pi he	1719798
+尚贤河	shang xian he	1719309
+穆西河	mu xi he	1718820
+咸若馆	xian ruo guan	1718331
+军史馆	jun shi guan	1717842
+利珀河	li po he	1717353
+棉桥河	mian qiao he	1716864
+玉隆河	yu long he	1716375
+麦宿河	mai su he	1715886
+新苏馆	xin su guan	1715397
+梅蒂河	mei di he	1714908
+德拉河	de la he	1714419
+壮气河	zhuang qi he	1713930
+瓦尔河	wa er he	1713441
+闹魂河	nao hun he	1712952
+开棋馆	kai qi guan	1712463
+那棋馆	na qi guan	1711974
+尚藏馆	shang cang guan	1711485
+切罕河	qie han he	1710996
+波悟馆	bo wu guan	1710507
+傅物馆	fu wu guan	1710018
+广济河	guang ji he	1709529
+虚宫馆	xu gong guan	1709040
+宁远河	ning yuan he	1708551
+治官馆	zhi guan guan	1708062
+莱因河	lai yin he	1707573
+绕阳河	rao yang he	1707084
+上味馆	shang wei guan	1706595
+黄原河	huang yuan he	1706106
+其川河	qi chuan he	1705617
+民览馆	min lan guan	1705128
+层洋馆	ceng yang guan	1704639
+加尔河	jia er he	1704150
+森和河	sen he he	1703661
+紫车河	zi che he	1703172
+将济河	jiang ji he	1702683
+饮尽河	yin jin he	1702194
+拉瓦河	la wa he	1701705
+和俊河	he jun he	1701216
+冶木河	ye mu he	1700727
+林颂河	lin song he	1700238
+编查馆	bian cha guan	1699749
+贝壳馆	bei ke guan	1699260
+拍耶河	pai ye he	1698771
+明乔河	ming qiao he	1698282
+拉贝河	la bei he	1697793
+萨勒河	sa lei he	1697304
+叁里河	san li he	1696815
+临乐馆	lin le guan	1696326
+补浪河	bu lang he	1695837
+柯柏河	ke bai he	1695348
+塔兹河	ta zi he	1694859
+新沭河	xin shu he	1694370
+乌赞河	wu zan he	1693881
+祈念馆	qi nian guan	1693392
+科博馆	ke bo guan	1692903
+诺敏河	nuo min he	1692414
+凡筑河	fan zhu he	1691925
+察隅河	cha yu he	1691436
+汉北河	han bei he	1690947
+蓟运河	ji yun he	1690458
+搏物馆	bo wu guan	1689969
+丁猪馆	ding zhu guan	1689480
+严究馆	yan jiu guan	1688991
+迎之馆	ying zhi guan	1688502
+尊生馆	zun sheng guan	1688013
+因塘河	yin tang he	1687524
+男涩馆	nan se guan	1687035
+南据河	nan ju he	1686546
+造狼馆	zao lang guan	1686057
+乌介河	wu jie he	1685568
+漫画馆	man hua guan	1685079
+衙差馆	ya cha guan	1684590
+占全河	zhan quan he	1684101
+赵圈河	zhao quan he	1683612
+唐人馆	tang ren guan	1683123
+岩杵河	yan chu he	1682634
+甘微河	gan wei he	1682145
+钟宝馆	zhong bao guan	1681656
+借山馆	jie shan guan	1681167
+村胶河	cun jiao he	1680678
+连棋馆	lian qi guan	1680189
+顺岚河	shun lan he	1679700
+试任馆	shi ren guan	1679211
+鲜蟹馆	xian xie guan	1678722
+格胜河	ge sheng he	1678233
+沿州河	yan zhou he	1677744
+江镇河	jiang zhen he	1677255
+中佐河	zhong zuo he	1676766
+夹一河	jia yi he	1676277
+峡门河	xia men he	1675788
+刘森河	liu sen he	1675299
+城高河	cheng gao he	1674810
+庶常馆	shu chang guan	1674321
+小苍河	xiao cang he	1673832
+宜芸馆	yi yun guan	1673343
+大驶馆	da shi guan	1672854
+青禾馆	qing he guan	1672365
+滕头馆	teng tou guan	1671876
+为央馆	wei yang guan	1671387
+欲济河	yu ji he	1670898
+总造河	zong zao he	1670409
+莱梦河	lai meng he	1669920
+俯协河	fu xie he	1669431
+通死馆	tong si guan	1668942
+选岩馆	xuan yan guan	1668453
+南朗河	nan lang he	1667964
+看泽河	kan ze he	1667475
+黑龙河	hei long he	1666986
+尼曼河	ni man he	1666497
+皮克河	pi ke he	1666008
+弗莱河	fu lai he	1665519
+赤宾河	chi bin he	1665030
+河洧河	he wei he	1664541
+咨同馆	zi tong guan	1664052
+警体馆	jing ti guan	1663563
+秦在河	qin zai he	1663074
+阿母河	a mu he	1662585
+热川馆	re chuan guan	1662096
+糙志河	cao zhi he	1661607
+如川河	ru chuan he	1661118
+品监馆	pin jian guan	1660629
+日此馆	ri ci guan	1660140
+院三馆	yuan san guan	1659651
+克兰河	ke lan he	1659162
+魁汀河	kui ting he	1658673
+灵汤馆	ling tang guan	1658184
+洛泽河	luo ze he	1657695
+入散馆	ru san guan	1657206
+毛累河	mao lei he	1656717
+神从河	shen cong he	1656228
+兵击馆	bing ji guan	1655739
+停云馆	ting yun guan	1655250
+赖源河	lai yuan he	1654761
+源升河	yuan sheng he	1654272
+摆浪河	bai lang he	1653783
+而守河	er shou he	1653294
+拾角馆	shi jiao guan	1652805
+门托河	men tuo he	1652316
+金芝河	jin zhi he	1651827
+借云馆	jie yun guan	1651338
+罗尼河	luo ni he	1650849
+加冷河	jia leng he	1650360
+进洋馆	jin yang guan	1649871
+塞约河	sai yue he	1649382
+抄得河	chao de he	1648893
+尹隆河	yin long he	1648404
+马逊河	ma xun he	1647915
+北倚河	bei yi he	1647426
+寺家河	si jia he	1646937
+关守河	guan shou he	1646448
+暗鬼馆	an gui guan	1645959
+身毒河	shen du he	1645470
+洪札河	hong zha he	1644981
+库尔河	ku er he	1644492
+知尔河	zhi er he	1644003
+音档馆	yin dang guan	1643514
+惠济河	hui ji he	1643025
+修在河	xiu zai he	1642536
+抗芝馆	kang zhi guan	1642047
+灵芬馆	ling fen guan	1641558
+礼思河	li si he	1641069
+城规馆	cheng gui guan	1640580
+欧瓦河	ou wa he	1640091
+咖灰馆	ka hui guan	1639602
+绿涟河	lv lian he	1639113
+名楼馆	ming lou guan	1638624
+叫梗河	jiao geng he	1638135
+李义河	li yi he	1637646
+布哈河	bu ha he	1637157
+等俊河	deng jun he	1636668
+与俊河	yu jun he	1636179
+总明馆	zong ming guan	1635690
+非尼河	fei ni he	1635201
+先拿馆	xian na guan	1634712
+群艺馆	qun yi guan	1634223
+东把河	dong ba he	1633734
+开赢馆	kai ying guan	1633245
+自博馆	zi bo guan	1632756
+对俊河	dui jun he	1632267
+格尔河	ge er he	1631778
+必逾河	bi yu he	1631289
+城依河	cheng yi he	1630800
+索日河	suo ri he	1630311
+乔萨河	qiao sa he	1629822
+宪权馆	xian quan guan	1629333
+达勃河	da bo he	1628844
+小沽河	xiao gu he	1628355
+黑源河	hei yuan he	1627866
+弘孝馆	hong xiao guan	1627377
+李潇河	li xiao he	1626888
+柒言馆	qi yan guan	1626399
+郭家河	guo jia he	1625910
+朴敏河	pu min he	1625421
+汉画馆	han hua guan	1624932
+苑南馆	yuan nan guan	1624443
+苑北馆	yuan bei guan	1623954
+南姑河	nan gu he	1623465
+引其河	yin qi he	1622976
+山经河	shan jing he	1622487
+漫坝河	man ba he	1621998
+海对河	hai dui he	1621509
+涵秋馆	han qiu guan	1621020
+郁里河	yu li he	1620531
+离惕河	li ti he	1620042
+想古馆	xiang gu guan	1619553
+地游河	di you he	1619064
+水和河	shui he he	1618575
+南隆河	nan long he	1618086
+对守河	dui shou he	1617597
+欧宰姆河	ou zai mu he	1617108
+马吉卜河	ma ji bo he	1616619
+底特律河	di te lv he	1616130
+浮而嘎河	fu er ga he	1615641
+摩泽尔河	mo ze er he	1615152
+浑巴什河	hun ba shen he	1614663
+永堕奈河	yong duo nai he	1614174
+美亥美河	mei hai mei he	1613685
+阿尔诺河	a er nuo he	1613196
+和央拉河	he yang la he	1612707
+原大绿馆	yuan da lv guan	1612218
+罗博克河	luo bo ke he	1611729
+恰雷什河	qia lei shen he	1611240
+爱古斯河	ai gu si he	1610751
+克莱德河	ke lai de he	1610262
+借山吟馆	jie shan yin guan	1609773
+以皮萨河	yi pi sa he	1609284
+耐秣陀河	nai mo tuo he	1608795
+沿萨班河	yan sa ban he	1608306
+德国驻华使馆	de guo zhu hua shi guan	1607817
+玛代拉河	ma dai la he	1607328
+而玛代拉河	er ma dai la he	1606839
+自乌浒河	zi wu hu he	1606350
+以斯佩河	yi si pei he	1605861
+德聂泊尔河	de nie po er he	1605372
+态浓娃馆	tai nong wa guan	1604883
+朱木拿河	zhu mu na he	1604394
+从虎踏河	cong hu ta he	1603905
+林波波河	lin bo bo he	1603416
+涅斯特河	nie si te he	1602927
+石勒喀河	shi lei ka he	1602438
+杰斯纳河	jie si na he	1601949
+简和绞河	jian he jiao he	1601460
+沃尔特河	wo er te he	1600971
+北顿涅茨河	bei dun nie ci he	1600482
+北奥副馆	bei ao fu guan	1599993
+森之洋馆	sen zhi yang guan	1599504
+内瓦罕河	nei wa han he	1599015
+珠喜和俊河	zhu xi he jun he	1598526
+梅韶惠河	mei shao hui he	1598037
+托博尔河	tuo bo er he	1597548
+颓不泡馆	tui bu pao guan	1597059
+船冈字馆	chuan gang zi guan	1596570
+酒吞一馆	jiu tun yi guan	1596081
+南漫坝河	nan man ba he	1595592
+震山震河	zhen shan zhen he	1595103
+勒塞之河	lei sai zhi he	1594614
+汝宁州	ru ning zhou	1594125
+改彬州	gai bin zhou	1593636
+属薪州	shu xin zhou	1593147
+屠潭州	tu tan zhou	1592658
+克邠州	ke bin zhou	1592169
+晋潞州	jin lu zhou	1591680
+冀二州	ji er zhou	1591191
+攻镇州	gong zhen zhou	1590702
+卫等州	wei deng zhou	1590213
+以恒州	yi heng zhou	1589724
+奔朗州	ben lang zhou	1589235
+滁等州	chu deng zhou	1588746
+泰二州	tai er zhou	1588257
+黄等州	huang deng zhou	1587768
+益兰州	yi lan zhou	1587279
+云内州	yun nei zhou	1586790
+宝昌州	bao chang zhou	1586301
+封保州	feng bao zhou	1585812
+桂二州	gui er zhou	1585323
+攻沅州	gong yuan zhou	1584834
+送舒州	song shu zhou	1584345
+吞四州	tun si zhou	1583856
+收会州	shou hui zhou	1583367
+围潞州	wei lu zhou	1582878
+非正州	fei zheng zhou	1582389
+湟二州	huang er zhou	1581900
+幸岐州	xing qi zhou	1581411
+金复州	jin fu zhou	1580922
+南义州	nan yi zhou	1580433
+平蔡州	ping cai zhou	1579944
+健至州	jian zhi zhou	1579455
+冀等州	ji deng zhou	1578966
+临鹤州	lin he zhou	1578477
+侵镇州	qin zhen zhou	1577988
+救镜州	jiu jing zhou	1577499
+当镜州	dang jing zhou	1577010
+郓二州	yun er zhou	1576521
+围涂州	wei tu zhou	1576032
+秦二州	qin er zhou	1575543
+磁三州	ci san zhou	1575054
+攻卫州	gong wei zhou	1574565
+于濠州	yu hao zhou	1574076
+驻舒州	zhu shu zhou	1573587
+任黎州	ren li zhou	1573098
+保洛州	bao luo zhou	1572609
+之松州	zhi song zhou	1572120
+归幽州	gui you zhou	1571631
+称戎州	cheng rong zhou	1571142
+过应州	guo ying zhou	1570653
+于洛州	yu luo zhou	1570164
+营二州	ying er zhou	1569675
+幸潞州	xing lu zhou	1569186
+虢二州	guo er zhou	1568697
+奥什州	ao shen zhou	1568208
+纳伦州	na lun zhou	1567719
+至怀州	zhi huai zhou	1567230
+出睦州	chu mu zhou	1566741
+黎世州	li shi zhou	1566252
+狄卡州	di ka zhou	1565763
+讨三州	tao san zhou	1565274
+舒诺州	shu nuo zhou	1564785
+巴马州	ba ma zhou	1564296
+及汉州	ji han zhou	1563807
+回地州	hui di zhou	1563318
+若乃州	ruo nai zhou	1562829
+鱼鸟州	yu niao zhou	1562340
+陷阶州	xian jie zhou	1561851
+在钧州	zai jun zhou	1561362
+解等州	jie deng zhou	1560873
+去坡州	qu po zhou	1560384
+雅二州	ya er zhou	1559895
+河二州	he er zhou	1559406
+可洋州	ke yang zhou	1558917
+攻汾州	gong fen zhou	1558428
+唐浩州	tang hao zhou	1557939
+鸡田州	ji tian zhou	1557450
+侵处州	qin chu zhou	1556961
+升恭州	sheng gong zhou	1556472
+照几州	zhao ji zhou	1555983
+郑泳州	zheng yong zhou	1555494
+向渭州	xiang wei zhou	1555005
+广源州	guang yuan zhou	1554516
+派邕州	pai yong zhou	1554027
+到春州	dao chun zhou	1553538
+以瀚州	yi han zhou	1553049
+官由州	guan you zhou	1552560
+和献州	he xian zhou	1552071
+宋府州	song fu zhou	1551582
+回翰州	hui han zhou	1551093
+到岚州	dao lan zhou	1550604
+闻邕州	wen yong zhou	1550115
+本外州	ben wai zhou	1549626
+定八州	ding ba zhou	1549137
+美瑞州	mei rui zhou	1548648
+贬吉州	bian ji zhou	1548159
+关八州	guan ba zhou	1547670
+对纪州	dui ji zhou	1547181
+判梓州	pan zi zhou	1546692
+调数州	diao shu zhou	1546203
+比别州	bi bie zhou	1545714
+攻茂州	gong mao zhou	1545225
+潘等州	pan deng zhou	1544736
+走辰州	zou chen zhou	1544247
+从塔州	cong ta zhou	1543758
+年渭州	nian wei zhou	1543269
+直治州	zhi zhi zhou	1542780
+送容州	song rong zhou	1542291
+住塔州	zhu ta zhou	1541802
+但伶州	dan ling zhou	1541313
+思等州	si deng zhou	1540824
+但潞州	dan lu zhou	1540335
+战洪州	zhan hong zhou	1539846
+且桓州	qie huan zhou	1539357
+吴灭州	wu mie zhou	1538868
+时潞州	shi lu zhou	1538379
+属绵州	shu mian zhou	1537890
+属松州	shu song zhou	1537401
+盐治州	yan zhi zhou	1536912
+盐禄州	yan lu zhou	1536423
+盐泊州	yan po zhou	1535934
+孔从州	kong cong zhou	1535445
+时麟州	shi lin zhou	1534956
+元珍州	yuan zhen zhou	1534467
+改真州	gai zhen zhou	1533978
+杭二州	hang er zhou	1533489
+隔绵州	ge mian zhou	1533000
+录外州	lu wai zhou	1532511
+对思州	dui si zhou	1532022
+治恩州	zhi en zhou	1531533
+于楚州	yu chu zhou	1531044
+领丹州	ling dan zhou	1530555
+称怀州	cheng huai zhou	1530066
+天汉州	tian han zhou	1529577
+密等州	mi deng zhou	1529088
+从恩州	cong en zhou	1528599
+天兴州	tian xing zhou	1528110
+于梓州	yu zi zhou	1527621
+沈健州	shen jian zhou	1527132
+解浔州	jie xun zhou	1526643
+由浔州	you xun zhou	1526154
+中康州	zhong kang zhou	1525665
+归卫州	gui wei zhou	1525176
+置浚州	zhi jun zhou	1524687
+背方州	bei fang zhou	1524198
+有阳州	you yang zhou	1523709
+任邠州	ren bin zhou	1523220
+合六州	he liu zhou	1522731
+商四州	shang si zhou	1522242
+阅三州	yue san zhou	1521753
+改舒州	gai shu zhou	1521264
+日真州	ri zhen zhou	1520775
+伊等州	yi deng zhou	1520286
+汝拉州	ru la zhou	1519797
+字里州	zi li zhou	1519308
+城盐州	cheng yan zhou	1518819
+陷介州	xian jie zhou	1518330
+唐潞州	tang lu zhou	1517841
+自普州	zi pu zhou	1517352
+念八州	nian ba zhou	1516863
+在郸州	zai dan zhou	1516374
+福宁州	fu ning zhou	1515885
+驻恒州	zhu heng zhou	1515396
+莫七州	mo qi zhou	1514907
+兖三州	yan san zhou	1514418
+寇幽州	kou you zhou	1513929
+阶四州	jie si zhou	1513440
+唐舒州	tang shu zhou	1512951
+从猷州	cong you zhou	1512462
+沙六州	sha liu zhou	1511973
+施宗州	shi zong zhou	1511484
+过八州	guo ba zhou	1510995
+知保州	zhi bao zhou	1510506
+主镇州	zhu zhen zhou	1510017
+改献州	gai xian zhou	1509528
+斯克州	si ke zhou	1509039
+广六州	guang liu zhou	1508550
+应三州	ying san zhou	1508061
+胜二州	sheng er zhou	1507572
+梁二州	liang er zhou	1507083
+郡汉州	jun han zhou	1506594
+郡秀州	jun xiu zhou	1506105
+郡剑州	jun jian zhou	1505616
+原等州	yuan deng zhou	1505127
+青三州	qing san zhou	1504638
+杭四州	hang si zhou	1504149
+贬峡州	bian xia zhou	1503660
+寇廉州	kou lian zhou	1503171
+韩三州	han san zhou	1502682
+出潞州	chu lu zhou	1502193
+前融州	qian rong zhou	1501704
+陕军州	shan jun zhou	1501215
+以半州	yi ban zhou	1500726
+克容州	ke rong zhou	1500237
+于麟州	yu lin zhou	1499748
+奔雪州	ben xue zhou	1499259
+应二州	ying er zhou	1498770
+领宋州	ling song zhou	1498281
+任筠州	ren yun zhou	1497792
+克开州	ke kai zhou	1497303
+保一州	bao yi zhou	1496814
+鲁塞州	lu sai zhou	1496325
+舒门州	shu men zhou	1495836
+为六州	wei liu zhou	1495347
+至拔州	zhi ba zhou	1494858
+悦班州	yue ban zhou	1494369
+姑墨州	gu mo zhou	1493880
+洮等州	tao deng zhou	1493391
+塔州州	ta zhou zhou	1492902
+内三州	nei san zhou	1492413
+威茂州	wei mao zhou	1491924
+往美州	wang mei zhou	1491435
+非一州	fei yi zhou	1490946
+设开州	she kai zhou	1490457
+从珠州	cong zhu zhou	1489968
+各叛州	ge pan zhou	1489479
+实濠州	shi hao zhou	1488990
+每地州	mei di zhou	1488501
+唐四州	tang si zhou	1488012
+歙二州	she er zhou	1487523
+当六州	dang liu zhou	1487034
+之汾州	zhi fen zhou	1486545
+路府州	lu fu zhou	1486056
+下萨州	xia sa zhou	1485567
+园在州	yuan zai zhou	1485078
+制向州	zhi xiang zhou	1484589
+得檀州	de tan zhou	1484100
+来卫州	lai wei zhou	1483611
+宁羌州	ning qiang zhou	1483122
+狄格州	di ge zhou	1482633
+感巫州	gan wu zhou	1482144
+崔辰州	cui chen zhou	1481655
+任渭州	ren wei zhou	1481166
+叫檀州	jiao tan zhou	1480677
+袭破朗州	xi po lang zhou	1480188
+胜州二州	sheng zhou er zhou	1479699
+青莱二州	qing lai er zhou	1479210
+衣阿华州	yi a hua zhou	1478721
+自叶莫州	zi ye mo zhou	1478232
+寇西会州	kou xi hui zhou	1477743
+索诺拉州	suo nuo la zhou	1477254
+时属岚州	shi shu lan zhou	1476765
+唐吐邠州	tang tu bin zhou	1476276
+司等六州	si deng liu zhou	1475787
+美亥俄州	mei hai e zhou	1475298
+合剌和州	he la he zhou	1474809
+废北三州	fei bei san zhou	1474320
+高宝宁据州	gao bao ning ju zhou	1473831
+彭策尔州	peng ce er zhou	1473342
+从方汉州	cong fang han zhou	1472853
+集富亚州	ji fu ya zhou	1472364
+镇抚二州	zhen fu er zhou	1471875
+兴灵七州	xing ling qi zhou	1471386
+兖豫四州	yan yu si zhou	1470897
+韦拉克鲁斯州	wei la ke lu si zhou	1470408
+连克沂州	lian ke yi zhou	1469919
+苗侗之州	miao dong zhi zhou	1469430
+于深宫	yu shen gong	1468941
+连昌宫	lian chang gong	1468452
+商商宫	shang shang gong	1467963
+复六宫	fu liu gong	1467474
+已六宫	yi liu gong	1466985
+但卫宫	dan wei gong	1466496
+派五宫	pai wu gong	1466007
+安农宫	an nong gong	1465518
+韩影宫	han ying gong	1465029
+到献宫	dao xian gong	1464540
+有合宫	you he gong	1464051
+约六宫	yue liu gong	1463562
+锦之宫	jin zhi gong	1463073
+能暖宫	neng nuan gong	1462584
+琬琰宫	wan yan gong	1462095
+宴归宫	yan gui gong	1461606
+显庆宫	xian qing gong	1461117
+宜勒宫	yi lei gong	1460628
+阿农宫	a nong gong	1460139
+以梓宫	yi zi gong	1459650
+而雨宫	er yu gong	1459161
+桃川宫	tao chuan gong	1458672
+梦腾宫	meng teng gong	1458183
+趁卫宫	chen wei gong	1457694
+薄罗宫	bao luo gong	1457205
+里雨宫	li yu gong	1456716
+妖之宫	yao zhi gong	1456227
+可超宫	ke chao gong	1455738
+兰池宫	lan chi gong	1455249
+崇训宫	chong xun gong	1454760
+冷寒宫	leng han gong	1454271
+森之宫	sen zhi gong	1453782
+手和宫	shou he gong	1453293
+离泽宫	li ze gong	1452804
+骗高宫	pian gao gong	1452315
+设六宫	she liu gong	1451826
+西敏宫	xi min gong	1451337
+宣曲宫	xuan qu gong	1450848
+做凉宫	zuo liang gong	1450359
+兑七宫	dui qi gong	1449870
+坎一宫	kan yi gong	1449381
+明光宫	ming guang gong	1448892
+卢佛宫	lu fu gong	1448403
+保寿宫	bao shou gong	1447914
+关圣宫	guan sheng gong	1447425
+荣康宫	rong kang gong	1446936
+冬茵宫	dong yin gong	1446447
+赤珠宫	chi zhu gong	1445958
+昌运宫	chang yun gong	1445469
+朝合宫	chao he gong	1444980
+尹之宫	yin zhi gong	1444491
+帕纳宫	pa na gong	1444002
+迷镜宫	mi jing gong	1443513
+许进宫	xu jin gong	1443024
+兴梓宫	xing zi gong	1442535
+宗阳宫	zong yang gong	1442046
+有表宫	you biao gong	1441557
+而暖宫	er nuan gong	1441068
+广建宫	guang jian gong	1440579
+角徵宫	jiao zheng gong	1440090
+看布宫	kan bu gong	1439601
+云楼宫	yun lou gong	1439112
+居桐宫	ju tong gong	1438623
+拿凉宫	na liang gong	1438134
+选田宫	xuan tian gong	1437645
+找凉宫	zhao liang gong	1437156
+蓝滕宫	lan teng gong	1436667
+冬樱宫	dong ying gong	1436178
+洞霄宫	dong xiao gong	1435689
+来鹭宫	lai lu gong	1435200
+受赐宫	shou ci gong	1434711
+看卫宫	kan wei gong	1434222
+承和宫	cheng he gong	1433733
+正满宫	zheng man gong	1433244
+但凉宫	dan liang gong	1432755
+中凉宫	zhong liang gong	1432266
+夜虚宫	ye xu gong	1431777
+想酸宫	xiang suan gong	1431288
+天斗宫	tian dou gong	1430799
+步高宫	bu gao gong	1430310
+绝六宫	jue liu gong	1429821
+安慈宫	an ci gong	1429332
+向布宫	xiang bu gong	1428843
+为布宫	wei bu gong	1428354
+普希宫	pu xi gong	1427865
+汐之宫	xi zhi gong	1427376
+进秦宫	jin qin gong	1426887
+直岛宫	zhi dao gong	1426398
+在昱宫	zai yu gong	1425909
+镌云宫	juan yun gong	1425420
+服高宫	fu gao gong	1424931
+抓攀宫	zhua pan gong	1424442
+流银宫	liu yin gong	1423953
+有五宫	you wu gong	1423464
+过六宫	guo liu gong	1422975
+发隐宫	fa yin gong	1422486
+推坎宫	tui kan gong	1421997
+丹桓宫	dan huan gong	1421508
+刻桓宫	ke huan gong	1421019
+天八宫	tian ba gong	1420530
+地八宫	di ba gong	1420041
+及八宫	ji ba gong	1419552
+前七宫	qian qi gong	1419063
+阿方宫	a fang gong	1418574
+朝武宫	chao wu gong	1418085
+惠庆宫	hui qing gong	1417596
+昭信宫	zhao xin gong	1417107
+其音宫	qi yin gong	1416618
+粟之宫	su zhi gong	1416129
+努玛宫	nu ma gong	1415640
+回悬铃宫	hui xuan ling gong	1415151
+至寿禧宫	zhi shou xi gong	1414662
+从寿禧宫	cong shou xi gong	1414173
+汉普敦宫	han pu dun gong	1413684
+由三隆宫	you san long gong	1413195
+秋仲伊宫	qiu zhong yi gong	1412706
+幸仁智宫	xing ren zhi gong	1412217
+以仁智宫	yi ren zhi gong	1411728
+工共公宫	gong gong gong gong	1411239
+作曜华之宫	zuo yao hua zhi gong	1410750
+冠宠六宫	guan chong liu gong	1410261
+因灵济宫	yin ling ji gong	1409772
+称灵济宫	cheng ling ji gong	1409283
+不之省	bu zhi sheng	1408794
+省高省	sheng gao sheng	1408305
+变吃省	bian chi sheng	1407816
+威伦省	wei lun sheng	1407327
+令察省	ling cha sheng	1406838
+大豫省	da yu sheng	1406349
+除由省	chu you sheng	1405860
+宁等省	ning deng sheng	1405371
+辽北省	liao bei sheng	1404882
+永盖省	yong gai sheng	1404393
+县邑省	xian yi sheng	1403904
+市总省	shi zong sheng	1403415
+王其省	wang qi sheng	1402926
+从眉省	cong mei sheng	1402437
+假魁省	jia kui sheng	1401948
+同中省	tong zhong sheng	1401459
+滏镇省	fu zhen sheng	1400970
+之字省	zhi zi sheng	1400481
+泥轰省	ni hong sheng	1399992
+斯克省	si ke sheng	1399503
+玩多省	wan duo sheng	1399014
+呼得省	hu de sheng	1398525
+江辽省	jiang liao sheng	1398036
+不肝省	bu gan sheng	1397547
+国包省	guo bao sheng	1397058
+凡由省	fan you sheng	1396569
+接豫省	jie yu sheng	1396080
+某小省	mou xiao sheng	1395591
+辽灵省	liao ling sheng	1395102
+关卫省	guan wei sheng	1394613
+车和省	che he sheng	1394124
+这六省	zhe liu sheng	1393635
+卡恰省	ka qia sheng	1393146
+加龙省	jia long sheng	1392657
+吉赞省	ji zan sheng	1392168
+非川省	fei chuan sheng	1391679
+比弓省	bi gong sheng	1391190
+有曼省	you man sheng	1390701
+走曼省	zou man sheng	1390212
+放首省	fang shou sheng	1389723
+钦布省	qin bu sheng	1389234
+自吃省	zi chi sheng	1388745
+考六省	kao liu sheng	1388256
+巨巨省	ju ju sheng	1387767
+晋六省	jin liu sheng	1387278
+双狗省	shuang gou sheng	1386789
+毫之省	hao zhi sheng	1386300
+凡言省	fan yan sheng	1385811
+其不省	qi bu sheng	1385322
+圣菲省	sheng fei sheng	1384833
+来魁省	lai kui sheng	1384344
+分和省	fen he sheng	1383855
+袁日省	yuan ri sheng	1383366
+白不省	bai bu sheng	1382877
+纠豫省	jiu yu sheng	1382388
+赞詹省	zan zhan sheng	1381899
+院和省	yuan he sheng	1381410
+如高省	ru gao sheng	1380921
+今新省	jin xin sheng	1380432
+然新省	ran xin sheng	1379943
+佩滕省	pei teng sheng	1379454
+课和省	ke he sheng	1378965
+保和省	bao he sheng	1378476
+赫瓦省	he wa sheng	1377987
+宫发省	gong fa sheng	1377498
+比副省	bi fu sheng	1377009
+中裁省	zhong cai sheng	1376520
+赣几省	gan ji sheng	1376031
+时会省	shi hui sheng	1375542
+青等省	qing deng sheng	1375053
+致炫省	zhi xuan sheng	1374564
+俺鲁省	an lu sheng	1374075
+时方省	shi fang sheng	1373586
+克略省	ke lve sheng	1373097
+省冬省	sheng dong sheng	1372608
+尽归之省	jin gui zhi sheng	1372119
+高联拿省	gao lian na sheng	1371630
+迈凯督省	mai kai du sheng	1371141
+法尔斯省	fa er si sheng	1370652
+老察和省	lao cha he sheng	1370163
+多攒多省	duo zan duo sheng	1369674
+浙一和省	zhe yi he sheng	1369185
+布宜诺斯艾利斯省	bu yi nuo si ai li si sheng	1368696
+东戈壁省	dong ge bi sheng	1368207
+科尔多瓦省	ke er duo wa sheng	1367718
+胡齐斯坦省	hu qi si tan sheng	1367229
+布党京省	bu dang jing sheng	1366740
+后处	hou chu	1366251
+还处	hai chu	1365762
+从处	cong chu	1365273
+想处	xiang chu	1364784
+或处	huo chu	1364295
+个处	ge chu	1363806
+对处	dui chu	1363317
+前处	qian chu	1362828
+当处	dang chu	1362339
+但处	dan chu	1361850
+屏处	ping chu	1361361
+合处	he chu	1360872
+收处	shou chu	1360383
+篮处	lan chu	1359894
+海处	hai chu	1359405
+布处	bu chu	1358916
+肝处	gan chu	1358427
+怜处	lian chu	1357938
+蔓处	man chu	1357449
+档处	dang chu	1356960
+卵处	luan chu	1356471
+仰处	yang chu	1355982
+距处	ju chu	1355493
+铣处	xi chu	1355004
+法处	fa chu	1354515
+凉处	liang chu	1354026
+热处	re chu	1353537
+表处	biao chu	1353048
+骗处	pian chu	1352559
+俗处	su chu	1352070
+药处	yao chu	1351581
+寒处	han chu	1351092
+延处	yan chu	1350603
+恒处	heng chu	1350114
+肥处	fei chu	1349625
+北处	bei chu	1349136
+机处	ji chu	1348647
+裂处	lie chu	1348158
+稻处	dao chu	1347669
+卓处	zhuo chu	1347180
+聂处	nie chu	1346691
+台处	tai chu	1346202
+趴处	pa chu	1345713
+求处	qiu chu	1345224
+兜处	dou chu	1344735
+阅处	yue chu	1344246
+终处	zhong chu	1343757
+黄处	huang chu	1343268
+萌处	meng chu	1342779
+箱处	xiang chu	1342290
+友处	you chu	1341801
+粘处	zhan chu	1341312
+井处	jing chu	1340823
+盛处	sheng chu	1340334
+趣处	qu chu	1339845
+世处	shi chu	1339356
+壅处	yong chu	1338867
+急处	ji chu	1338378
+硬处	ying chu	1337889
+部处	bu chu	1337400
+疮处	chuang chu	1336911
+活处	huo chu	1336422
+零处	ling chu	1335933
+妖处	yao chu	1335444
+吴处	wu chu	1334955
+夺处	duo chu	1334466
+监处	jian chu	1333977
+谪处	zhe chu	1333488
+腹处	fu chu	1332999
+洞处	dong chu	1332510
+滑处	hua chu	1332021
+己处	ji chu	1331532
+尊处	zun chu	1331043
+尘处	chen chu	1330554
+进处	jin chu	1330065
+丑处	chou chu	1329576
+浮处	fu chu	1329087
+净处	jing chu	1328598
+挑处	tiao chu	1328109
+妈处	ma chu	1327620
+暴处	bao chu	1327131
+牛处	niu chu	1326642
+汇处	hui chu	1326153
+核处	he chu	1325664
+贵处	gui chu	1325175
+栖处	qi chu	1324686
+鼻处	bi chu	1324197
+立处	li chu	1323708
+思处	si chu	1323219
+振处	zhen chu	1322730
+卧处	wo chu	1322241
+战处	zhan chu	1321752
+豁处	huo chu	1321263
+托处	tuo chu	1320774
+耳处	er chu	1320285
+甜处	tian chu	1319796
+郑处	zheng chu	1319307
+俨处	yan chu	1318818
+涣处	huan chu	1318329
+屯处	tun chu	1317840
+暂处	zan chu	1317351
+枕处	zhen chu	1316862
+激处	ji chu	1316373
+姐处	jie chu	1315884
+改处	gai chu	1315395
+信处	xin chu	1314906
+业处	ye chu	1314417
+洼处	wa chu	1313928
+闹处	nao chu	1313439
+任处	ren chu	1312950
+歌处	ge chu	1312461
+证处	zheng chu	1311972
+秘处	mi chu	1311483
+记处	ji chu	1310994
+缓处	huan chu	1310505
+另处	ling chu	1310016
+熊处	xiong chu	1309527
+剑处	jian chu	1309038
+称处	cheng chu	1308549
+挨处	ai chu	1308060
+理处	li chu	1307571
+髙处	gao chu	1307082
+伊处	yi chu	1306593
+叔处	shu chu	1306104
+梯处	ti chu	1305615
+未处	wei chu	1305126
+横处	heng chu	1304637
+良处	liang chu	1304148
+猴处	hou chu	1303659
+干处	gan chu	1303170
+桅处	wei chu	1302681
+支处	zhi chu	1302192
+刘处	liu chu	1301703
+甚处	shen chu	1301214
+戊处	wu chu	1300725
+灰处	hui chu	1300236
+拆处	chai chu	1299747
+裙处	qun chu	1299258
+内处	nei chu	1298769
+玩处	wan chu	1298280
+亏处	kui chu	1297791
+发处	fa chu	1297302
+美处	mei chu	1296813
+回处	hui chu	1296324
+体处	ti chu	1295835
+设处	she chu	1295346
+酌处	zhuo chu	1294857
+格处	ge chu	1294368
+曹处	cao chu	1293879
+率处	lv chu	1293390
+隔处	ge chu	1292901
+拗处	ao chu	1292412
+导处	dao chu	1291923
+往处	wang chu	1291434
+厚处	hou chu	1290945
+薄处	bao chu	1290456
+孤处	gu chu	1289967
+香处	xiang chu	1289478
+避处	bi chu	1288989
+拳处	quan chu	1288500
+陡处	dou chu	1288011
+百处	bai chu	1287522
+杨处	yang chu	1287033
+解处	jie chu	1286544
+泉处	quan chu	1286055
+轨处	gui chu	1285566
+源处	yuan chu	1285077
+青处	qing chu	1284588
+排处	pai chu	1284099
+跳处	tiao chu	1283610
+牙处	ya chu	1283121
+稀处	xi chu	1282632
+臣处	chen chu	1282143
+粉处	fen chu	1281654
+斯处	si chu	1281165
+裸处	luo chu	1280676
+越处	yue chu	1280187
+腕处	wan chu	1279698
+若处	ruo chu	1279209
+白处	bai chu	1278720
+领处	ling chu	1278231
+具处	ju chu	1277742
+完处	wan chu	1277253
+脱处	tuo chu	1276764
+爽处	shuang chu	1276275
+尔处	er chu	1275786
+方处	fang chu	1275297
+项处	xiang chu	1274808
+春处	chun chu	1274319
+超处	chao chu	1273830
+弟处	di chu	1273341
+局处	ju chu	1272852
+沦处	lun chu	1272363
+润处	run chu	1271874
+目处	mu chu	1271385
+组处	zu chu	1270896
+眉处	mei chu	1270407
+郊处	jiao chu	1269918
+启处	qi chu	1269429
+印处	yin chu	1268940
+写处	xie chu	1268451
+装处	zhuang chu	1267962
+说处	shuo chu	1267473
+飘处	piao chu	1266984
+丝处	si chu	1266495
+兄处	xiong chu	1266006
+企处	qi chu	1265517
+税处	shui chu	1265028
+遁处	dun chu	1264539
+穷处	qiong chu	1264050
+禹处	yu chu	1263561
+猫处	mao chu	1263072
+髋处	kuan chu	1262583
+崔处	cui chu	1262094
+截处	jie chu	1261605
+奇处	qi chu	1261116
+监察处	jian cha chu	1260627
+赠香处	zeng xiang chu	1260138
+挂犁处	gua li chu	1259649
+赖德处	lai de chu	1259160
+然中处	ran zhong chu	1258671
+往门处	wang men chu	1258182
+德教处	de jiao chu	1257693
+订合处	ding he chu	1257204
+胸乳处	xiong ru chu	1256715
+云归处	yun gui chu	1256226
+屯军处	tun jun chu	1255737
+不恒处	bu heng chu	1255248
+最根处	zui gen chu	1254759
+路务处	lu wu chu	1254270
+海表处	hai biao chu	1253781
+圆首处	yuan shou chu	1253292
+表耳处	biao er chu	1252803
+曾游处	ceng you chu	1252314
+章水处	zhang shui chu	1251825
+暂栖处	zan qi chu	1251336
+叶基处	ye ji chu	1250847
+相掩处	xiang yan chu	1250358
+场界处	chang jie chu	1249869
+外弯处	wai wan chu	1249380
+而游处	er you chu	1248891
+族叔处	zu shu chu	1248402
+安环处	an huan chu	1247913
+光门处	guang men chu	1247424
+任汝处	ren ru chu	1246935
+面检处	mian jian chu	1246446
+轮拱处	lun gong chu	1245957
+背人处	bei ren chu	1245468
+法念处	fa nian chu	1244979
+浅流处	qian liu chu	1244490
+遑安处	huang an chu	1244001
+幽崖处	you ya chu	1243512
+燃犀处	ran xi chu	1243023
+酒绿处	jiu lv chu	1242534
+无匿处	wu ni chu	1242045
+笔根处	bi gen chu	1241556
+笔肚处	bi du chu	1241067
+居夷处	ju yi chu	1240578
+军戍处	jun shu chu	1240089
+寿燕处	shou yan chu	1239600
+御主处	yu zhu chu	1239111
+之聚处	zhi ju chu	1238622
+从栖处	cong qi chu	1238133
+急诊处	ji zhen chu	1237644
+会朋处	hui peng chu	1237155
+光寒处	guang han chu	1236666
+弯尾处	wan wei chu	1236177
+董永处	dong yong chu	1235688
+镜托处	jing tuo chu	1235199
+贾不处	jia bu chu	1234710
+系代处	xi dai chu	1234221
+银心处	yin xin chu	1233732
+铃羽处	ling yu chu	1233243
+埋经处	mai jing chu	1232754
+仙月处	xian yue chu	1232265
+表商处	biao shang chu	1231776
+加黑处	jia hei chu	1231287
+近城处	jin cheng chu	1230798
+见法处	jian fa chu	1230309
+因当处	yin dang chu	1229820
+警保处	jing bao chu	1229331
+胡永处	hu yong chu	1228842
+德不处	de bu chu	1228353
+发界处	fa jie chu	1227864
+拍锥处	pai zhui chu	1227375
+能谷处	neng gu chu	1226886
+未安处	wei an chu	1226397
+耐而处	nai er chu	1225908
+之佳处	zhi jia chu	1225419
+疝门处	shan men chu	1224930
+望夫处	wang fu chu	1224441
+酒颈处	jiu jing chu	1223952
+船经处	chuan jing chu	1223463
+未晓处	wei xiao chu	1222974
+其残处	qi can chu	1222485
+亚鲁处	ya lu chu	1221996
+念归处	nian gui chu	1221507
+寄放处	ji fang chu	1221018
+到汉处	dao han chu	1220529
+篇尾处	pian wei chu	1220040
+游冶处	you ye chu	1219551
+野保处	ye bao chu	1219062
+脚腿处	jiao tui chu	1218573
+县承处	xian cheng chu	1218084
+瓣静处	ban jing chu	1217595
+隐息处	yin xi chu	1217106
+左腋处	zuo ye chu	1216617
+交介处	jiao jie chu	1216128
+胡根处	hu gen chu	1215639
+看蒂处	kan di chu	1215150
+之根处	zhi gen chu	1214661
+流折处	liu zhe chu	1214172
+领香处	ling xiang chu	1213683
+胎肩处	tai jian chu	1213194
+以班处	yi ban chu	1212705
+避人处	bi ren chu	1212216
+下凸处	xia tu chu	1211727
+断树处	duan shu chu	1211238
+胁骨处	xie gu chu	1210749
+近蒂处	jin di chu	1210260
+掌垫处	zhang dian chu	1209771
+通讯处	tong xun chu	1209282
+即寒处	ji han chu	1208793
+楼角处	lou jiao chu	1208304
+康陶处	kang tao chu	1207815
+照根处	zhao gen chu	1207326
+土崖处	tu ya chu	1206837
+发规处	fa gui chu	1206348
+蹄踵处	ti zhong chu	1205859
+炮尾处	pao wei chu	1205370
+避胡处	bi hu chu	1204881
+会计处	kuai ji chu	1204392
+微斯处	wei si chu	1203903
+屋脚处	wu jiao chu	1203414
+笔仙处	bi xian chu	1202925
+回曲处	hui qu chu	1202436
+落归处	luo gui chu	1201947
+无细处	wu xi chu	1201458
+荒石处	huang shi chu	1200969
+粘竿处	zhan gan chu	1200480
+施仁处	shi ren chu	1199991
+下著处	xia zhu chu	1199502
+肺野处	fei ye chu	1199013
+之粟处	zhi su chu	1198524
+颜乐处	yan le chu	1198035
+禁游处	jin you chu	1197546
+建井处	jian jing chu	1197057
+微纳处	wei na chu	1196568
+樊乐处	fan le chu	1196079
+无冬处	wu dong chu	1195590
+权维处	quan wei chu	1195101
+雁丘处	yan qiu chu	1194612
+雾门处	wu men chu	1194123
+最角处	zui jiao chu	1193634
+脑仁处	nao ren chu	1193145
+品兰处	pin lan chu	1192656
+林茵处	lin yin chu	1192167
+徒限处	tu xian chu	1191678
+汉战处	han zhan chu	1191189
+赤鬼处	chi gui chu	1190700
+窦打处	dou da chu	1190211
+小弦处	xiao xian chu	1189722
+库角处	ku jiao chu	1189233
+刑侦处	xing zhen chu	1188744
+知羞处	zhi xiu chu	1188255
+大吾处	da wu chu	1187766
+衣脚处	yi jiao chu	1187277
+盖姆处	gai mu chu	1186788
+分证处	fen zheng chu	1186299
+往归处	wang gui chu	1185810
+上不处	shang bu chu	1185321
+身安处	shen an chu	1184832
+交影处	jiao ying chu	1184343
+问礼处	wen li chu	1183854
+要人处	yao ren chu	1183365
+寻佳处	xun jia chu	1182876
+无溪处	wu xi chu	1182387
+技装处	ji zhuang chu	1181898
+看红处	kan hong chu	1181409
+归歇处	gui xie chu	1180920
+针栓处	zhen shuan chu	1180431
+没寻处	mei xun chu	1179942
+露碳处	lu tan chu	1179453
+银晕处	yin yun chu	1178964
+度翼处	du yi chu	1178475
+原龙处	yuan long chu	1177986
+黑泽处	hei ze chu	1177497
+稍北处	shao bei chu	1177008
+虽尚处	sui shang chu	1176519
+有常处	you chang chu	1176030
+沟岔处	gou cha chu	1175541
+危防处	wei fang chu	1175052
+角镖处	jiao biao chu	1174563
+离汉处	li han chu	1174074
+善宇处	shan yu chu	1173585
+张耳处	zhang er chu	1173096
+车帘处	che lian chu	1172607
+街尾处	jie wei chu	1172118
+田虎处	tian hu chu	1171629
+受钉处	shou ding chu	1171140
+开榫处	kai sun chu	1170651
+识君处	shi jun chu	1170162
+之异处	zhi yi chu	1169673
+曼督斯处	man du si chu	1169184
+艾华斯处	ai hua si chu	1168695
+从曼璐处	cong man lu chu	1168206
+即居静处	ji ju jing chu	1167717
+至宗敏处	zhi zong min chu	1167228
+逝不古处	shi bu gu chu	1166739
+得饶人处	de rao ren chu	1166250
+刘翠青处	liu cui qing chu	1165761
+李仲云处	li zhong yun chu	1165272
+物起念处	wu qi nian chu	1164783
+漠西跋斯处	mo xi ba si chu	1164294
+麦世宏处	mai shi hong chu	1163805
+盖尝泰处	gai chang tai chu	1163316
+鼠白胜处	shu bai sheng chu	1162827
+黄村火车站	huang cun huo che zhan	1162338
+高米店北	gao mi dian bei	1161849
+惠新西街北口	hui xin xi jie bei kou	1161360
+大屯路东	da tun lu dong	1160871
+北苑路北	bei yuan lu bei	1160382
+立水桥南	li shui qiao nan	1159893
+天通苑南	tian tong yuan nan	1159404
+北运河东	bei yun he dong	1158915
+北运河西	bei yun he xi	1158426
+物资学院路	wu zi xue yuan lu	1157937
+白石桥南	bai shi qiao nan	1157448
+海淀五路居	hai dian wu lu ju	1156959
+欢乐谷景区	huan le gu jing qu	1156470
+南楼梓庄	nan lou zi zhuang	1155981
+广渠门内	guang qu men nei	1155492
+安德里北街	an de li bei jie	1155003
+回龙观东大街	hui long guan dong da jie	1154514
+大红门南	da hong men nan	1154025
+火箭万源	huo jian wan yuan	1153536
+丰台南路	feng tai nan lu	1153047
+丰台东大街	feng tai dong da jie	1152558
+六里桥东	liu li qiao dong	1152069
+东风北桥	dong feng bei qiao	1151580
+稻香湖路	dao xiang hu lu	1151091
+农大南路	nong da nan lu	1150602
+良乡南关	liang xiang nan guan	1150113
+良乡大学城西	liang xiang da xue cheng xi	1149624
+良乡大学城北	liang xiang da xue cheng bei	1149135
+大石河东	da shi he dong	1148646
+房山城关	fang shan cheng guan	1148157
+亦庄文化园	yi zhuang wen hua yuan	1147668
+荣昌东街	rong chang dong jie	1147179
+同济南路	tong ji nan lu	1146690
+亦庄火车站	yi zhuang huo che zhan	1146201
+共富新村	gong fu xin cun	1145712
+远东大道	yuan dong da dao	1145223
+创新中路	chuang xin zhong lu	1144734
+长江南路	chang jiang nan lu	1144245
+奉浦大道	feng pu da dao	1143756
+灵岩南路	ling yan nan lu	1143267
+华夏西路	hua xia xi lu	1142778
+北洋泾路	bei yang jing lu	1142289
+外高桥保税区南	wai gao qiao bao shui qu nan	1141800
+外高桥保税区北	wai gao qiao bao shui qu bei	1141311
+大华三路	da hua san lu	1140822
+鞍山新村	an shan xin cun	1140333
+延吉中路	yan ji zhong lu	1139844
+杨高中路	yang gao zhong lu	1139355
+殷高东路	yin gao dong lu	1138866
+桃浦新村	tao pu xin cun	1138377
+昌吉东路	chang ji dong lu	1137888
+桂林公园	gui lin gong yuan	1137399
+华夏中路	hua xia zhong lu	1136910
+鹤沙航城	he sha hang cheng	1136421
+徐泾北城	xu jing bei cheng	1135932
+三鲁公路	san lu gong lu	1135443
+东城一路	dong cheng yi lu	1134954
+飞翔公园	fei xiang gong yuan	1134465
+白云文化广场	bai yun wen hua guang chang	1133976
+汉溪长隆	han xi zhang long	1133487
+白云大道北	bai yun da dao bei	1132998
+京溪南方医院	jing xi nan fang yi yuan	1132509
+大学城北	da xue cheng bei	1132020
+黄阁汽车城	huang ge qi che cheng	1131531
+团一大广场	tuan yi da guang chang	1131042
+南村万博	nan cun wan bo	1130553
+凤凰新村	feng huang xin cun	1130064
+马鞍山公园	ma an shan gong yuan	1129575
+花果山公园	hua guo shan gong yuan	1129086
+白云东平	bai yun dong ping	1128597
+体育中心南	ti yu zhong xin nan	1128108
+普君北路	pu jun bei lu	1127619
+滠口新城	she kou xin cheng	1127130
+徐州新村	xu zhou xin cun	1126641
+利济北路	li ji bei lu	1126152
+古田一路	gu tian yi lu	1125663
+五环大道	wu huan da dao	1125174
+东吴大道	dong wu da dao	1124685
+码头潭公园	ma tou tan gong yuan	1124196
+藏龙东街	cang long dong jie	1123707
+金融港北	jin rong gang bei	1123218
+黄龙山路	huang long shan lu	1122729
+宏图大道	hong tu da dao	1122240
+沌阳大道	dun yang da dao	1121751
+汉阳客运站	han yang ke yun zhan	1121262
+四新大道	si xin da dao	1120773
+武汉商务区	wu han shang wu qu	1120284
+惠济二路	hui ji er lu	1119795
+二七小路	er qi xiao lu	1119306
+梅苑小区	mei yuan xiao qu	1118817
+工业四路	gong ye si lu	1118328
+金银湖公园	jin yin hu gong yuan	1117839
+园博园北	yuan bo yuan bei	1117350
+国博中心北	guo bo zhong xin bei	1116861
+国博中心南	guo bo zhong xin nan	1116372
+车城东路	che cheng dong lu	1115883
+江夏客厅	jiang xia ke ting	1115394
+纸坊大街	zhi fang da jie	1114905
+青龙山地铁小镇	qing long shan di tie xiao zhen	1114416
+光谷同济医院	guang gu tong ji yi yuan	1113927
+光谷生物园	guang gu sheng wu yuan	1113438
+光谷五路	guang gu wu lu	1112949
+光谷六路	guang gu liu lu	1112460
+光谷七路	guang gu qi lu	1111971
+未来一路	wei lai yi lu	1111482
+未来三路	wei lai san lu	1110993
+新荣客运站	xin rong ke yun zhan	1110504
+瑞景新苑	rui jing xin yuan	1110015
+翠阜新村	cui fu xin cun	1109526
+长虹公园	chang hong gong yuan	1109037
+芥园西道	jie yuan xi dao	1108548
+红旗南路	hong qi nan lu	1108059
+学府工业区	xue fu gong ye qu	1107570
+金钟河大街	jin zhong he da jie	1107081
+宜兴埠北	yi xing bu bei	1106592
+辽河北道	liao he bei dao	1106103
+丹河北道	dan he bei dao	1105614
+北辰科技园北	bei chen ke ji yuan bei	1105125
+外院附中	wai yuan fu zhong	1104636
+水上公园东路	shui shang gong yuan dong lu	1104147
+黑牛城道	hei niu cheng dao	1103658
+梅江公园	mei jiang gong yuan	1103169
+十一经路	shi yi jing lu	1102680
+空港新城江宁	kong gang xin cheng jiang ning	1102191
+翔宇路南	xiang yu lu nan	1101702
+翔宇路北	xiang yu lu bei	1101213
+吉印大道	ji yin da dao	1100724
+天印大道	tian yin da dao	1100235
+雨润大街	yu run da jie	1099746
+桥林新城	qiao lin xin cheng	1099257
+平良大街	ping liang da jie	1098768
+景明佳园	jing ming jia yuan	1098279
+天元西路	tian yuan xi lu	1097790
+胜太西路	sheng tai xi lu	1097301
+宏运大道	hong yun da dao	1096812
+五塘广场	wu tang guang chang	1096323
+柳洲东路	liu zhou dong lu	1095834
+西岗桦墅	xi gang hua shu	1095345
+空港新城溧水	kong gang xin cheng li shui	1094856
+方州广场	fang zhou guang chang	1094367
+浦口万汇城	pu kou wan hui cheng	1093878
+堅尼地城	jian ni di cheng	1093389
+海怡半島	hai yi ban dao	1092900
+郑家院子	zheng jia yuan zi	1092411
+重庆北站南广场	chong qing bei zhan nan guang chang	1091922
+童家院子	tong jia yuan zi	1091433
+空港广场	kong gang guang chang	1090944
+重庆北站北广场	chong qing bei zhan bei guang chang	1090455
+幸福广场	xing fu guang chang	1089966
+园博中心	yuan bo zhong xin	1089477
+民心佳园	min xin jia yuan	1088988
+环山公园	huan shan gong yuan	1088499
+渝北广场	yu bei guang chang	1088010
+中央公园东	zhong yang gong yuan dong	1087521
+洪湖东路	hong hu dong lu	1087032
+建设一路	jian she yi lu	1086543
+中河北路	zhong he bei lu	1086054
+黎明广场	li ming guang chang	1085565
+云峰北街	yun feng bei jie	1085076
+铁西广场	tie xi guang chang	1084587
+开发大道	kai fa da dao	1084098
+十三号街	shi san hao jie	1083609
+人杰湖公园	ren jie hu gong yuan	1083120
+新乐遗址	xin le yi zhi	1082631
+白塔河路	bai ta he lu	1082142
+华南广场	hua nan guang chang	1081653
+学苑广场	xue yuan guang chang	1081164
+红旗西路	hong qi xi lu	1080675
+马栏广场	ma lan guang chang	1080186
+鸿玮澜山	hong wei lan shan	1079697
+金科北路	jin ke bei lu	1079208
+羊犀立交	yang xi li jiao	1078719
+塔子山公园	ta zi shan gong yuan	1078230
+团结新区	tuan jie xin qu	1077741
+金华寺东路	jin hua si dong lu	1077252
+昭觉寺南路	zhao jue si nan lu	1076763
+川藏立交	chuan cang li jiao	1076274
+双流广场	shuang liu guang chang	1075785
+双流西站	shuang liu xi zhan	1075296
+明蜀王陵	ming shu wang ling	1074807
+清江西路	qing jiang xi lu	1074318
+光华公园	guang hua gong yuan	1073829
+北站西二路	bei zhan xi er lu	1073340
+长春站北	chang chun zhan bei	1072851
+解放大路	jie fang da lu	1072362
+工农广场	gong nong guang chang	1071873
+长春西站	chang chun xi zhan	1071384
+西环城路	xi huan cheng lu	1070895
+景阳广场	jing yang guang chang	1070406
+建设广场	jian she guang chang	1069917
+东盛大街	dong sheng da jie	1069428
+南湖大路	nan hu da lu	1068939
+硅谷大街	gui gu da jie	1068450
+前进大街	qian jin da jie	1067961
+亚泰大街	ya tai da jie	1067472
+仙台大街	xian tai da jie	1066983
+华桥外院	hua qiao wai yuan	1066494
+东南湖大路	dong nan hu da lu	1066005
+北亚泰大街	bei ya tai da jie	1065516
+小城子街	xiao cheng zi jie	1065027
+北湖大桥	bei hu da qiao	1064538
+大学城路	da xue cheng lu	1064049
+桐泾北路	tong jing bei lu	1063560
+文化博览中心	wen hua bo lan zhong xin	1063071
+高铁苏州北站	gao tie su zhou bei zhan	1062582
+阳澄湖中路	yang cheng hu zhong lu	1062093
+平泷路东	ping long lu dong	1061604
+三香广场	san xiang guang chang	1061115
+石湖东路	shi hu dong lu	1060626
+宝带桥南	bao dai qiao nan	1060137
+独墅湖南	du shu hu nan	1059648
+独墅湖邻里中心	du shu hu lin li zhong xin	1059159
+孙武纪念园	sun wu ji nian yuan	1058670
+平泷路西	ping long lu xi	1058181
+人民桥南	ren min qiao nan	1057692
+江陵西路	jiang ling xi lu	1057203
+江兴西路	jiang xing xi lu	1056714
+苏州湾东	su zhou wan dong	1056225
+松陵大道	song ling da dao	1055736
+吴江人民广场	wu jiang ren min guang chang	1055247
+石湖莫舍	shi hu mo she	1054758
+苏州湾北	su zhou wan bei	1054269
+昌宏西路	chang hong xi lu	1053780
+南部汽车站	nan bu qi che zhan	1053291
+谊康南路	yi kang nan lu	1052802
+市级行政中心清风	shi ji xing zheng zhong xin qing feng	1052313
+昆明南火车站	kun ming nan huo che zhan	1051824
+穿心鼓楼	chuan xin gu lou	1051335
+西部汽车站	xi bu qi che zhan	1050846
+昌源中路	chang yuan zhong lu	1050357
+拓东体育馆	tuo dong ti yu guan	1049868
+机场中心	ji chang zhong xin	1049379
+凤城十二路	feng cheng shi er lu	1048890
+大明宫北	da ming gong bei	1048401
+曲江池西	qu jiang chi xi	1047912
+神舟大道	shen zhou da dao	1047423
+航天东路	hang tian dong lu	1046934
+郑大科技园	zheng da ke ji yuan	1046445
+农业南路	nong ye nan lu	1045956
+东风南路	dong feng nan lu	1045467
+市体育中心	shi ti yu zhong xin	1044978
+陇海东路	long hai dong lu	1044489
+南五里堡	nan wu li bao	1044000
+华南城西	hua nan cheng xi	1043511
+兰河公园	lan he gong yuan	1043022
+开福区政府	kai fu qu zheng fu	1042533
+梅溪湖西	mei xi hu xi	1042044
+梅溪湖东	mei xi hu dong	1041555
+迎宾路口	ying bin lu kou	1041066
+长沙大道	chang sha da dao	1040577
+长沙火车南站	chang sha huo che nan zhan	1040088
+磁浮机场站	ci fu ji chang zhan	1039599
+磁浮榔梨	ci fu lang li	1039110
+磁浮高铁站	ci fu gao tie zhan	1038621
+福庆北路	fu qing bei lu	1038132
+海晏北路	hai yan bei lu	1037643
+舟孟北路	zhou meng bei lu	1037154
+江厦桥东	jiang sha qiao dong	1036665
+徐家漕长乐	xu jia cao chang le	1036176
+栎社国际机场	li she guo ji ji chang	1035687
+丽园南路	li yuan nan lu	1035198
+外滩大桥	wai tan da qiao	1034709
+锡北运河	xi bei yun he	1034220
+太湖广场	tai hu guang chang	1033731
+华清大桥	hua qing da qiao	1033242
+南湖家园	nan hu jia yuan	1032753
+映月湖公园	ying yue hu gong yuan	1032264
+九里河公园	jiu li he gong yuan	1031775
+东林广场	dong lin guang chang	1031286
+五爱广场	wu ai guang chang	1030797
+梁溪大桥	liang xi da qiao	1030308
+梅园开原寺	mei yuan kai yuan si	1029819
+华楼山路	hua lou shan lu	1029330
+万年泉路	wan nian quan lu	1028841
+董家口火车站	dong jia kou huo che zhan	1028352
+丁公路北	ding gong lu bei	1027863
+艾溪湖西	ai xi hu xi	1027374
+艾溪湖东	ai xi hu dong	1026885
+九龙湖南	jiu long hu nan	1026396
+国体中心	guo ti zhong xin	1025907
+前湖大道	qian hu da dao	1025418
+学府大道东	xue fu da dao dong	1024929
+西乡塘客运站	xi xiang tang ke yun zhan	1024440
+南宁剧场	nan ning ju chang	1023951
+金斗公园	jin dou gong yuan	1023462
+塘西河公园	tang xi he gong yuan	1022973
+滨湖会展中心	bin hu hui zhan zhong xin	1022484
+南站南广场	nan zhan nan guang chang	1021995
+秋浦河路	qiu pu he lu	1021506
+合工大南区	he gong da nan qu	1021017
+西七里塘	xi qi li tang	1020528
+东五里井	dong wu li jing	1020039
+东二十埠	dong er shi bu	1019550
+小孟工业园	xiao meng gong ye yuan	1019061
+清水江路	qing shui jiang lu	1018572
+林城西路	lin cheng xi lu	1018083
+阅山湖公园	yue shan hu gong yuan	1017594
+莲花路口	lian hua lu kou	1017105
+诚毅广场	cheng yi guang chang	1016616
+集美软件园	ji mei ruan jian yuan	1016127
+集美大道	ji mei da dao	1015638
+新疆大街	xin jiang da jie	1015149
+哈尔滨南站	ha er bin nan zhan	1014660
+凯盛源广场	kai sheng yuan guang chang	1014171
+和平医院	he ping yi yuan	1013682
+石家庄东站	shi jia zhuang dong zhan	1013193
+洨河大道	xiao he da dao	1012704
+洛帝尔省	luo di er sheng	1012215
+柏林洪堡	bo lin hong bao	1011726
+凯斯西储	kai si xi chu	1011237
+荣昌校区	rong chang xiao qu	1010748
+珠峰南坡	zhu feng nan po	1010259
+珠峰峰顶	zhu feng feng ding	1009770
+江村大墓	jiang cun da mu	1009281
+昆布冰川	kun bu bing chuan	1008792
+郭店楚墓	guo dian chu mu	1008303
+昔兰尼加	xi lan ni jia	1007814
+索科维亚	suo ke wei ya	1007325
+鲁塞尼亚	lu sai ni ya	1006836
+巴托尼亚	ba tuo ni ya	1006347
+马西亚夫	ma xi ya fu	1005858
+赛博特恩	sai bo te en	1005369
+阿伦黛尔	a lun dai er	1004880
+努曼诺尔	nu man nuo er	1004391
+洛斯里克	luo si li ke	1003902
+马卡斯城	ma ka si cheng	1003413
+迷雾山脉	mi wu shan mai	1002924
+宾州州立	bin zhou zhou li	1002435
+熙仁医院	xi ren yi yuan	1001946
+赫梅米姆	he mei mi mu	1001457
+朝鲜劳动党中央	chao xian lao dong dang zhong yang	1000968
+博泰文化	bo tai wen hua	1000479

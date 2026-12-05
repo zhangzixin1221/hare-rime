@@ -23,6 +23,16 @@ import_tables:
   - cn_dicts/wordfreq_wanxiang    # 万象 2–4 字高频词，校准 base 排序（CC BY 4.0）
   - cn_dicts/term_paper   # 论文与学位写作
   - cn_dicts/term_life    # 校园、职场、公文、生活
+  # 白霜细胞词库（GPL-3.0，tools/import_cells.py 过滤重赋权；短词要求有依据，长术语放行）
+  - cn_dicts/cell_shulihua    # 数理化
+  - cn_dicts/cell_industry    # 工业产品
+  - cn_dicts/cell_history     # 历史人物与事件
+  - cn_dicts/cell_geo         # 地理专名
+  - cn_dicts/cell_place       # 地名与机构
+  - cn_dicts/cell_animal      # 动物
+  - cn_dicts/cell_idiom       # 成语（新华字典成语表校验）
+  - cn_dicts/cell_lit         # 文学与诗句
+  - cn_dicts/cell_hot         # 网络热词（已清洗）
   - cn_dicts/8105     # 字表
   # - cn_dicts/41448  # 大字表（按需启用）（启用时和 8105 同时启用并放在 8105 下面）
   - cn_dicts/base     # 基础词库

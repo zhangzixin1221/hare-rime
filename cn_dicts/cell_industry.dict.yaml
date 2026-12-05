@@ -1,0 +1,1168 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# ------- 工业产品（白霜细胞词库） -------
+# 来源：白霜拼音 https://github.com/gaboolic/rime-frost 的 cn_dicts_cell/industry_product（GPL-3.0）
+# 由 tools/import_cells.py 过滤、重赋权生成，勿手改
+---
+name: cell_industry
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+切刀	qie dao	4000000
+地柜	di gui	3998697
+蛭石	zhi shi	3997394
+筒灯	tong deng	3996091
+中框	zhong kuang	3994788
+醛类	quan lei	3993485
+抓钩	zhua gou	3992182
+养肾	yang shen	3990879
+风叶	feng ye	3989576
+酚类	fen lei	3988273
+护头	hu tou	3986970
+童靴	tong xue	3985667
+护踝	hu huai	3984364
+杯架	bei jia	3983061
+角阀	jiao fa	3981758
+快开	kuai kai	3980455
+铜氧化物	tong yang hua wu	3979152
+天丝	tian si	3977849
+柑桔	gan ju	3976546
+键盘类乐器	jian pan lei yue qi	3975243
+氖气	nai qi	3973940
+球裤	qiu ku	3972637
+门吸	men xi	3971334
+瓶体	ping ti	3970031
+除毛	chu mao	3968728
+麦类	mai lei	3967425
+板岩	ban yan	3966122
+门夹	men jia	3964819
+阀芯	fa xin	3963516
+苯醌	ben kun	3962213
+醚类	mi lei	3960910
+卡圈	ka quan	3959607
+钻套	zuan tao	3958304
+围兜	wei dou	3957001
+草浆	cao jiang	3955698
+尿垫	niao dian	3954395
+醌类	kun lei	3953092
+蟹类	xie lei	3951789
+锅刷	guo shua	3950486
+氪气	ke qi	3949183
+页片	ye pian	3947880
+角灯	jiao deng	3946577
+阀片	fa pian	3945274
+刀杆	dao gan	3943971
+磨片	mo pian	3942668
+滤片	lv pian	3941365
+吹奏类乐器	chui zou lei yue qi	3940062
+铜雕	tong diao	3938759
+钢锉	gang cuo	3937456
+弹拨类乐器	tan bo lei yue qi	3936153
+绒帽	rong mao	3934850
+手饰	shou shi	3933547
+废铝	fei lv	3932244
+长统袜	chang tong wa	3930941
+鞋撑	xie cheng	3929638
+排针	pai zhen	3928335
+焊台	han tai	3927032
+板坯	ban pi	3925729
+砂带	sha dai	3924426
+蓝晶石	lan jing shi	3923123
+废布	fei bu	3921820
+法兰盘	fa lan pan	3920517
+羊眼	yang yan	3919214
+地巾	di jin	3917911
+台钻	tai zuan	3916608
+塑料打火机	su liao da huo ji	3915305
+版材	ban cai	3914002
+鳖类	bie lei	3912699
+豆荚类	dou jia lei	3911396
+测厚仪	ce hou yi	3910093
+营业房	ying ye fang	3908790
+赛车手套	sai che shou tao	3907487
+护角	hu jiao	3906184
+拉刀	la dao	3904881
+卫浴用具	wei yu yong ju	3903578
+标胶	biao jiao	3902275
+速溶茶	su rong cha	3900972
+拉弦类乐器	la xian lei yue qi	3899669
+跳床	tiao chuang	3898366
+内科用药	nei ke yong yao	3897063
+教育培训加盟	jiao yu pei xun jia meng	3895760
+男靴	nan xue	3894457
+攀援植物	pan yuan zhi wu	3893154
+睡衣面料	shui yi mian liao	3891851
+通讯电缆	tong xun dian lan	3890548
+板纸	ban zhi	3889245
+绝缘纸	jue yuan zhi	3887942
+纸袋纸	zhi dai zhi	3886639
+锯锉	ju cuo	3885336
+磨块	mo kuai	3884033
+压力开关	ya li kai guan	3882730
+童椅	tong yi	3881427
+鞋套机	xie tao ji	3880124
+放音设备	fang yin she bei	3878821
+非线性编辑系统	fei xian xing bian ji xi tong	3877518
+底阀	di fa	3876215
+砜类	feng lei	3874912
+酰卤	xian lu	3873609
+硬币清分机	ying bi qing fen ji	3872306
+方坯	fang pi	3871003
+地震仪器	di zhen yi qi	3869700
+打击类乐器	da ji lei yue qi	3868397
+射箭用品	she jian yong pin	3867094
+炼化设备	lian hua she bei	3865791
+美废	mei fei	3864488
+挂镜线	gua jing xian	3863185
+污物桶	wu wu tong	3861882
+油灰刀	you hui dao	3860579
+电子脉冲治疗仪	dian zi mai chong zhi liao yi	3859276
+矫正设备	jiao zheng she bei	3857973
+触片	chu pian	3856670
+红外线灯泡	hong wai xian deng pao	3855367
+金卤灯	jin lu deng	3854064
+芯柱	xin zhu	3852761
+扣饰	kou shi	3851458
+鞋蜡	xie la	3850155
+花瑶	hua yao	3848852
+莫代尔纤维	mo dai er xian wei	3847549
+青年布	qing nian bu	3846246
+色丁	se ding	3844943
+植绒面料	zhi rong mian liao	3843640
+水晶器皿	shui jing qi min	3842337
+锚绳	mao sheng	3841034
+厨用刀	chu yong dao	3839731
+电工钳	dian gong qian	3838428
+焊炬	han ju	3837125
+鸭嘴钳	ya zui qian	3835822
+起动器	qi dong qi	3834519
+办公沙发	ban gong sha fa	3833216
+编程开发软件	bian cheng kai fa ruan jian	3831913
+空白录像带	kong bai lu xiang dai	3830610
+腈类	jing lei	3829307
+涂装设备	tu zhuang she bei	3828004
+胶辊	jiao gun	3826701
+胶印机	jiao yin ji	3825398
+丝印机	si yin ji	3824095
+邮票纸	you piao zhi	3822792
+字典纸	zi dian zhi	3821489
+硫化机	liu hua ji	3820186
+烟胶	yan jiao	3818883
+不锈钢坯	bu xiu gang pi	3817580
+无缝管	wu feng guan	3816277
+白灵菇	bai ling gu	3814974
+果冻类	guo dong lei	3813671
+乳制品加工设备	ru zhi pin jia gong she bei	3812368
+竹笋类	zhu sun lei	3811065
+百分表	bai fen biao	3809762
+轨道衡	gui dao heng	3808459
+流量仪表	liu liang yi biao	3807156
+千分表	qian fen biao	3805853
+温度仪表	wen du yi biao	3804550
+餐饮设备	can yin she bei	3803247
+飞行鞋	fei xing xie	3801944
+烧烤叉	shao kao cha	3800641
+烧烤网	shao kao wang	3799338
+灯用煤油	deng yong mei you	3798035
+反渗透设备	fan shen tou she bei	3796732
+窗锁	chuang suo	3795429
+建筑用粘合剂	jian zhu yong nian he ji	3794126
+燃气系统	ran qi xi tong	3792823
+手工刨	shou gong bao	3791520
+家用血压计	jia yong xue ya ji	3790217
+医用器皿	yi yong qi min	3788914
+技术人员招聘	ji shu ren yuan zhao pin	3787611
+信息展	xin xi zhan	3786308
+杯灯	bei deng	3785005
+冷阴极荧光灯	leng yin ji ying guang deng	3783702
+泡壳	pao ke	3782399
+普通手电筒	pu tong shou dian tong	3781096
+普通照明白炽灯	pu tong zhao ming bai chi deng	3779793
+保安帽	bao an mao	3778490
+合成胶粘剂	he cheng jiao zhan ji	3777187
+女式凉鞋	nv shi liang xie	3775884
+乾祥	qian xiang	3774581
+童皮鞋	tong pi xie	3773278
+鱼皮革	yu pi ge	3771975
+生榛子	sheng zhen zi	3770672
+窗磁	chuang ci	3769369
+球罩	qiu zhao	3768066
+甲壳素纤维	jia ke su xian wei	3766763
+锦类	jin lei	3765460
+丽新布	li xin bu	3764157
+吸湿排汗面料	xi shi pai han mian liao	3762854
+雨衣布	yu yi bu	3761551
+扎染布	zha ran bu	3760248
+坐垫面料	zuo dian mian liao	3758945
+卡通表	ka tong biao	3757642
+卡备份器	ka bei fen qi	3756339
+投币电话机	tou bi dian hua ji	3755036
+线扣	xian kou	3753733
+仓储货架	cang chu huo jia	3752430
+闸把	zha ba	3751127
+杯纸	bei zhi	3749824
+纸品加工	zhi pin jia gong	3748521
+布轮	bu lun	3747218
+斗齿	dou chi	3745915
+划线器	hua xian qi	3744612
+机床附件	ji chuang fu jian	3743309
+木工锉	mu gong cuo	3742006
+瓶阀	ping fa	3740703
+拖链	tuo lian	3739400
+型扳手	xing ban shou	3738097
+按摩用品	an mo yong pin	3736794
+办公台	ban gong tai	3735491
+安全相关软件	an quan xiang guan ruan jian	3734188
+充气模型	chong qi mo xing	3732885
+分支器	fen zhi qi	3731582
+光学摄像机	guang xue she xiang ji	3730279
+数字卫星接收机	shu zi wei xing jie shou ji	3728976
+特技机	te ji ji	3727673
+卫星接收天线	wei xing jie shou tian xian	3726370
+钴氧化物	gu yang hua wu	3725067
+硅氧化物	gui yang hua wu	3723764
+铝氧化物	lv yang hua wu	3722461
+有机化工原料	you ji hua gong yuan liao	3721158
+标识防伪	biao zhi fang wei	3719855
+玻璃类印刷	bo li lei yin shua	3718552
+镀锡板卷马口铁	du xi ban juan ma kou tie	3717249
+纺织及皮革类印刷	fang zhi ji pi ge lei yin shua	3715946
+分离薄膜	fen li bao mo	3714643
+复合类印刷	fu he lei yin shua	3713340
+降解薄膜	jiang jie bao mo	3712037
+金属类印刷	jin shu lei yin shua	3710734
+商标防伪	shang biao fang wei	3709431
+商业印刷加工	shang ye yin shua jia gong	3708128
+书刊印刷加工	shu kan yin shua jia gong	3706825
+塑料类印刷	su liao lei yin shua	3705522
+陶瓷类印刷	tao ci lei yin shua	3704219
+陶瓷油墨	tao ci you mo	3702916
+文件防伪	wen jian fang wei	3701613
+印布油墨	yin bu you mo	3700310
+印刷耗材代理	yin shua hao cai dai li	3699007
+印刷机械专用配件	yin shua ji xie zhuan yong pei jian	3697704
+印刷配套设备	yin shua pei tao she bei	3696401
+印刷项目合作	yin shua xiang mu he zuo	3695098
+印铁油墨	yin tie you mo	3693795
+印章防伪	yin zhang fang wei	3692492
+印纸油墨	yin zhi you mo	3691189
+有价证券防伪	you jia zheng quan fang wei	3689886
+竹木类印刷	zhu mu lei yin shua	3688583
+薄膜拉丝机	bao mo la si ji	3687280
+合成材料抗氧化剂	he cheng cai liao kang yang hua ji	3685977
+合成材料阻燃剂	he cheng cai liao zu ran ji	3684674
+挤塑加工	ji su jia gong	3683371
+加料再生破碎机	jia liao zai sheng po sui ji	3682068
+抗冲击剂	kang chong ji ji	3680765
+农用车轮胎	nong yong che lun tai	3679462
+普通塑料工艺品	pu tong su liao gong yi pin	3678159
+塑胶工艺品	su jiao gong yi pin	3676856
+塑料表面处理	su liao biao mian chu li	3675553
+塑料挤出机	su liao ji chu ji	3674250
+塑料桶罐	su liao tong guan	3672947
+橡胶裁断机	xiang jiao cai duan ji	3671644
+橡胶成型机	xiang jiao cheng xing ji	3670341
+橡胶成型加工	xiang jiao cheng xing jia gong	3669038
+橡胶定型机	xiang jiao ding xing ji	3667735
+橡胶后处理加工	xiang jiao hou chu li jia gong	3666432
+橡胶机械	xiang jiao ji xie	3665129
+橡胶接头机	xiang jiao jie tou ji	3663826
+橡胶贴合机	xiang jiao tie he ji	3662523
+橡胶压延加工	xiang jiao ya yan jia gong	3661220
+橡胶造粒机	xiang jiao zao li ji	3659917
+压克力工艺品	ya ke li gong yi pin	3658614
+压塑加工	ya su jia gong	3657311
+铸塑加工	zhu su jia gong	3656008
+半金属矿产	ban jin shu kuang chan	3654705
+低合金管	di he jin guan	3653402
+地矿勘测设备	di kuang kan ce she bei	3652099
+镀铬板卷	du ge ban juan	3650796
+二手矿业设备	er shou kuang ye she bei	3649493
+二手冶炼设备	er shou ye lian she bei	3648190
+非金属粉末	fei jin shu fen mo	3646887
+钴及钴锭	gu ji gu ding	3645584
+贵金属矿产	gui jin shu kuang chan	3644281
+花纹板卷	hua wen ban juan	3642978
+结构钢管	jie gou gang guan	3641675
+金属材料代理	jin shu cai liao dai li	3640372
+金属丝绳	jin shu si sheng	3639069
+库存及废料	ku cun ji fei liao	3637766
+库存金属材料	ku cun jin shu cai liao	3636463
+矿物代理	kuang wu dai li	3635160
+矿业测量仪器	kuang ye ce liang yi qi	3633857
+矿业物探仪器	kuang ye wu tan yi qi	3632554
+矿业项目合作	kuang ye xiang mu he zuo	3631251
+矿用提升设备	kuang yong ti sheng she bei	3629948
+冷轧板卷	leng zha ban juan	3628645
+炼铁设备	lian tie she bei	3627342
+铝及铝锭	lv ji lv ding	3626039
+镁及镁锭	mei ji mei ding	3624736
+镍及镍锭	nie ji nie ding	3623433
+普通圆钢	pu tong yuan gang	3622130
+铅及铅锭	qian ji qian ding	3620827
+轻有色金属	qing you se jin shu	3619524
+轻有色金属矿产	qing you se jin shu kuang chan	3618221
+热轧板卷	re ya ban juan	3616918
+石墨及碳素产品	shi mo ji tan su chan pin	3615615
+水力选矿设备	shui li xuan kuang she bei	3614312
+酸洗板卷	suan xi ban juan	3613009
+铜及铜锭	tong ji tong ding	3611706
+锡及锡锭	xi ji xi ding	3610403
+稀有金属合金	xi you jin shu he jin	3609100
+稀有金属矿产	xi you jin shu kuang chan	3607797
+稀有色金属	xi you se jin shu	3606494
+锌及锌锭	xin ji xin ding	3605191
+冶金项目合作	ye jin xiang mu he zuo	3603888
+冶炼成套设备	ye lian cheng tao she bei	3602585
+永奇昱祥	yong qi yu xiang	3601282
+有色金属板材	you se jin shu ban cai	3599979
+有色金属棒材	you se jin shu bang cai	3598676
+有色金属带材	you se jin shu dai cai	3597373
+有色金属管材	you se jin shu guan cai	3596070
+有色金属及加工材	you se jin shu ji jia gong cai	3594767
+有色金属加工材	you se jin shu jia gong cai	3593464
+有色金属线材	you se jin shu xian cai	3592161
+优质线材	you zhi xian cai	3590858
+轧钢设备	zha gang she bei	3589555
+重有色金属	zhong you se jin shu	3588252
+重有色金属矿产	zhong you se jin shu kuang chan	3586949
+粗加工水产品	cu jia gong shui chan pin	3585646
+干制水产品	gan zhi shui chan pin	3584343
+罐头食品加工设备	guan tou shi pin jia gong she bei	3583040
+即冲汤料	ji chong tang liao	3581737
+简加工类	jian jia gong lei	3580434
+酒及饮料生产设备	jiu ji yin liao sheng chan she bei	3579131
+冷冻粗加工水产品	leng dong cu jia gong shui chan pin	3577828
+冷冻食品加工设备	leng dong shi pin jia gong she bei	3576525
+免疫抗疲劳	mian yi kang pi lao	3575222
+农牧渔类	nong mu yu lei	3573919
+肉干肉脯	rou gan rou fu	3572616
+深加工类	shen jia gong lei	3571313
+食品储运设备	shi pin chu yun she bei	3570010
+食品烘焙设备	shi pin hong bei she bei	3568707
+食品饮料代理	shi pin yin liao dai li	3567404
+食品饮料项目合作	shi pin yin liao xiang mu he zuo	3566101
+食用菌罐头	shi yong jun guan tou	3564798
+水产罐头	shui chan guan tou	3563495
+水生菜类	shui sheng cai lei	3562192
+速冻面点	su dong mian dian	3560889
+调味品加工设备	tiao wei pin jia gong she bei	3559586
+休闲食品加工设备	xiu xian shi pin jia gong she bei	3558283
+腌制水产品	yan zhi shui chan pin	3556980
+野生菜类	ye sheng cai lei	3555677
+鱼干鱼丝	yu gan yu si	3554374
+包装件试验机	bao zhuang jian shi yan ji	3553071
+玻璃温度计	bo li wen du ji	3551768
+冲击试验机	chong ji shi yan ji	3550465
+电导仪器	dian dao yi qi	3549162
+电流测量仪表	dian liu ce liang yi biao	3547859
+电位差计	dian wei cha ji	3546556
+电压测量仪表	dian ya ce liang yi biao	3545253
+电阻测量仪表	dian zu ce liang yi biao	3543950
+纺织用仪器	fang zhi yong yi qi	3542647
+非接触式温度计	fei jie chu shi wen du ji	3541344
+非金属材料试验机	fei jin shu cai liao shi yan ji	3540041
+功率测量仪表	gong lv ce liang yi biao	3538738
+工艺试验机	gong yi shi yan ji	3537435
+光学计量标准器具	guang xue ji liang biao zhun qi ju	3536132
+恒温试验设备	heng wen shi yan she bei	3534829
+化学计量标准器具	hua xue ji liang biao zhun qi ju	3533526
+基地式仪表	ji di shi yi biao	3532223
+控制调节仪表	kong zhi tiao jie yi biao	3530920
+力学计量标准器具	li xue ji liang biao zhun qi ju	3529617
+力与变形检测仪	li yu bian xing jian ce yi	3528314
+频率测量仪表	pin lv ce liang yi biao	3527011
+汽车试验设备	qi che shi yan she bei	3525708
+强度试验机	qiang du shi yan ji	3524405
+热学计量标准器具	re xue ji liang biao zhun qi ju	3523102
+双金属温度计	shuang jin shu wen du ji	3521799
+速度测量仪表	su du ce liang yi biao	3520496
+天平仪器	tian ping yi qi	3519193
+通讯检测仪器	tong xun jian ce yi qi	3517890
+万能试验机	wan neng shi yan ji	3516587
+温度变送器	wen du bian song qi	3515284
+温度校验仪表	wen du jiao yan yi biao	3513981
+温度控制调节器	wen du kong zhi tiao jie qi	3512678
+压力校验仪表	ya li jiao yan yi biao	3511375
+压力式温度计	ya li shi wen du ji	3510072
+压力试验机	ya li shi yan ji	3508769
+仪表壳体	yi biao qiao ti	3507466
+真空测量仪器	zhen kong ce liang yi qi	3506163
+保龄球用品	bao ling qiu yong pin	3504860
+蹦极用品	beng ji yong pin	3503557
+裁判教练用具	cai pan jiao lian yong ju	3502254
+场地铺设器材	chang di pu she qi cai	3500951
+宠物链圈	chong wu lian quan	3499648
+宠物清洁用品	chong wu qing jie yong pin	3498345
+宠物食具	chong wu shi ju	3497042
+大型游艺机	da xing you yi ji	3495739
+多功能鞋	duo gong neng xie	3494436
+二手体育休闲设施	er shou ti yu xiu xian she shi	3493133
+二手通用零部件	er shou tong yong ling bu jian	3491830
+橄榄球帽	gan lan qiu mao	3490527
+橄榄球用品	gan lan qiu yong pin	3489224
+高尔夫练习器具	gao er fu lian xi qi ju	3487921
+高尔夫球钉	gao er fu qiu ding	3486618
+高尔夫球帽	gao er fu qiu mao	3485315
+高尔夫鞋	gao er fu xie	3484012
+高尔夫组合球具	gao er fu zu he qiu ju	3482709
+滑板车配件	hua ban che pei jian	3481406
+滑雪固定器	hua xue gu ding qi	3480103
+计时记分用具	ji shi ji fen yong ju	3478800
+极限运动用品	ji xian yun dong yong pin	3477497
+脚踏滑板车	jiao ta hua ban che	3476194
+酒店茶几	jiu dian cha ji	3474891
+酒店成套家具	jiu dian cheng tao jia ju	3473588
+酒店床头柜	jiu dian chuang tou gui	3472285
+酒店大堂用品	jiu dian da tang yong pin	3470982
+酒店电视柜	jiu dian dian shi gui	3469679
+酒店客房床	jiu dian ke fang chuang	3468376
+酒店梳妆台	jiu dian shu zhuang tai	3467073
+酒店行李柜	jiu dian xing li gui	3465770
+举重用品	ju zhong yong pin	3464467
+空中运动用品	kong zhong yun dong yong pin	3463164
+库存体育运动产品	ku cun ti yu yun dong chan pin	3461861
+库存娱乐休闲产品	ku cun yu le xiu xian chan pin	3460558
+垒球用品	lei qiu yong pin	3459255
+马术用具	ma shu yong ju	3457952
+排球用品	pai qiu yong pin	3456649
+攀岩用品	pan yan yong pin	3455346
+漂流用品	piao liu yong pin	3454043
+汽动滑板车	qi dong hua ban che	3452740
+球类打气筒	qiu lei da qi tong	3451437
+拳击器械	quan ji qi xie	3450134
+沙狐球用品	sha hu qiu yong pin	3448831
+室内健身服装	shi nei jian shen fu zhuang	3447528
+手球用品	shou qiu yong pin	3446225
+水上游艺设施	shui shang you yi she shi	3444922
+水上运动用品	shui shang yun dong yong pin	3443619
+水族器材	shui zu qi cai	3442316
+体操用品	ti cao yong pin	3441013
+体育运动产品代理	ti yu yun dong chan pin dai li	3439710
+体育运动产品加工	ti yu yun dong chan pin jia gong	3438407
+体育运动配套产品	ti yu yun dong pei tao chan pin	3437104
+体育运动项目合作	ti yu yun dong xiang mu he zuo	3435801
+网羽运动鞋	wang yu yun dong xie	3434498
+娱乐休闲产品代理	yu le xiu xian chan pin dai li	3433195
+娱乐休闲产品加工	yu le xiu xian chan pin jia gong	3431892
+娱乐休闲项目合作	yu le xiu xian xiang mu he zuo	3430589
+娱乐休闲用品	yu le xiu xian yong pin	3429286
+乐器配件	yue qi pei jian	3427983
+运动测试仪器	yun dong ce shi yi qi	3426680
+运动垫子	yun dong dian zi	3425377
+折叠床行军床	zhe die chuang xing jun chuang	3424074
+中式武术服装	zhong shi wu shu fu zhuang	3422771
+自行车帽	zi xing che mao	3421468
+组合健身器械	zu he jian shen qi xie	3420165
+组合烤具	zu he kao ju	3418862
+组合运动护具	zu he yun dong hu ju	3417559
+足浴设备	zu yu she bei	3416256
+电池组配件	dian chi zu pei jian	3414953
+发电机组零部件	fa dian ji zu ling bu jian	3413650
+恒压变压器	heng ya bian ya qi	3412347
+节油设备	jie you she bei	3411044
+能源产品代理	neng yuan chan pin dai li	3409741
+能源产品加工	neng yuan chan pin jia gong	3408438
+能源项目合作	neng yuan xiang mu he zuo	3407135
+耦合变压器	ou he bian ya qi	3405832
+燃料油添加剂	ran liao you tian jia ji	3404529
+异步发电机	yi bu fa dian ji	3403226
+芳香除臭化学品	fang xiang chu chou hua xue pin	3401923
+高纯水制取设备	gao chun shui zhi qu she bei	3400620
+工业噪声控制设备	gong ye zao sheng kong zhi she bei	3399317
+贵金属盐废料	gui jin shu yan fei liao	3398014
+环保设备代理	huan bao she bei dai li	3396711
+环保项目合作	huan bao xiang mu he zuo	3395408
+离子风机	li zi feng ji	3394105
+排风设备配件	pai feng she bei pei jian	3392802
+抛丸清理机	pao wan qing li ji	3391499
+人造皮革废料	ren zao pi ge fei liao	3390196
+水杀菌消毒设备	shui sha jun xiao du she bei	3388893
+消音降噪设备	xiao yin jiang zao she bei	3387590
+真皮废料	zhen pi fei liao	3386287
+装修污染清除剂	zhuang xiu wu ran qing chu ji	3384984
+报警器材及系统	bao jing qi cai ji xi tong	3383681
+炊具挂盘	chui ju gua pan	3382378
+防护耳塞耳罩	fang hu er sai er zhao	3381075
+隔断与吊顶	ge duan yu diao ding	3379772
+工地施工材料	gong di shi gong cai liao	3378469
+管道辅助材料	guan dao fu zhu cai liao	3377166
+花洒及配件	hua sa ji pei jian	3375863
+建材机械及用具	jian cai ji xie ji yong ju	3374560
+建材类管件	jian cai lei guan jian	3373257
+监控器材及系统	jian kong qi cai ji xi tong	3371954
+建筑门窗及五金	jian zhu men chuang ji wu jin	3370651
+建筑装潢工程承包	jian zhu zhuang huang gong cheng cheng bao	3369348
+绝缘隔离柱	jue yuan ge li zhu	3368045
+库存及相关服务	ku cun ji xiang guan fu wu	3366742
+冷热水系统	leng re shui xi tong	3365439
+楼梯及配件	lou ti ji pei jian	3364136
+面盆及配件	mian pen ji pei jian	3362833
+木质片材	mu zhi pian cai	3361530
+木质线材	mu zhi xian cai	3360227
+木质型材	mu zhi xing cai	3358924
+上水系统	shang shui xi tong	3357621
+石材干挂胶	shi cai gan gua jiao	3356318
+室外涂料	shi wai tu liao	3355015
+檐口线脚	yan kou xian jiao	3353712
+浴缸及配件	yu gang ji pei jian	3352409
+装饰建材代理	zhuang shi jian cai dai li	3351106
+座厕及配件	zuo ce ji pei jian	3349803
+保健项目合作	bao jian xiang mu he zuo	3348500
+保健用品加工	bao jian yong pin jia gong	3347197
+动物原药材	dong wu yuan yao cai	3345894
+二手医疗设备	er shou yi liao she bei	3344591
+妇科用药	fu ke yong yao	3343288
+骨及关节康复用品	gu ji guan jie kang fu yong pin	3341985
+骨伤科用药	gu shang ke yong yao	3340682
+护创材料	hu chuang cai liao	3339379
+减肥用品	jian fei yong pin	3338076
+检验分析设备	jian yan fen xi she bei	3336773
+介入性材料	jie ru xing cai liao	3335470
+康复理疗设备	kang fu li liao she bei	3334167
+库存医药用品	ku cun yi yao yong pin	3332864
+矿物原药材	kuang wu yuan yao cai	3331561
+酶酵素制剂	mei jiao su zhi ji	3330258
+人造器官及植入体	ren zao qi guan ji zhi ru ti	3328955
+生物诊断试剂	sheng wu zhen duan shi ji	3327652
+视力保健用品	shi li bao jian yong pin	3326349
+手术卫生用品	shou shu wei sheng yong pin	3325046
+手术专用设备	shou shu zhuan yong she bei	3323743
+睡眠保健用品	shui mian bao jian yong pin	3322440
+通用医疗器具	tong yong yi liao qi ju	3321137
+外科用药	wai ke yong yao	3319834
+五官科用药	wu guan ke yong yao	3318531
+消毒防腐药剂	xiao du fang fu yao ji	3317228
+血压调节用品	xue ya tiao jie yong pin	3315925
+药品包装机械	yao pin bao zhuang ji xie	3314622
+药品加工	yao pin jia gong	3313319
+药用粉碎机械	yao yong fen sui ji xie	3312016
+一次性医用耗材	yi ci xing yi yong hao cai	3310713
+医护辅助设备	yi hu fu zhu she bei	3309410
+医疗器械代理	yi liao qi xie dai li	3308107
+医疗器械加工	yi liao qi xie jia gong	3306804
+医疗器械制造设备	yi liao qi xie zhi zao she bei	3305501
+医药项目合作	yi yao xiang mu he zuo	3304198
+饮片机械	yin pian ji xie	3302895
+原料药设备及机械	yuan liao yao she bei ji ji xie	3301592
+诊察设备	zhen cha she bei	3300289
+制剂机械	zhi ji ji xie	3298986
+制药辅料	zhi yao fu liao	3297683
+餐饮娱乐加盟	can yin yu le jia meng	3296380
+产权债权转让	chan quan zhai quan zhuan rang	3295077
+超市加盟	chao shi jia meng	3293774
+电器维修及安装	dian qi wei xiu ji an zhuang	3292471
+工艺品展	gong yi pin zhan	3291168
+管理人员招聘	guan li ren yuan zhao pin	3289865
+会务及活动策划	hui wu ji huo dong ce hua	3288562
+建筑及模型设计	jian zhu ji mo xing she ji	3287259
+会计服务	kuai ji fu wu	3285956
+美容健身加盟	mei rong jian shen jia meng	3284653
+迁厂搬家	qian chang ban jia	3283350
+清洗及保洁服务	qing xi ji bao jie fu wu	3282047
+销售人员招聘	xiao shou ren yuan zhao pin	3280744
+行政人员招聘	xing zheng ren yuan zhao pin	3279441
+中介服务加盟	zhong jie fu wu jia meng	3278138
+专利版权申请	zhuan li ban quan shen qing	3276835
+专利版权转让	zhuan li ban quan zhuan rang	3275532
+综合类展会	zong he lei zhan hui	3274229
+邦定加工	bang ding jia gong	3272926
+插件加工	cha jian jia gong	3271623
+灯柱灯杆	deng zhu deng gan	3270320
+电子组装加工	dian zi zu zhuang jia gong	3269017
+二手照明器材	er shou zhao ming qi cai	3267714
+工艺装饰灯具	gong yi zhuang shi deng ju	3266411
+广告灯具	guang gao deng ju	3265108
+环型荧光灯管	huan xing ying guang deng guan	3263805
+机床灯具	ji chuang deng ju	3262502
+聚光灯泡	ju guang deng pao	3261199
+两极电源插头	liang ji dian yuan cha tou	3259896
+两极电源插座	liang ji dian yuan cha zuo	3258593
+螺旋型荧光灯管	luo xuan xing ying guang deng guan	3257290
+桥梁灯具	qiao liang deng ju	3255987
+三极电源插头	san ji dian yuan cha tou	3254684
+三极电源插座	san ji dian yuan cha zuo	3253381
+设备指示灯	she bei zhi shi deng	3252078
+摄影灯具	she ying deng ju	3250775
+摄影灯泡	she ying deng pao	3249472
+水下灯具	shui xia deng ju	3248169
+水下灯泡	shui xia deng pao	3246866
+微型灯泡	wei xing deng pao	3245563
+无电源手电筒	wu dian yuan shou dian tong	3244260
+型荧光灯管	xing ying guang deng guan	3242957
+医疗灯具	yi liao deng ju	3241654
+应急指示灯具	ying ji zhi shi deng ju	3240351
+运动场馆灯具	yun dong chang guan deng ju	3239048
+照明配附件	zhao ming pei fu jian	3237745
+照明器材代理	zhao ming qi cai dai li	3236442
+照明器材项目合作	zhao ming qi cai xiang mu he zuo	3235139
+指示灯泡	zhi shi deng pao	3233836
+直型荧光灯管	zhi xing ying guang deng guan	3232533
+装饰灯串	zhuang shi deng chuan	3231230
+棒球运动手套	bang qiu yun dong shou tao	3229927
+布制工作手套	bu zhi gong zuo shou tao	3228624
+成品鞋代理	cheng pin xie dai li	3227321
+成品鞋加工	cheng pin xie jia gong	3226018
+袋鼠皮革	dai shu pi ge	3224715
+涤丝提花领带	di si ti hua ling dai	3223412
+涤丝印花领带	di si yin hua ling dai	3222109
+电工作鞋	dian gong zuo xie	3220806
+多功能擦地拖鞋	duo gong neng ca di tuo xie	3219503
+二手制鞋设备	er shou zhi xie she bei	3218200
+儿童短袜	er tong duan wa	3216897
+儿童腰带	er tong yao dai	3215594
+防静电工作鞋	fang jing dian gong zuo xie	3214291
+仿丝长巾	fang si chang jin	3212988
+仿丝大方巾	fang si da fang jin	3211685
+仿丝小方巾	fang si xiao fang jin	3210382
+服饰代理	fu shi dai li	3209079
+服饰手套	fu shi shou tao	3207776
+服饰项目合作	fu shi xiang mu he zuo	3206473
+钢包头工作鞋	gang bao tou gong zuo xie	3205170
+高尔夫运动手套	gao er fu yun dong shou tao	3203867
+鼓乐队帽	gu yue dui mao	3202564
+滑雪运动手套	hua xue yun dong shou tao	3201261
+混纺围巾	hun fang wei jin	3199958
+浸水助剂	jin shui zhu ji	3198655
+库存领带	ku cun ling dai	3197352
+库存帽子	ku cun mao zi	3196049
+库存手套	ku cun shou tao	3194746
+库存袜子	ku cun wa zi	3193443
+库存围巾	ku cun wei jin	3192140
+库存鞋材	ku cun xie cai	3190837
+库存腰带	ku cun yao dai	3189534
+烂花绒围巾	lan hua rong wei jin	3188231
+礼仪手套	li yi shou tao	3186928
+帽子手套二件套	mao zi shou tao er jian tao	3185625
+帽子围巾二件套	mao zi wei jin er jian tao	3184322
+耐酸碱鞋	nai suan jian xie	3183019
+男包系列	nan bao xi lie	3181716
+男式凉拖鞋	nan shi liang tuo xie	3180413
+男式凉鞋	nan shi liang xie	3179110
+男式休闲布鞋	nan shi xiu xian bu xie	3177807
+男式休闲仿皮鞋	nan shi xiu xian fang pi xie	3176504
+男式休闲皮鞋	nan shi xiu xian pi xie	3175201
+男式正装仿皮鞋	nan shi zheng zhuang fang pi xie	3173898
+男式正装皮鞋	nan shi zheng zhuang pi xie	3172595
+女包系列	nv bao xi lie	3171292
+女短丝袜	nv duan si wa	3169989
+女式低靴	nv shi di xue	3168686
+女式高靴	nv shi gao xue	3167383
+女式凉拖鞋	nv shi liang tuo xie	3166080
+女式休闲布鞋	nv shi xiu xian bu xie	3164777
+女式休闲仿皮鞋	nv shi xiu xian fang pi xie	3163474
+女式休闲皮鞋	nv shi xiu xian pi xie	3162171
+女式正装仿皮鞋	nv shi zheng zhuang fang pi xie	3160868
+女式正装皮鞋	nv shi zheng zhuang pi xie	3159565
+女式中靴	nv shi zhong xue	3158262
+皮包头工作鞋	pi bao tou gong zuo xie	3156959
+皮革服饰手套	pi ge fu shi shou tao	3155656
+皮制工作手套	pi zhi gong zuo shou tao	3154353
+普通针织手套	pu tong zhen zhi shou tao	3153050
+乾祥服饰	qian xiang fu shi	3151747
+乾祥服饰旗舰店	qian xiang fu shi qi jian dian	3150444
+晴纶围巾	qing lun wei jin	3149141
+情侣手套	qing lv shou tao	3147838
+裘皮围巾	qiu pi wei jin	3146535
+全棉围巾	quan mian wei jin	3145232
+人棉围巾	ren mian wei jin	3143929
+乳胶工作手套	ru jiao gong zuo shou tao	3142626
+三角丝巾	san jiao si jin	3141323
+丝绒手套	si rong shou tao	3140020
+丝绒围巾	si rong wei jin	3138717
+塑料腰带	su liao yao dai	3137414
+特种工作手套	te zhong gong zuo shou tao	3136111
+童运动鞋	tong yun dong xie	3134808
+涂层工作手套	tu ceng gong zuo shou tao	3133505
+围巾帽子手套套件	wei jin mao zi shou tao tao jian	3132202
+围巾手套二件套	wei jin shou tao er jian tao	3130899
+鞋材化工	xie cai hua gong	3129596
+鞋材鞋件	xie cai xie jian	3128293
+鞋成型机	xie cheng xing ji	3126990
+鞋机配件	xie ji pei jian	3125687
+鞋件代理	xie jian dai li	3124384
+修鞋设备	xiu xie she bei	3123081
+炎焱妖服饰	yan yan yao fu shi	3121778
+羊绒手套	yang rong shou tao	3120475
+腰带配件	yao dai pei jian	3119172
+摇立绒手套	yao li rong shou tao	3117869
+真丝长巾	zhen si chang jin	3116566
+真丝大方巾	zhen si da fang jin	3115263
+真丝提花领带	zhen si ti hua ling dai	3113960
+真丝小方巾	zhen si xiao fang jin	3112657
+真丝印花领带	zhen si yin hua ling dai	3111354
+针织工作手套	zhen zhi gong zuo shou tao	3110051
+针织线帽	zhen zhi xian mao	3108748
+织布腰带	zhi bu yao dai	3107445
+自行车手套	zi xing che shou tao	3106142
+场上作业机械	chang shang zuo ye ji xie	3104839
+除草剂混剂	chu cao ji hun ji	3103536
+动物毛鬃	dong wu mao zong	3102233
+动物种苗	dong wu zhong miao	3100930
+工业用动植物油	gong ye yong dong zhi wu you	3099627
+灌溉工具	guan gai gong ju	3098324
+花盆容器	hua pen rong qi	3097021
+库存农产品	ku cun nong chan pin	3095718
+绿化苗木	lv hua miao mu	3094415
+棉麻毛初加工设备	mian ma mao chu jia gong she bei	3093112
+农产品代理	nong chan pin dai li	3091809
+农机配件	nong ji pei jian	3090506
+农林牧渔项目合作	nong lin mu yu xiang mu he zuo	3089203
+农业实验设备	nong ye shi yan she bei	3087900
+球类植物	qiu lei zhi wu	3086597
+杀菌剂混剂	sha jun ji hun ji	3085294
+杀螨混剂	sha man hun ji	3083991
+生开心果	sheng kai xin guo	3082688
+室内观果植物	shi nei guan guo zhi wu	3081385
+室内观花植物	shi nei guan hua zhi wu	3080082
+饲料保藏剂	si liao bao cang ji	3078779
+辛辣蔬菜	xin la shu cai	3077476
+药物性添加剂	yao wu xing tian jia ji	3076173
+一二年生草花	yi er nian sheng cao hua	3074870
+营养性添加剂	ying yang xing tian jia ji	3073567
+渔业用具	yu ye yong ju	3072264
+园林石工艺品	yuan lin shi gong yi pin	3070961
+园艺护栏	yuan yi hu lan	3069658
+棕榈类植物	zong lv lei zhi wu	3068355
+安检探测器	an jian tan ce qi	3067052
+安全凸面镜	an quan tu mian jing	3065749
+道路减速设备	dao lu jian su she bei	3064446
+电话报警设备	dian hua bao jing she bei	3063143
+二手安防设备	er shou an fang she bei	3061840
+反窃听器材	fan qie ting qi cai	3060537
+防静电用品	fang jing dian yong pin	3059234
+非可视对讲	fei ke shi dui jiang	3057931
+个人报警器	ge ren bao jing qi	3056628
+公共广播系统	gong gong guang bo xi tong	3055325
+画面处理器	hua mian chu li qi	3054022
+集成防盗报警系统	ji cheng fang dao bao jing xi tong	3052719
+集成监控系统	ji cheng jian kong xi tong	3051416
+监控器支架	jian kong qi zhi jia	3050113
+交通安全服装	jiao tong an quan fu zhuang	3048810
+交通指挥设备	jiao tong zhi hui she bei	3047507
+库存安全防护产品	ku cun an quan fang hu chan pin	3046204
+门禁考勤系统	men jin kao qin xi tong	3044901
+消防警示标志	xiao fang jing shi biao zhi	3043598
+一卡通管理系统	yi ka tong guan li xi tong	3042295
+豹纹面料	bao wen mian liao	3040992
+编结工艺品	bian jie gong yi pin	3039689
+车用面料	che yong mian liao	3038386
+刺绣面料	ci xiu mian liao	3037083
+大麻系列面料	da ma xi lie mian liao	3035780
+地毯面料	di tan mian liao	3034477
+电热水袋布	dian re shui dai bu	3033174
+多款供选	duo kuan gong xuan	3031871
+二手皮革加工设备	er shou pi ge jia gong she bei	3030568
+仿动物毛皮	fang dong wu mao pi	3029265
+仿皮面料	fang pi mian liao	3027962
+纺纱加工	fang sha jia gong	3026659
+防酸面料	fang suan mian liao	3025356
+防紫外线面料	fang zi wai xian mian liao	3024053
+废料与库存	fei liao yu ku cun	3022750
+非织造及工业用布	fei zhi zao ji gong ye yong bu	3021447
+工艺布料	gong yi bu liao	3020144
+工装面料	gong zhuang mian liao	3018841
+绗缝加工	hang feng jia gong	3017538
+绗缝面料	hang feng mian liao	3016235
+虎纹面料	hu wen mian liao	3014932
+花色纱线	hua se sha xian	3013629
+化纤类混纺	hua xian lei hun fang	3012326
+化纤坯布	hua xian pi bu	3011023
+化纤系列纱线	hua xian xi lie sha xian	3009720
+黄麻系列面料	huang ma xi lie mian liao	3008417
+混纺坯布	hun fang pi bu	3007114
+混纺系列纱线	hun fang xi lie sha xian	3005811
+婚纱面料	hun sha mian liao	3004508
+剑麻系列面料	jian ma xi lie mian liao	3003205
+库存皮革及制品	ku cun pi ge ji zhi pin	3001902
+劳保面料	lao bao mian liao	3000599
+凉液垫布	liang ye dian bu	2999296
+领带面料	ling dai mian liao	2997993
+麻纺系列纱线	ma fang xi lie sha xian	2996690
+麻类系列面料	ma lei xi lie mian liao	2995387
+毛纺系列面料	mao fang xi lie mian liao	2994084
+毛纺系列纱线	mao fang xi lie sha xian	2992781
+米通面料	mi tong mian liao	2991478
+棉类系列面料	mian lei xi lie mian liao	2990175
+棉毛混纺	mian mao hun fang	2988872
+纳米面料	na mi mian liao	2987569
+牛奶纤维	niu nai xian wei	2986266
+皮革制品代理	pi ge zhi pin dai li	2984963
+手工编织加工	shou gong bian zhi jia gong	2983660
+手绘面料	shou hui mian liao	2982357
+丝绸系列面料	si chou xi lie mian liao	2981054
+特斯林面料	te si lin mian liao	2979751
+校服面料	xiao fu mian liao	2978448
+消光春亚纺	xiao guang chun ya fang	2977145
+消光涤塔夫	xiao guang di ta fu	2975842
+消光锦棉绸	xiao guang jin mian chou	2974539
+消光面料	xiao guang mian liao	2973236
+消光尼丝纺	xiao guang ni si fang	2971933
+消光塔丝隆	xiao guang ta si long	2970630
+新型功能性面料	xin xing gong neng xing mian liao	2969327
+绣花加工	xiu hua jia gong	2968024
+休闲面料	xiu xian mian liao	2966721
+亚麻系列面料	ya ma xi lie mian liao	2965418
+泳装面料	yong zhuang mian liao	2964115
+真丝系列纱线	zhen si xi lie sha xian	2962812
+制服面料	zhi fu mian liao	2961509
+织造加工	zhi zao jia gong	2960206
+苎麻系列面料	zhu ma xi lie mian liao	2958903
+办公挂摆饰	ban gong gua bai shi	2957600
+编纺工艺品	bian fang gong yi pin	2956297
+玻璃摆饰	bo li bai shi	2954994
+博缘轩貔貅	bo yuan xuan pi xiu	2953691
+彩瓷工艺品	cai ci gong yi pin	2952388
+彩陶工艺品	cai tao gong yi pin	2951085
+草编工艺品	cao bian gong yi pin	2949782
+春节用品	chun jie yong pin	2948479
+大理石工艺品	da li shi gong yi pin	2947176
+多功能匙扣	duo gong neng chi kou	2945873
+仿生仿真工艺品	fang sheng fang zhen gong yi pin	2944570
+复活节用品	fu huo jie yong pin	2943267
+工艺蜡烛	gong yi la zhu	2941964
+工艺礼品代理	gong yi li pin dai li	2940661
+工艺礼品加工	gong yi li pin jia gong	2939358
+工艺礼品项目合作	gong yi li pin xiang mu he zuo	2938055
+鬼节用品	gui jie yong pin	2936752
+航海模型	hang hai mo xing	2935449
+合金艺品	he jin yi pin	2934146
+黑陶工艺品	hei tao gong yi pin	2932843
+红陶工艺品	hong tao gong yi pin	2931540
+葫芦工艺品	hu lu gong yi pin	2930237
+花岗岩工艺品	hua gang yan gong yi pin	2928934
+金属匙扣	jin shu chi kou	2927631
+景泰蓝工艺品	jing tai lan gong yi pin	2926328
+库存工艺礼品	ku cun gong yi li pin	2925025
+框饰配件	kuang shi pei jian	2923722
+蜡烛及烛台	la zhu ji zhu tai	2922419
+蜡烛器皿及配件	la zhu qi min ji pei jian	2921116
+柳编工艺品	liu bian gong yi pin	2919813
+流苏工艺品	liu su gong yi pin	2918510
+木鱼石工艺品	mu yu shi gong yi pin	2917207
+泥塑工艺品	ni su gong yi pin	2915904
+皮质匙扣	pi zhi chi kou	2914601
+汽车挂摆饰	qi che gua bai shi	2913298
+漆器工艺品	qi qi gong yi pin	2911995
+青瓷工艺品	qing ci gong yi pin	2910692
+日用挂摆饰	ri yong gua bai shi	2909389
+日用蜡烛	ri yong la zhu	2908086
+软陶工艺品	ruan tao gong yi pin	2906783
+砂岩工艺品	sha yan gong yi pin	2905480
+闪光用品	shan guang yong pin	2904177
+手机来电闪	shou ji lai dian shan	2902874
+手机饰品	shou ji shi pin	2901571
+树脂工艺品	shu zhi gong yi pin	2900268
+水晶摆饰	shui jing bai shi	2898965
+水晶匙扣	shui jing chi kou	2897662
+水晶工艺品	shui jing gong yi pin	2896359
+水晶内雕画	shui jing nei diao hua	2895056
+塑料匙扣	su liao chi kou	2893753
+藤编工艺品	teng bian gong yi pin	2892450
+天然工艺品	tian ran gong yi pin	2891147
+熏香及熏香炉	xun xiang ji xun xiang lu	2889844
+扎染工艺品	za ran gong yi pin	2888541
+针钩工艺品	zhen gou gong yi pin	2887238
+纸制工艺品	zhi zhi gong yi pin	2885935
+紫砂工艺品	zi sha gong yi pin	2884632
+宗教工艺品	zong jiao gong yi pin	2883329
+插卡电话机	cha ka dian hua ji	2882026
+触摸屏电话机	chu mo ping dian hua ji	2880723
+电话管理器	dian hua guan li qi	2879420
+电话计费器	dian hua ji fei qi	2878117
+电缆接线盒	dian lan jie xian he	2876814
+电脑接口线	dian nao jie kou xian	2875511
+多功能电话机	duo gong neng dian hua ji	2874208
+二手通信器材	er shou tong xin qi cai	2872905
+二手通讯产品	er shou tong xun chan pin	2871602
+复用设备	fu yong she bei	2870299
+光纤波分复用器	guang xian bo fen fu yong qi	2868996
+红外线适配器	hong wai xian shi pei qi	2867693
+可视电话机	ke shi dian hua ji	2866390
+库存通信器材	ku cun tong xin qi cai	2865087
+库存通讯产品	ku cun tong xun chan pin	2863784
+来电显示电话机	lai dian xian shi dian hua ji	2862481
+来电显示器	lai dian xian shi qi	2861178
+声讯系统	sheng xun xi tong	2859875
+手机免提设备	shou ji mian ti she bei	2858572
+手机模型	shou ji mo xing	2857269
+手机双卡通	shou ji shuang ka tong	2855966
+手机转接头	shou ji zhuan jie tou	2854663
+通信器材代理	tong xin qi cai dai li	2853360
+通讯产品代理	tong xun chan pin dai li	2852057
+网络测试设备	wang luo ce shi she bei	2850754
+网络电话机	wang luo dian hua ji	2849451
+卫星移动电话	wei xing yi dong dian hua	2848148
+移动电话配附件	yi dong dian hua pei fu jian	2846845
+语音传真网关	yu yin chuan zhen wang guan	2845542
+船用发动机配件	chuan yong fa dong ji pei jian	2844239
+二手船舶	er shou chuan bo	2842936
+飞机及配件	fei ji ji pei jian	2841633
+交通工具代理	jiao tong gong ju dai li	2840330
+交通工具项目合作	jiao tong gong ju xiang mu he zuo	2839027
+交通运输产品加工	jiao tong yun shu chan pin jia gong	2837724
+库存交通工具	ku cun jiao tong gong ju	2836421
+起重装卸设备	qi zhong zhuang xie she bei	2835118
+调速转把	tiao su zhuan ba	2833815
+物流手推车	wu liu shou tui che	2832512
+液化气运输车	ye hua qi yun shu che	2831209
+抄纸助剂	chao zhi zhu ji	2829906
+电容器纸	dian rong qi zhi	2828603
+二手纸加工设备	er shou zhi jia gong she bei	2827300
+卷烟用纸	juan yan yong zhi	2825997
+涂布助剂	tu bu zhu ji	2824694
+造纸原料及助剂	zao zhi yuan liao ji zhu ji	2823391
+纸成型机械	zhi cheng xing ji xie	2822088
+纸及纸品代理	zhi ji zhi pin dai li	2820785
+纸及纸品项目合作	zhi ji zhi pin xiang mu he zuo	2819482
+制浆助剂	zhi jiang zhu ji	2818179
+纸类设备及服务	zhi lei she bei ji fu wu	2816876
+单头呆扳手	dan tou dai ban shou	2815573
+电动雕刻机	dian dong diao ke ji	2814270
+碟形弹簧	die xing tan huang	2812967
+多功能刀钳	duo gong neng dao qian	2811664
+多用扳手	duo yong ban shou	2810361
+多用螺丝刀	duo yong luo si dao	2809058
+二手电动工具	er shou dian dong gong ju	2807755
+粉末冶金模	fen mo ye jin mo	2806452
+钩形扳手	gou xing ban shou	2805149
+管类加工	guan lei jia gong	2803846
+管螺纹丝锥	guan luo wen si zhui	2802543
+观赏刀具	guan shang dao ju	2801240
+管子扳手	guan zi ban shou	2799937
+管子割刀	guan zi ge dao	2798634
+机床刀架	ji chuang dao jia	2797331
+机床减震装置	ji chuang jian zhen zhuang zhi	2796028
+机床接杆	ji chuang jie gan	2794725
+机床用虎钳	ji chuang yong hu qian	2793422
+机械五金件	ji xie wu jin jian	2792119
+机用刀片	ji yong dao pian	2790816
+机用锯片	ji yong ju pian	2789513
+机用锯条	ji yong ju tiao	2788210
+剪切类气动工具	jian qie lei qi dong gong ju	2786907
+快速经济模具	kuai su jing ji mu ju	2785604
+冷压接钳	leng ya jie qian	2784301
+冷轧线钳	leng zha xian qian	2782998
+木工修边机	mu gong xiu bian ji	2781695
+模具标准件	mu ju biao zhun jian	2780392
+模具设备	mu ju she bei	2779089
+内四方扳手	nei si fang ban shou	2777786
+扭转弹簧	niu zhuan tan huang	2776483
+普通螺纹丝锥	pu tong luo wen si zhui	2775180
+壳体加工	qiao ti jia gong	2773877
+切削电动工具	qie xiao dian dong gong ju	2772574
+曲线锯条	qu xian ju tiao	2771271
+人造磨料	ren zao mo liao	2769968
+十字扳手	shi zi ban shou	2768665
+手用锯条	shou yong ju tiao	2767362
+双头呆扳手	shuang tou dai ban shou	2766059
+丝锥扳手	si zhui ban shou	2764756
+丝锥板牙套装	si zhui ban ya tao zhuang	2763453
+套装电动工具	tao zhuang dian dong gong ju	2762150
+天然磨料	tian ran mo liao	2760847
+推力球轴承	tui li qiu zhou cheng	2759544
+涡卷弹簧	wo juan tan huang	2758241
+五金工具代理	wu jin gong ju dai li	2756938
+五金工具加工	wu jin gong ju jia gong	2755635
+五金工具项目合作	wu jin gong ju xiang mu he zuo	2754332
+向心滚子轴承	xiang xin gun zi zhou cheng	2753029
+野营刀具	ye ying dao ju	2751726
+直线运动轴承	zhi xian yun dong zhou cheng	2750423
+轴承附属件	zhou cheng fu shu jian	2749120
+轴类加工	zhou lei jia gong	2747817
+装配类气动工具	zhuang pei lei qi dong gong ju	2746514
+组合扳手	zu he ban shou	2745211
+组合螺丝刀	zu he luo si dao	2743908
+伴热设备	ban re she bei	2742605
+波段开关	bo duan kai guan	2741302
+伺服定位系统	ci fu ding wei xi tong	2739999
+电动车用电动机	dian dong che yong dian dong ji	2738696
+电动工具开关	dian dong gong ju kai guan	2737393
+电动工具用电动机	dian dong gong ju yong dian dong ji	2736090
+电工电气产品代理	dian gong dian qi chan pin dai li	2734787
+电工电气项目合作	dian gong dian qi xiang mu he zuo	2733484
+二手电工电气产品	er shou dian gong dian qi chan pin	2732181
+高压成套电器	gao ya cheng tao dian qi	2730878
+高压接触器	gao ya jie chu qi	2729575
+工控系统及装备	gong kong xi tong ji zhuang bei	2728272
+光电开关	guang dian kai guan	2726969
+机械设备用电动机	ji xie she bei yong dian dong ji	2725666
+家电用电动机	jia dian yong dian dong ji	2724363
+钮子开关	niu zi kai guan	2723060
+视频连接器	shi pin lian jie qi	2721757
+调速开关	tiao su kai guan	2720454
+印刷板连接器	yin shua ban lian jie qi	2719151
+彩妆化学品	cai zhuang hua xue pin	2717848
+餐具附件	can ju fu jian	2716545
+炊具配件	chui ju pei jian	2715242
+打火机及烟具	da huo ji ji yan ju	2713939
+打火机配件	da huo ji pei jian	2712636
+防蛀用品	fang zhu yong pin	2711333
+丰胸化学品	feng xiong hua xue pin	2710030
+个人护理用具	ge ren hu li yong ju	2708727
+公共场所家具	gong gong chang suo jia ju	2707424
+护肤膏霜	hu fu gao shuang	2706121
+家具配件附件	jia ju pei jian fu jian	2704818
+家居清洗用品	jia ju qing xi yong pin	2703515
+家居用品代理	jia ju yong pin dai li	2702212
+家居用品项目合作	jia ju yong pin xiang mu he zuo	2700909
+家用玻璃制品	jia yong bo li zhi pin	2699606
+家用衡器	jia yong heng qi	2698303
+家用金属制品	jia yong jin shu zhi pin	2697000
+金属打火机	jin shu da huo ji	2695697
+口腔清爽剂	kou qiang qing shuang ji	2694394
+口腔用化学品	kou qiang yong hua xue pin	2693091
+口腔用具	kou qiang yong ju	2691788
+库存家居用品	ku cun jia ju yong pin	2690485
+毛发用化学品	mao fa yong hua xue pin	2689182
+美容材料及用具	mei rong cai liao ji yong ju	2687879
+内嵌式燃气灶具	nei qian shi ran qi zao ju	2686576
+皮肤用化学品	pi fu yong hua xue pin	2685273
+平台式燃气灶具	ping tai shi ran qi zao ju	2683970
+驱虫灭害化学品	qu chong mie hai hua xue pin	2682667
+驱蝇用品	qu ying yong pin	2681364
+伞附属品	san fu shu pin	2680061
+杀鼠用品	sha shu yong pin	2678758
+杀蟑用品	sha zhang yong pin	2677455
+瘦身化学品	shou shen hua xue pin	2676152
+卫生间清洁剂	wei sheng jian qing jie ji	2674849
+学校家具	xue xiao jia ju	2673546
+烟灰缸袋	yan hui gang dai	2672243
+阅览室桌椅	yue lan shi zhuo yi	2670940
+灶具配件	zao ju pei jian	2669637
+指甲修护	zhi jia xiu hu	2668334
+便携式碟机	bian xie shi die ji	2667031
+电脑产品代理	dian nao chan pin dai li	2665728
+电脑产品加工	dian nao chan pin jia gong	2664425
+电脑读卡器	dian nao du ka qi	2663122
+电脑加密锁	dian nao jia mi suo	2661819
+电脑相关用品	dian nao xiang guan yong pin	2660516
+电脑项目合作	dian nao xiang mu he zuo	2659213
+电脑用品及外设	dian nao yong pin ji wai she	2657910
+电脑游戏周边产品	dian nao you xi zhou bian chan pin	2656607
+二手电脑及配件	er shou dian nao ji pei jian	2655304
+二手电子加工设备	er shou dian zi jia gong she bei	2654001
+防辐用品	fang fu yong pin	2652698
+工控电脑产品	gong kong dian nao chan pin	2651395
+行业专用软件	hang ye zhuan yong ruan jian	2650092
+教育教学软件	jiao yu jiao xue ruan jian	2648789
+库存电脑产品	ku cun dian nao chan pin	2647486
+热转印机	re zhuan yin ji	2646183
+视讯会议系统	shi xun hui yi xi tong	2644880
+图文处理软件	tu wen chu li ruan jian	2643577
+网络工具软件	wang luo gong ju ruan jian	2642274
+信息技术项目合作	xin xi ji shu xiang mu he zuo	2640971
+游戏娱乐软件	you xi yu le ruan jian	2639668
+编辑控制器	bian ji kong zhi qi	2638365
+编辑制作设备	bian ji zhi zuo she bei	2637062
+冲印彩扩设备	chong yin cai kuo she bei	2635759
+出版项目合作	chu ban xiang mu he zuo	2634456
+二手广电设备	er shou guang dian she bei	2633153
+分配系统放大器	fen pei xi tong fang da qi	2631850
+广播发射机	guang bo fa she ji	2630547
+广电信号分配器	guang dian xin hao fen pei qi	2629244
+广电信号混合器	guang dian xin hao hun he qi	2627941
+广电信号解调器	guang dian xin hao jie tiao qi	2626638
+广电信号滤波器	guang dian xin hao lv bo qi	2625335
+广电信号调制器	guang dian xin hao tiao zhi qi	2624032
+广告旗杆	guang gao qi gan	2622729
+空白录音带	kong bai lu yin dai	2621426
+库存音像制品	ku cun yin xiang zhi pin	2620123
+频道转换器	pin dao zhuan huan qi	2618820
+生活时尚类	sheng huo shi shang lei	2617517
+实时压缩系统	shi shi ya suo xi tong	2616214
+特技切换台	te ji qie huan tai	2614911
+图书代理	tu shu dai li	2613608
+无线微波设备	wu xian wei bo she bei	2612305
+无线卫星设备	wu xian wei xing she bei	2611002
+音像制品代理	yin xiang zhi pin dai li	2609699
+音像制品加工	yin xiang zhi pin jia gong	2608396
+影视节目合作	ying shi jie mu he zuo	2607093
+有线光缆设备	you xian guang lan she bei	2605790
+有线线缆设备	you xian xian lan she bei	2604487
+展览帐篷	zhan lan zhang peng	2603184
+包装产品代理	bao zhuang chan pin dai li	2601881
+包装产品加工	bao zhuang chan pin jia gong	2600578
+包装项目合作	bao zhuang xiang mu he zuo	2599275
+包装制品	bao zhuang zhi pin	2597972
+包装制品配附件	bao zhuang zhi pin pei fu jian	2596669
+玻璃包装材料	bo li bao zhuang cai liao	2595366
+玻璃包装制品	bo li bao zhuang zhi pin	2594063
+不干胶标签	bu gan jiao biao qian	2592760
+布类包装材料	bu lei bao zhuang cai liao	2591457
+布料包装制品	bu liao bao zhuang zhi pin	2590154
+二手包装机械	er shou bao zhuang ji xie	2588851
+复合材料包装制品	fu he cai liao bao zhuang zhi pin	2587548
+辅助包装设备	fu zhu bao zhuang she bei	2586245
+灌装机械	guan zhuang ji xie	2584942
+金属包装机械	jin shu bao zhuang ji xie	2583639
+金属包装制品	jin shu bao zhuang zhi pin	2582336
+捆扎机械	kun za ji xie	2581033
+塑胶标签	su jiao biao qian	2579730
+纸包装机械	zhi bao zhuang ji xie	2578427
+纸类包装制品	zhi lei bao zhuang zhi pin	2577124
+纸类标签	zhi lei biao qian	2575821
+竹木包装制品	zhu mu bao zhuang zhi pin	2574518
+钡氧化物	bei yang hua wu	2573215
+槽式反应器	cao shi fan ying qi	2571912
+储运容器	chu yun rong qi	2570609
+传热设备	chuan re she bei	2569306
+传质设备	chuan zhi she bei	2568003
+带式干燥设备	dai shi gan zao she bei	2566700
+发酵提取设备	fa jiao ti qu she bei	2565397
+钙氧化物	gai yang hua wu	2564094
+铬氧化物	ge yang hua wu	2562791
+工业淀粉	gong ye dian fen	2561488
+化工设备代理	hua gong she bei dai li	2560185
+化工项目合作	hua gong xiang mu he zuo	2558882
+化工原料代理	hua gong yuan liao dai li	2557579
+磺酸衍生物	huang suan yan sheng wu	2556276
+均质设备	jun zhi she bei	2554973
+磷氧化物	lin yang hua wu	2553670
+流化床干燥设备	liu hua chuang gan zao she bei	2552367
+镁氧化物	mei yang hua wu	2551064
+耐腐蚀泵	nai fu shi beng	2549761
+铅氧化物	qian yang hua wu	2548458
+塔式反应器	ta shi fan ying qi	2547155
+钛氧化物	tai yang hua wu	2545852
+锑氧化物	ti yang hua wu	2544549
+通用无机试剂	tong yong wu ji shi ji	2543246
+通用有机试剂	tong yong you ji shi ji	2541943
+无机化工原料	wu ji hua gong yuan liao	2540640
+硒氧化物	xi yang hua wu	2539337
+箱式干燥设备	xiang shi gan zao she bei	2538034
+锌氧化物	xin yang hua wu	2536731
+真空干燥机	zhen kong gan zao ji	2535428
+制粒干燥设备	zhi li gan zao she bei	2534125
+重氮化合物	zhong dan hua he wu	2532822
+出入口机	chu ru kou ji	2531519
+导线剥皮机	dao xian bo pi ji	2530216
+电容剪脚机	dian rong jian jiao ji	2528913
+电子电器生产线	dian zi dian qi sheng chan xian	2527610
+电子元件成型机	dian zi yuan jian cheng xing ji	2526307
+纺纱设备纺机	fang sha she bei fang ji	2525004
+非织造布机械	fei zhi zao bu ji xie	2523701
+工业制品代理	gong ye zhi pin dai li	2522398
+柜员机设备	gui yuan ji she bei	2521095
+国外机床	guo wai ji chuang	2519792
+焊接和粘接	han jie he zhan jie	2518489
+行业专业设备	hang ye zhuan ye she bei	2517186
+行业专用设备加工	hang ye zhuan yong she bei jia gong	2515883
+回单管理系统	hui dan guan li xi tong	2514580
+回流焊接机	hui liu han jie ji	2513277
+活动围栏	huo dong wei lan	2511974
+机械项目合作	ji xie xiang mu he zuo	2510671
+卷板机床	juan ban ji chuang	2509368
+梭织设备	suo zhi she bei	2508065
+橡塑设备	xiang su she bei	2506762
+鞋帽设备	xie mao she bei	2505459
+印染整机械与设备	yin ran zheng ji xie yu she bei	2504156
+制冷空调设备	zhi leng kong tiao she bei	2502853
+纸业设备	zhi ye she bei	2501550
+组合机床	zu he ji chuang	2500247

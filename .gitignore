@@ -12,3 +12,7 @@ sync/
 
 # 万象原始词库（可重新下载，不入库）
 data/wanxiang/
+
+# 白霜原始词库与细胞词库（可重新下载，不入库）
+data/frost/raw/
+data/cells/raw/

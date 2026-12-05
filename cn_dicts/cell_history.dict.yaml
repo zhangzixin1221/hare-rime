@@ -1,0 +1,5425 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# ------- 历史人物与事件（白霜细胞词库） -------
+# 来源：白霜拼音 https://github.com/gaboolic/rime-frost 的 cn_dicts_cell/history（GPL-3.0）
+# 由 tools/import_cells.py 过滤、重赋权生成，勿手改
+---
+name: cell_history
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+暴王	bao wang	3000000
+张绣	zhang xiu	2999630
+吴军	wu jun	2999260
+糜芳	mi fang	2998890
+李旦	li dan	2998520
+周人	zhou ren	2998150
+普军	pu jun	2997780
+汉初	han chu	2997410
+蒙元	meng yuan	2997040
+罗森	luo sen	2996670
+卫霍	wei huo	2996300
+奥军	ao jun	2995930
+昭帝	zhao di	2995560
+反秦	fan qin	2995190
+魏玛	wei ma	2994820
+李贤	li xian	2994450
+项籍	xiang ji	2994080
+班固	ban gu	2993710
+为帝	wei di	2993340
+两宋	liang song	2992970
+元祐	yuan you	2992600
+党成	dang cheng	2992230
+雅辛	ya xin	2991860
+上庸	shang yong	2991490
+黄权	huang quan	2991120
+库伦	ku lun	2990750
+高定	gao ding	2990380
+小主	xiao zhu	2990010
+赵孟頫	zhao meng fu	2989640
+刘贵	liu gui	2989270
+桓温	huan wen	2988900
+黄初	huang chu	2988530
+钟繇	zhong yao	2988160
+伊苏	yi su	2987790
+李典	li dian	2987420
+徐阶	xu jie	2987050
+秦赵	qin zhao	2986680
+高阳	gao yang	2986310
+建康	jian kang	2985940
+李密	li mi	2985570
+致远	zhi yuan	2985200
+戎狄	rong di	2984830
+李炎	li yan	2984460
+稼轩	jia xuan	2984090
+灭秦	mie qin	2983720
+高欢	gao huan	2983350
+伯言	bo yan	2982980
+成化	cheng hua	2982610
+萨基	sa ji	2982240
+怯薛	qie xue	2981870
+汉阳	han yang	2981500
+加德	jia de	2981130
+寇准	kou zhun	2980760
+高平	gao ping	2980390
+黄皓	huang hao	2980020
+田氏	tian shi	2979650
+王立	wang li	2979280
+雍凉	yong liang	2978910
+荆南	jing nan	2978540
+帝尧	di yao	2978170
+定远	ding yuan	2977800
+吴懿	wu yi	2977430
+相父	xiang fu	2977060
+李贽	li zhi	2976690
+圣父	sheng fu	2976320
+恒瑞	heng rui	2975950
+范滂	fan pang	2975580
+林佳	lin jia	2975210
+相权	xiang quan	2974840
+戴鹏	dai peng	2974470
+张锐	zhang rui	2974100
+东皇	dong huang	2973730
+秦楚	qin chu	2973360
+绝影	jue ying	2972990
+野王	ye wang	2972620
+元清	yuan qing	2972250
+郭威	guo wei	2971880
+少典	shao dian	2971510
+昭公	zhao gong	2971140
+子衡	zi heng	2970770
+简雍	jian yong	2970400
+伊拉	yi la	2970030
+临邛	lin qiong	2969660
+姬野	ji ye	2969290
+侯景	hou jing	2968920
+谢安	xie an	2968550
+镇远	zhen yuan	2968180
+赵佗	zhao tuo	2967810
+安邑	an yi	2967440
+即墨	ji mo	2967070
+李绩	li ji	2966700
+新安	xin an	2966330
+张任	zhang ren	2965960
+秦地	qin di	2965590
+大帽	da mao	2965220
+陈涉	chen she	2964850
+开平	kai ping	2964480
+王德	wang de	2964110
+季布	ji bu	2963740
+王明	wang ming	2963370
+范晔	fan ye	2963000
+废帝	fei di	2962630
+卞氏	bian shi	2962260
+东郡	dong jun	2961890
+吴质	wu zhi	2961520
+伯和	bo he	2961150
+阿瞒	a man	2960780
+代汉	dai han	2960410
+吴郡	wu jun	2960040
+伯颜	bo yan	2959670
+弘历	hong li	2959300
+贺龙	he long	2958930
+熙宁	xi ning	2958560
+三曹	san cao	2958190
+成皋	cheng gao	2957820
+唐高宗李治	tang gao zong li zhi	2957450
+王邑	wang yi	2957080
+曹寅	cao yin	2956710
+张宪	zhang xian	2956340
+代郡	dai jun	2955970
+蓝田	lan tian	2955600
+托罗	tuo luo	2955230
+国相	guo xiang	2954860
+王敦	wang dun	2954490
+慕兰	mu lan	2954120
+高邮	gao you	2953750
+三司	san si	2953380
+蜀书	shu shu	2953010
+张翼	zhang yi	2952640
+关陇	guan long	2952270
+刘奭	liu shi	2951900
+小乙	xiao yi	2951530
+贵由	gui you	2951160
+冯氏	feng shi	2950790
+海都	hai dou	2950420
+建元	jian yuan	2950050
+永嘉	yong jia	2949680
+戴笠	dai li	2949310
+唐玄宗李隆基	tang xuan zong li long ji	2948940
+道宗	dao zong	2948570
+建中	jian zhong	2948200
+赵刚	zhao gang	2947830
+郝昭	hao zhao	2947460
+大西	da xi	2947090
+异度	yi du	2946720
+张元	zhang yuan	2946350
+关宁	guan ning	2945980
+令妃	ling fei	2945610
+灵州	ling zhou	2945240
+留赞	liu zan	2944870
+大定	da ding	2944500
+子产	zi chan	2944130
+谢玄	xie xuan	2943760
+李春	li chun	2943390
+东治	dong zhi	2943020
+段煨	duan wei	2942650
+李玉	li yu	2942280
+陈遇	chen yu	2941910
+卢植	lu zhi	2941540
+顺帝	shun di	2941170
+虞翻	yu fan	2940800
+高拱	gao gong	2940430
+李彦	li yan	2940060
+桂阳	gui yang	2939690
+黄潜	huang qian	2939320
+后燕	hou yan	2938950
+王庆	wang qing	2938580
+昌邑	chang yi	2938210
+陈生	chen sheng	2937840
+李济	li ji	2937470
+尧帝	yao di	2937100
+王悦	wang yue	2936730
+王守	wang shou	2936360
+长庆	chang qing	2935990
+北归	bei gui	2935620
+高览	gao lan	2935250
+田楷	tian kai	2934880
+通证	tong zheng	2934510
+相邦	xiang bang	2934140
+安市	an shi	2933770
+阪泉	ban quan	2933400
+陶澍	tao shu	2933030
+正性	zheng xing	2932660
+建宁	jian ning	2932290
+黎阳	li yang	2931920
+裴景	pei jing	2931550
+天苑	tian yuan	2931180
+纪月	ji yue	2930810
+允礼	yun li	2930440
+子建	zi jian	2930070
+贺铸	he zhu	2929700
+哀王	ai wang	2929330
+韩馥	han fu	2928960
+金焰	jin yan	2928590
+朱易	zhu yi	2928220
+卤城	lu cheng	2927850
+少帝	shao di	2927480
+黄钺	huang yue	2927110
+胤祥	yin xiang	2926740
+步骘	bu zhi	2926370
+淮阴	huai yin	2926000
+纪灵	ji ling	2925630
+李纲	li gang	2925260
+四极	si ji	2924890
+田弘	tian hong	2924520
+冯至	feng zhi	2924150
+双曲	shuang qu	2923780
+陈景	chen jing	2923410
+李膺	li ying	2923040
+明成祖朱棣	ming cheng zu zhu di	2922670
+卿士	qing shi	2922300
+平远	ping yuan	2921930
+成宜	cheng yi	2921560
+王诗	wang shi	2921190
+伯约	bo yue	2920820
+重华	chong hua	2920450
+子鱼	zi yu	2920080
+肯能	ken neng	2919710
+冯保	feng bao	2919340
+李渔	li yu	2918970
+王业	wang ye	2918600
+高林	gao lin	2918230
+陈达	chen da	2917860
+黄祖	huang zu	2917490
+李炳	li bing	2917120
+许诸	xu zhu	2916750
+赵浩	zhao hao	2916380
+李璟	li jing	2916010
+正始	zheng shi	2915640
+赵昂	zhao ang	2915270
+龙骧	long xiang	2914900
+至德	zhi de	2914530
+桓玄	huan xuan	2914160
+元世祖忽必烈	yuan shi zu hu bi lie	2913790
+同光	tong guang	2913420
+良臣	liang chen	2913050
+真定	zhen ding	2912680
+韩瑶	han yao	2912310
+胡汉	hu han	2911940
+辛毗	xin pi	2911570
+比甲	bi jia	2911200
+称制	cheng zhi	2910830
+方城	fang cheng	2910460
+海陵	hai ling	2910090
+娴妃	xian fei	2909720
+严蔚	yan wei	2909350
+刘志	liu zhi	2908980
+弘光	hong guang	2908610
+襄子	xiang zi	2908240
+房陵	fang ling	2907870
+郭图	guo tu	2907500
+王铎	wang duo	2907130
+沈时	shen shi	2906760
+陈纪	chen ji	2906390
+一理	yi li	2906020
+右相	you xiang	2905650
+姬周	ji zhou	2905280
+伯益	bo yi	2904910
+翼德	yi de	2904540
+阿苏	a su	2904170
+白马羌	bai ma qiang	2903800
+富平	fu ping	2903430
+会昌	hui chang	2903060
+雍熙	yong xi	2902690
+仲子	zhong zi	2902320
+萨哈	sa ha	2901950
+毛氏	mao shi	2901580
+胡渊	hu yuan	2901210
+王浚	wang jun	2900840
+保大	bao da	2900470
+高辛	gao xin	2900100
+带方	dai fang	2899730
+玛玛	ma ma	2899360
+晋愍帝司马邺	jin min di si ma ye	2898990
+靖远	jing yuan	2898620
+陈远	chen yuan	2898250
+董白	dong bai	2897880
+冯习	feng xi	2897510
+冯小	feng xiao	2897140
+郭照	guo zhao	2896770
+张颌	zhang he	2896400
+汉兴	han xing	2896030
+姬扬	ji yang	2895660
+崇厚	chong hou	2895290
+雷震	lei zhen	2894920
+李虎	li hu	2894550
+李哲	li zhe	2894180
+鲁芝	lu zhi	2893810
+梅德	mei de	2893440
+孝昭	xiao zhao	2893070
+海望	hai wang	2892700
+胤禩	yin si	2892330
+比拉	bi la	2891960
+雒阳	luo yang	2891590
+吴将	wu jiang	2891220
+张南	zhang nan	2890850
+帝乙	di yi	2890480
+富德	fu de	2890110
+富察	fu cha	2889740
+南郑侯	nan zheng hou	2889370
+格特	ge te	2889000
+汗王	han wang	2888630
+弘农	hong nong	2888260
+黄崇	huang chong	2887890
+李偲	li si	2887520
+马玉	ma yu	2887150
+邹氏	zou shi	2886780
+建炎	jian yan	2886410
+景德	jing de	2886040
+公刘	gong liu	2885670
+超勇	chao yong	2885300
+明安	ming an	2884930
+高启	gao qi	2884560
+黄淳	huang chun	2884190
+李恢	li hui	2883820
+彭羕	peng yang	2883450
+王濬	wang jun	2883080
+元始	yuan shi	2882710
+正明	zheng ming	2882340
+河清	he qing	2881970
+刘亮	liu liang	2881600
+毕沅	bi yuan	2881230
+蹇硕	jian shuo	2880860
+李延	li yan	2880490
+李祐	li you	2880120
+卢志	lu zhi	2879750
+顺妃	shun fei	2879380
+宋高宗赵构	song gao zong zhao gou	2879010
+孙秀	sun xiu	2878640
+智永	zhi yong	2878270
+子张	zi zhang	2877900
+吉良	ji liang	2877530
+冯跋	feng ba	2877160
+崇宁	chong ning	2876790
+定公	ding gong	2876420
+公山	gong shan	2876050
+巴兰	ba lan	2875680
+当国	dang guo	2875310
+苏峻	su jun	2874940
+新丰	xin feng	2874570
+荀爽	xun shuang	2874200
+易简	yi jian	2873830
+子敬	zi jing	2873460
+莫洛	mo luo	2873090
+苏勒	su le	2872720
+蔡氏	cai shi	2872350
+金旋	jin xuan	2871980
+李恪	li ke	2871610
+吴主传	wu zhu chuan	2871240
+张炎	zhang yan	2870870
+咸平	xian ping	2870500
+高澄	gao cheng	2870130
+婆罗	po luo	2869760
+带钩	dai gou	2869390
+陈克	chen ke	2869020
+成济	cheng ji	2868650
+六府	liu fu	2868280
+潘叔	pan shu	2867910
+张梁	zhang liang	2867540
+刘骜	liu ao	2867170
+成公	cheng gong	2866800
+子明	zi ming	2866430
+胤禔	yin zhi	2866060
+胡里	hu li	2865690
+逢纪	feng ji	2865320
+高鹗	gao e	2864950
+胡濙	hu ying	2864580
+孙綝	sun chen	2864210
+吴山	wu shan	2863840
+张尚	zhang shang	2863470
+刘鋹	liu chang	2863100
+惠宗	hui zong	2862730
+马奇	ma qi	2862360
+勒尔甘	le er gan	2861990
+汉昭帝刘弗陵	han zhao di liu fu ling	2861620
+河阳	he yang	2861250
+黎简	li jian	2860880
+魏击	wei ji	2860510
+吴大素	wu da su	2860140
+张承	zhang cheng	2859770
+张画	zhang hua	2859400
+章武	zhang wu	2859030
+段韶	duan shao	2858660
+博望	bo wang	2858290
+汉宣帝刘询	han xuan di liu xun	2857920
+桓阶	huan jie	2857550
+宋太宗赵光义	song tai zong zhao guang yi	2857180
+虞集	yu ji	2856810
+延熙	yan xi	2856440
+阿哈	a ha	2856070
+狄道	di dao	2855700
+窦武	dou wu	2855330
+费穆	fei mu	2854960
+含章	han zhang	2854590
+凌一	ling yi	2854220
+骆统	luo tong	2853850
+王沈	wang shen	2853480
+严氏	yan shi	2853110
+不韦	bu wei	2852740
+城父	cheng fu	2852370
+贺齐	he qi	2852000
+马休	ma xiu	2851630
+孙礼	sun li	2851260
+王栋	wang dong	2850890
+文刀	wen dao	2850520
+张梅	zhang mei	2850150
+郑樵	zheng qiao	2849780
+刘伶	liu ling	2849410
+帝挚	di zhi	2849040
+宝应	bao ying	2848670
+本始	ben shi	2848300
+高树	gao shu	2847930
+巴彦	ba yan	2847560
+白里	bai li	2847190
+金梓	jin zi	2846820
+李樯	li qiang	2846450
+刘延	liu yan	2846080
+纳茨	na ci	2845710
+襄国	xiang guo	2845340
+徐恩曾	xu en ceng	2844970
+元城	yuan cheng	2844600
+余嘉锡	yu jia xi	2844230
+景明	jing ming	2843860
+胤祉	yin zhi	2843490
+永琪	yong qi	2843120
+田豫	tian yu	2842750
+荀谌	xun chen	2842380
+朱灵	zhu ling	2842010
+满遗	man yi	2841640
+显德	xian de	2841270
+至治	zhi zhi	2840900
+崔勇	cui yong	2840530
+樊稠	fan chou	2840160
+顾随	gu sui	2839790
+李焘	li tao	2839420
+历阳	li yang	2839050
+姚氏	yao shi	2838680
+伯阳	bo yang	2838310
+大历	da li	2837940
+清泰	qing tai	2837570
+泰始	tai shi	2837200
+魏安王	wei an wang	2836830
+德信	de xin	2836460
+子修	zi xiu	2836090
+辛追	xin zhui	2835720
+玛法	ma fa	2835350
+才士	cai shi	2834980
+居正	ju zheng	2834610
+两府	liang fu	2834240
+宋徽宗赵佶	song hui zong zhao ji	2833870
+王绎	wang yi	2833500
+张瀚	zhang han	2833130
+张横	zhang heng	2832760
+龙文	long wen	2832390
+高后	gao hou	2832020
+景云	jing yun	2831650
+义宁	yi ning	2831280
+子孝	zi xiao	2830910
+官文	guan wen	2830540
+兆惠	zhao hui	2830170
+袄裙	ao qun	2829800
+达兰	da lan	2829430
+赫勒	he le	2829060
+符离	fu li	2828690
+景初	jing chu	2828320
+李昌	li chang	2827950
+李弥	li mi	2827580
+李威	li wei	2827210
+鲁县	lu xian	2826840
+且末	qie mo	2826470
+魏郡	wei jun	2826100
+朱书	zhu shu	2825730
+李暠	li gao	2825360
+慕容廆	mu rong wei	2824990
+不寿	bu shou	2824620
+义山	yi shan	2824250
+文襄	wen xiang	2823880
+杨绍	yang shao	2823510
+范佳	fan jia	2823140
+杨佳	yang jia	2822770
+车胄	che zhou	2822400
+谷城	gu cheng	2822030
+管辂	guan lu	2821660
+何苗	he miao	2821290
+李楷	li kai	2820920
+泠苞	ling bao	2820550
+吕岱	lv dai	2820180
+沈遇	shen yu	2819810
+许瀚	xu han	2819440
+张允	zhang yun	2819070
+嵇绍	ji shao	2818700
+黄武	huang wu	2818330
+仲宣	zhong xuan	2817960
+昌豨	chang xi	2817590
+顿丘	dun qiu	2817220
+费诗	fei shi	2816850
+海昏	hai hun	2816480
+晋灭吴	jin mie wu	2816110
+金声	jin sheng	2815740
+景耀	jing yao	2815370
+临菑	lin zai	2815000
+陆逊传	lu xun chuan	2814630
+牛金	niu jin	2814260
+平夷	ping yi	2813890
+仇英	qiu ying	2813520
+四府	si fu	2813150
+司州	si zhou	2812780
+秀贵人	xiu gui ren	2812410
+御女	yu nv	2812040
+缯国	zeng guo	2811670
+张温	zhang wen	2811300
+贞人	zhen ren	2810930
+钱鏐	qian liu	2810560
+乾道	qian dao	2810190
+伯达	bo da	2809820
+孝直	xiao zhi	2809450
+苏威	su wei	2809080
+奎林	kui lin	2808710
+达山	da shan	2808340
+奇里	qi li	2807970
+白朴	bai pu	2807600
+蔡格	cai ge	2807230
+大农	da nong	2806860
+汾阴	fen yin	2806490
+高沛	gao pei	2806120
+顾樵	gu qiao	2805750
+海阳	hai yang	2805380
+侯选	hou xuan	2805010
+凌操	ling cao	2804640
+王介	wang jie	2804270
+西县	xi xian	2803900
+张裔	zhang yi	2803530
+诸县	zhu xian	2803160
+祖茂	zu mao	2802790
+冯道	feng dao	2802420
+圣宗	sheng zong	2802050
+隐帝	yin di	2801680
+鲁氏	lu shi	2801310
+王褒	wang bao	2800940
+马佳	ma jia	2800570
+窦融	dou rong	2800200
+胡济	hu ji	2799830
+华栋	hua dong	2799460
+李锦	li jin	2799090
+申耽	shen dan	2798720
+通谋	tong mou	2798350
+为援	wei yuan	2797980
+袁隗	yuan wei	2797610
+张俭	zhang jian	2797240
+张卫	zhang wei	2796870
+张宗	zhang zong	2796500
+姬伯	ji bo	2796130
+武义	wu yi	2795760
+阳土	yang tu	2795390
+杨忠	yang zhong	2795020
+鲍超	bao chao	2794650
+大策凌敦多布	da ce ling dun duo bu	2794280
+勾边	gou bian	2793910
+彻侯	che hou	2793540
+宕渠	dang qu	2793170
+夺爵	duo jue	2792800
+缑氏	gou shi	2792430
+郭永	guo yong	2792060
+贾鲁	jia lu	2791690
+桑干	sang gan	2791320
+堂邑	tang yi	2790950
+天纪	tian ji	2790580
+高绍义	gao shao yi	2790210
+武乙	wu yi	2789840
+太建	tai jian	2789470
+咸通	xian tong	2789100
+刘雄	liu xiong	2788730
+王雅	wang ya	2788360
+蒋益澧	jiang yi li	2787990
+讷亲	ne qin	2787620
+莎罗奔	sha luo ben	2787250
+张曜	zhang yao	2786880
+西兰	xi lan	2786510
+依诺	yi nuo	2786140
+褒中	bao zhong	2785770
+荡阴	dang yin	2785400
+东垣	dong yuan	2785030
+顾源	gu yuan	2784660
+李贵人	li gui ren	2784290
+蒲坂	pu ban	2783920
+谯县	qiao xian	2783550
+青骓	qing zhui	2783180
+苏遁	su dun	2782810
+雅荻	ya di	2782440
+胤祯	yin zhen	2782070
+雍闿	yong kai	2781700
+赵广	zhao guang	2781330
+朱炳	zhu bing	2780960
+李适	li shi	2780590
+李特	li te	2780220
+萧绰	xiao chuo	2779850
+赵昺	zhao bing	2779480
+地节	di jie	2779110
+景炎	jing yan	2778740
+与夷	yu yi	2778370
+季常	ji chang	2778000
+子山	zi shan	2777630
+毛诗正义	mao shi zheng yi	2777260
+达素	da su	2776890
+舍里	she li	2776520
+辰阳	chen yang	2776150
+单父	dan fu	2775780
+东省	dong sheng	2775410
+管宁	guan ning	2775040
+韩德	han de	2774670
+蒋峰	jiang feng	2774300
+李登	li deng	2773930
+明英宗朱祁镇	ming ying zong zhu qi zhen	2773560
+强阳	qiang yang	2773190
+申仪	shen yi	2772820
+唐中宗李显	tang zhong zong li xian	2772450
+王巩	wang gong	2772080
+吴石	wu shi	2771710
+叶赫纳拉氏	ye he na la shi	2771340
+仪嫔	yi pin	2770970
+始元	shi yuan	2770600
+天庆	tian qing	2770230
+天禧	tian xi	2769860
+元兴	yuan xing	2769490
+元常	yuan chang	2769120
+李煦	li xu	2768750
+琦善	qi shan	2768380
+威远	wei yuan	2768010
+徐本	xu ben	2767640
+交领	jiao ling	2767270
+博洛	bo luo	2766900
+罗密	luo mi	2766530
+雅布	ya bu	2766160
+陈元	chen yuan	2765790
+陈梓	chen zi	2765420
+成纪	cheng ji	2765050
+贯日	guan ri	2764680
+汉明帝刘庄	han ming di liu zhuang	2764310
+济阴	ji yin	2763940
+靳贵	jin gui	2763570
+荆浩	jing hao	2763200
+蒯越	kuai yue	2762830
+李崇	li chong	2762460
+李异	li yi	2762090
+天册	tian ce	2761720
+夏阳	xia yang	2761350
+寻阳	xun yang	2760980
+于渊	yu yuan	2760610
+冯弘	feng hong	2760240
+孔甲	kong jia	2759870
+李湛	li zhan	2759500
+赵显	zhao xian	2759130
+宣政	xuan zheng	2758760
+爱塔	ai ta	2758390
+王鼎	wang ding	2758020
+奕劻	yi kuang	2757650
+胡塞	hu sai	2757280
+安丰	an feng	2756910
+方壶	fang hu	2756540
+肥之战	fei zhi zhan	2756170
+夫余	fu yu	2755800
+甘茂	gan mao	2755430
+桂萼	gui e	2755060
+湖县	hu xian	2754690
+刘恢	liu hui	2754320
+如德	ru de	2753950
+善无	shan wu	2753580
+唐咨	tang zi	2753210
+易嘉	yi jia	2752840
+宜臼	yi jiu	2752470
+张国维	zhang guo wei	2752100
+张虎	zhang hu	2751730
+张休	zhang xiu	2751360
+朱恩	zhu en	2750990
+宝庆	bao qing	2750620
+孝先	xiao xian	2750250
+子初	zi chu	2749880
+奕经	yi jing	2749510
+陈普	chen pu	2749140
+陈完	chen wan	2748770
+费观	fei guan	2748400
+费耀	fei yao	2748030
+何琛	he chen	2747660
+黄琬	huang wan	2747290
+姜尧	jiang yao	2746920
+李冶	li ye	2746550
+梁绪	liang xu	2746180
+刘诗	liu shi	2745810
+妹喜	mei xi	2745440
+明宪宗朱见深	ming xian zong zhu jian shen	2745070
+捺钵	na bo	2744700
+蕲县	qi xian	2744330
+辛明	xin ming	2743960
+续行	xu xing	2743590
+张举	zhang ju	2743220
+张武	zhang wu	2742850
+赵范	zhao fan	2742480
+苻健	fu jian	2742110
+刘恭	liu gong	2741740
+刘彧	liu yu	2741370
+德祐	de you	2741000
+明昌	ming chang	2740630
+延熹	yan xi	2740260
+安世	an shi	2739890
+兰石	lan shi	2739520
+苏绰	su chuo	2739150
+于谨	yu jin	2738780
+宇文孝伯	yu wen xiao bo	2738410
+陈福	chen fu	2738040
+济远	ji yuan	2737670
+经远	jing yuan	2737300
+文祥	wen xiang	2736930
+奕訢	yi xin	2736560
+永璘	yong lin	2736190
+鲍信	bao xin	2735820
+秉志	bing zhi	2735450
+步阐	bu chan	2735080
+曹性	cao xing	2734710
+崇实	chong shi	2734340
+丁廙	ding yi	2733970
+耿纪	geng ji	2733600
+官当	guan dang	2733230
+管亥	guan hai	2732860
+黄成	huang cheng	2732490
+黄荃	huang quan	2732120
+江秋	jiang qiu	2731750
+蒋仁	jiang ren	2731380
+晋成帝司马衍	jin cheng di si ma yan	2731010
+晋怀帝司马炽	jin huai di si ma chi	2730640
+明武宗朱厚照	ming wu zong zhu hou zhao	2730270
+麹义	qu yi	2729900
+孙翊	sun yi	2729530
+尾生	wei sheng	2729160
+咸熙	xian xi	2728790
+徐母	xu mu	2728420
+严畯	yan jun	2728050
+议亲	yi qin	2727680
+俞氏	yu shi	2727310
+朱光	zhu guang	2726940
+石鉴	shi jian	2726570
+太戊	tai wu	2726200
+出帝	chu di	2725830
+光天	guang tian	2725460
+建始	jian shi	2725090
+兴宗	xing zong	2724720
+永初	yong chu	2724350
+伯玉	bo yu	2723980
+公嗣	gong si	2723610
+汉升	han sheng	2723240
+曼成	man cheng	2722870
+义权	yi quan	2722500
+幼常	you chang	2722130
+元皓	yuan hao	2721760
+子通	zi tong	2721390
+高凝	gao ning	2721020
+耆英	qi ying	2720650
+庆复	qing fu	2720280
+华裳	hua shang	2719910
+安布	an bu	2719540
+胡图	hu tu	2719170
+乌扎拉	wu zha la	2718800
+章佳	zhang jia	2718430
+蔡昉	cai fang	2718060
+程武	cheng wu	2717690
+冬官	dong guan	2717320
+樊氏	fan shi	2716950
+方苞	fang bao	2716580
+方登	fang deng	2716210
+方与	fang yu	2715840
+甘陵	gan ling	2715470
+关纯	guan chun	2715100
+胡轸	hu zhen	2714730
+江声	jiang sheng	2714360
+乐纯	le chun	2713990
+李胜	li sheng	2713620
+柳时熏	liu shi xun	2713250
+卢奴	lu nu	2712880
+全锦	quan jin	2712510
+世鉴	shi jian	2712140
+世宗完颜雍	shi zong wan yan yong	2711770
+宋真宗赵恒	song zhen zong zhao heng	2711400
+孙河	sun he	2711030
+王潜	wang qian	2710660
+魏平	wei ping	2710290
+魏学	wei xue	2709920
+沃沮	wo ju	2709550
+武遂	wu sui	2709180
+襄武	xiang wu	2708810
+辛评	xin ping	2708440
+于赤壁	yu chi bi	2708070
+载泽	zai ze	2707700
+张斐	zhang fei	2707330
+赵岐	zhao qi	2706960
+外壬	wai ren	2706590
+张轨	zhang gui	2706220
+后凉	hou liang	2705850
+建义	jian yi	2705480
+景元	jing yuan	2705110
+乾德	qian de	2704740
+殇帝	shang di	2704370
+上元	shang yuan	2704000
+武瞾	wu zhao	2703630
+义博	yi bo	2703260
+子义	zi yi	2702890
+噶礼	ga li	2702520
+豪格	hao ge	2702150
+杨熙	yang xi	2701780
+半臂	ban bi	2701410
+下裙	xia qun	2701040
+博平	bo ping	2700670
+蔡嘉	cai jia	2700300
+曾泽生	ceng ze sheng	2699930
+陈水	chen shui	2699560
+程一	cheng yi	2699190
+纯妃	chun fei	2698820
+董璜	dong huang	2698450
+伏胜	fu sheng	2698080
+甘英	gan ying	2697710
+高濂	gao lian	2697340
+耿武	geng wu	2696970
+古华	gu hua	2696600
+广信	guang xin	2696230
+汉高帝刘邦	han gao di liu bang	2695860
+记室	ji shi	2695490
+金梁	jin liang	2695120
+雷铜	lei tong	2694750
+李常	li chang	2694380
+鸾台	luan tai	2694010
+罗思举	luo si ju	2693640
+内勾	nei gou	2693270
+蒲阴	pu yin	2692900
+射声校	she sheng xiao	2692530
+史涣	shi huan	2692160
+宋神宗赵顼	song shen zong zhao xu	2691790
+孙雄	sun xiong	2691420
+万齐	wan qi	2691050
+阎圃	yan pu	2690680
+尹默	yin mo	2690310
+张洲	zhang zhou	2689940
+张遵	zhang zun	2689570
+郑贞文	zheng zhen wen	2689200
+朱本	zhu ben	2688830
+鱼目	yu mu	2688460
+阳甲	yang jia	2688090
+白元	bai yuan	2687720
+姬哙	ji kuai	2687350
+泰定	tai ding	2686980
+永熙	yong xi	2686610
+公威	gong wei	2686240
+景春	jing chun	2685870
+敬达	jing da	2685500
+子布	zi bu	2685130
+葛荣	ge rong	2684760
+裴宽	pei kuan	2684390
+萧詧	xiao qie	2684020
+李如柏	li ru bai	2683650
+黄昇	huang sheng	2683280
+射礼	she li	2682910
+比苏	bi su	2682540
+曹据	cao ju	2682170
+曹均	cao jun	2681800
+草剃	cao ti	2681430
+澄园	cheng yuan	2681060
+丁福保	ding fu bao	2680690
+高志	gao zhi	2680320
+汉景帝刘启	han jing di liu qi	2679950
+弘仁	hong ren	2679580
+侯成	hou cheng	2679210
+胡烈	hu lie	2678840
+槐里	huai li	2678470
+黄济	huang ji	2678100
+黄增	huang zeng	2677730
+瑾妃	jin fei	2677360
+晋明帝司马绍	jin ming di si ma shao	2676990
+金祎	jin yi	2676620
+克信	ke xin	2676250
+李玉琳	li yu lin	2675880
+刘艾	liu ai	2675510
+刘豹	liu bao	2675140
+史鉴	shi jian	2674770
+寿张	shou zhang	2674400
+太丘	tai qiu	2674030
+台省	tai sheng	2673660
+王韬	wang tao	2673290
+无编	wu bian	2672920
+项藉	xiang ji	2672550
+谢雪	xie xue	2672180
+余阙	yu que	2671810
+张溥	zhang pu	2671440
+张悌	zhang ti	2671070
+张修	zhang xiu	2670700
+郑作	zheng zuo	2670330
+朱提	zhu ti	2669960
+快雪时晴	kuai xue shi qing	2669590
+李昇	li sheng	2669220
+刘辨	liu bian	2668850
+清宣宗	qing xuan zong	2668480
+绍熙	shao xi	2668110
+孝建	xiao jian	2667740
+熊负刍	xiong fu chu	2667370
+毅宗	yi zong	2667000
+景升	jing sheng	2666630
+元直	yuan zhi	2666260
+高百年	gao bai nian	2665890
+华胜	hua sheng	2665520
+先治心	xian zhi xin	2665150
+顾实汗	gu shi han	2664780
+载涛	zai tao	2664410
+冕服	mian fu	2664040
+高佳	gao jia	2663670
+克什	ke shen	2663300
+尼堪	ni kan	2662930
+曹寇	cao kou	2662560
+常山国	chang shan guo	2662190
+陈厚	chen hou	2661820
+程畿	cheng ji	2661450
+戴礼	dai li	2661080
+戴陵	dai ling	2660710
+邓贤	deng xian	2660340
+丁立	ding li	2659970
+东逃	dong tao	2659600
+飞镰	fei lian	2659230
+高守	gao shou	2658860
+广都	guang dou	2658490
+黄彦	huang yan	2658120
+冀县	ji xian	2657750
+姜洪	jiang hong	2657380
+金昆	jin kun	2657010
+句安	ju an	2656640
+句章	ju zhang	2656270
+克文	ke wen	2655900
+李相	li xiang	2655530
+梁诚	liang cheng	2655160
+廪丘	lin qiu	2654790
+刘攽	liu ban	2654420
+马瑞辰	ma rui chen	2654050
+南顿	nan dun	2653680
+潘基	pan ji	2653310
+遣军	qian jun	2652940
+荣嫔	rong pin	2652570
+沈思	shen si	2652200
+西省	xi sheng	2651830
+许仪	xu yi	2651460
+右部督	you bu du	2651090
+袁枢	yuan shu	2650720
+掾属	yuan shu	2650350
+张仁亶	zhang ren dan	2649980
+章宪	zhang xian	2649610
+赵弘	zhao hong	2649240
+朱龄	zhu ling	2648870
+尊魏	zun wei	2648500
+高演	gao yan	2648130
+康丁	kang ding	2647760
+沃甲	wo jia	2647390
+赵昰	zhao shi	2647020
+汉昌	han chang	2646650
+洪宪	hong xian	2646280
+乾符	qian fu	2645910
+天统	tian tong	2645540
+卫元君	wei yuan jun	2645170
+贞祐	zhen you	2644800
+德祖	de zu	2644430
+巨源	ju yuan	2644060
+元凯	yuan kai	2643690
+春秋左传正义	chun qiu zuo zhuan zheng yi	2643320
+崔说	cui shuo	2642950
+杜杲	du gao	2642580
+阎氏	yan shi	2642210
+郑译	zheng yi	2641840
+王德榜	wang de bang	2641470
+曳撒	ye sa	2641100
+罗佳	luo jia	2640730
+纽伦	niu lun	2640360
+田佳	tian jia	2639990
+喜福	xi fu	2639620
+常关	chang guan	2639250
+长社	chang she	2638880
+陈骞	chen qian	2638510
+陈衍	chen yan	2638140
+成固	cheng gu	2637770
+成光	cheng guang	2637400
+崔述	cui shu	2637030
+邓茂	deng mao	2636660
+范疆	fan jiang	2636290
+飞香	fei xiang	2635920
+丰云	feng yun	2635550
+巩志	gong zhi	2635180
+郭东	guo dong	2634810
+郭奕	guo yi	2634440
+韩诗	han shi	2634070
+侯览	hou lan	2633700
+柯琴	ke qin	2633330
+客省	ke sheng	2632960
+来敏	lai min	2632590
+李放	li fang	2632220
+李名	li ming	2631850
+林育英	lin yu ying	2631480
+鲁论	lu lun	2631110
+门吏	men li	2630740
+南史氏	nan shi shi	2630370
+沈熙	shen xi	2630000
+石介	shi jie	2629630
+唐睿宗李旦	tang rui zong li dan	2629260
+田祥	tian xiang	2628890
+王峻	wang jun	2628520
+韦晃	wei huang	2628150
+魏元帝曹奂	wei yuan di cao huan	2627780
+吴晋	wu jin	2627410
+吴群	wu qun	2627040
+吴虞	wu yu	2626670
+下密	xia mi	2626300
+薛仁	xue ren	2625930
+薛悌	xue ti	2625560
+荀绲	xun gun	2625190
+燕皇帝	yan huang di	2624820
+元成宗铁穆耳	yuan cheng zong tie mu er	2624450
+张布	zhang bu	2624080
+张均	zhang jun	2623710
+左正	zuo zheng	2623340
+皆此类也	jie ci lei ye	2622970
+太和三年	tai he san nian	2622600
+登国	deng guo	2622230
+汉安	han an	2621860
+姬苏	ji su	2621490
+景宗	jing zong	2621120
+睿帝	rui di	2620750
+天嘉	tian jia	2620380
+武昭王	wu zhao wang	2620010
+章宗	zhang zong	2619640
+伯安	bo an	2619270
+长倩	chang qian	2618900
+慈明	ci ming	2618530
+元则	yuan ze	2618160
+元仲	yuan zhong	2617790
+豆卢氏	dou lu shi	2617420
+段昭仪	duan zhao yi	2617050
+侯植	hou zhi	2616680
+李耀	li yao	2616310
+强练	qiang lian	2615940
+赵贵	zhao gui	2615570
+陈炳文	chen bing wen	2615200
+大山岩	da shan yan	2614830
+弘时	hong shi	2614460
+刘典	liu dian	2614090
+刘綎	liu ting	2613720
+僧格	seng ge	2613350
+宋庆	song qing	2612980
+图海	tu hai	2612610
+孝献	xiao xian	2612240
+奕山	yi shan	2611870
+胤禟	yin tang	2611500
+胤禵	yin zhi	2611130
+穆里	mu li	2610760
+孙佳	sun jia	2610390
+安岐	an qi	2610020
+曹彦	cao yan	2609650
+曹振	cao zhen	2609280
+晁衡	chao heng	2608910
+成何	cheng he	2608540
+赤蛇	chi she	2608170
+充国	chong guo	2607800
+淳于导	chun yu dao	2607430
+董重	dong zhong	2607060
+窦固	dou gu	2606690
+杜琼	du qiong	2606320
+杜微	du wei	2605950
+樊能	fan neng	2605580
+范质	fan zhi	2605210
+冯学峰	feng xue feng	2604840
+高祖刘知远	gao zu liu zhi yuan	2604470
+桂馥	gui fu	2604100
+胡遵	hu zun	2603730
+桓彝	huan yi	2603360
+黄琮	huang cong	2602990
+慧妃	hui fei	2602620
+蒋舒	jiang shu	2602250
+狼孟	lang meng	2601880
+黎光	li guang	2601510
+李霁	li ji	2601140
+梁兴	liang xing	2600770
+刘瑁	liu mao	2600400
+刘瑶	liu yao	2600030
+明光宗朱常洛	ming guang zong zhu chang luo	2599660
+末帝李从珂	mo di li cong ke	2599290
+平周	ping zhou	2598920
+破羌	po qiang	2598550
+且兰	qie lan	2598180
+丘浚	qiu jun	2597810
+苏双	su shuang	2597440
+太史监	tai shi jian	2597070
+陶濬	tao jun	2596700
+田部吏	tian bu li	2596330
+望平	wang ping	2595960
+温显	wen xian	2595590
+吴献	wu xian	2595220
+下辨	xia bian	2594850
+夏丘	xia qiu	2594480
+谢观	xie guan	2594110
+谢旌	xie jing	2593740
+徐奉洙	xu feng zhu	2593370
+泫氏	xuan shi	2593000
+阎芝	yan zhi	2592630
+叶燮	ye xie	2592260
+笮融	ze rong	2591890
+张穆	zhang mu	2591520
+赵直	zhao zhi	2591150
+知至	zhi zhi	2590780
+周幽王姬宫湦	zhou you wang ji gong sheng	2590410
+海迷失后	hai mi shi hou	2590040
+李忱	li chen	2589670
+刘炟	liu da	2589300
+懿璘质班	yi lin zhi ban	2588930
+崇福	chong fu	2588560
+悼公	dao gong	2588190
+姬平	ji ping	2587820
+姬云	ji yun	2587450
+建初	jian chu	2587080
+居摄	ju she	2586710
+清宁	qing ning	2586340
+嗣圣	si sheng	2585970
+宋武公	song wu gong	2585600
+永汉	yong han	2585230
+公达	gong da	2584860
+敬仲	jing zhong	2584490
+子佩	zi pei	2584120
+子尚	zi shang	2583750
+高熲	gao jiong	2583380
+牛弘	niu hong	2583010
+王轨	wang gui	2582640
+王茂	wang mao	2582270
+阿玉锡	a yu xi	2581900
+赖塔	lai ta	2581530
+庆麟	qing lin	2581160
+瓦尔喀	wa er ka	2580790
+文庆	wen qing	2580420
+徐朗	xu lang	2580050
+周馥	zhou fu	2579680
+短曲	duan qu	2579310
+笄礼	ji li	2578940
+金克	jin ke	2578570
+图喇	tu la	2578200
+雅奇	ya qi	2577830
+彝器	yi qi	2577460
+贝丘	bei qiu	2577090
+陈应	chen ying	2576720
+乘氏	cheng shi	2576350
+邓龙	deng long	2575980
+董衡	dong heng	2575610
+董祀	dong si	2575240
+方悦	fang yue	2574870
+符节令	fu jie ling	2574500
+傅彤	fu tong	2574130
+涪县	fu xian	2573760
+高奴	gao nu	2573390
+龚都	gong dou	2573020
+顾琳	gu lin	2572650
+汉阳郡	han yang jun	2572280
+韩忠	han zhong	2571910
+河阴	he yin	2571540
+黄珏	huang jue	2571170
+黄少龙	huang shao long	2570800
+黄佐	huang zuo	2570430
+蒋侯	jiang hou	2570060
+蒋敬	jiang jing	2569690
+蒋义渠	jiang yi qu	2569320
+节文	jie wen	2568950
+晋代魏	jin dai wei	2568580
+金俊	jin jun	2568210
+晋文公姬重耳	jin wen gong ji chong er	2567840
+军祭酒	jun ji jiu	2567470
+蒯良	kuai liang	2567100
+李滨	li bin	2566730
+李琛	li chen	2566360
+刘理	liu li	2565990
+刘彘	liu zhi	2565620
+卢奎	lu kui	2565250
+卢挚	lu zhi	2564880
+明仁宗朱高炽	ming ren zong zhu gao chi	2564510
+明宗李嗣源	ming zong li si yuan	2564140
+倪嗣冲	ni si chong	2563770
+皮氏	pi shi	2563400
+频阳	pin yang	2563030
+溥儒	pu ru	2562660
+前废帝	qian fei di	2562290
+宋哲宗赵煦	song zhe zong zhao xu	2561920
+唐德宗李适	tang de zong li shi	2561550
+唐僖宗李儇	tang xi zong li xuan	2561180
+屠寄	tu ji	2560810
+王含	wang han	2560440
+吴房	wu fang	2560070
+巫县	wu xian	2559700
+襄嫔	xiang pin	2559330
+校人	xiao ren	2558960
+新阳	xin yang	2558590
+行森	xing sen	2558220
+许士	xu shi	2557850
+薛怀	xue huai	2557480
+颜炳	yan bing	2557110
+颜元	yan yuan	2556740
+杨赓笙	yang geng sheng	2556370
+阳夏	yang xia	2556000
+阴陵	yin ling	2555630
+胤褆	yin shi	2555260
+颍阴	ying yin	2554890
+袁逢	yuan feng	2554520
+越吉	yue ji	2554150
+张原	zhang yuan	2553780
+张梓	zhang zi	2553410
+朱异	zhu yi	2553040
+兹氏	zi shi	2552670
+左护军	zuo hu jun	2552300
+世说新语笺疏	shi shuo xin yu jian shu	2551930
+八骏	ba jun	2551560
+紫黄	zi huang	2551190
+姬胡	ji hu	2550820
+廪辛	lin xin	2550450
+刘继恩	liu ji en	2550080
+刘懿	liu yi	2549710
+也孙铁木儿	ye sun tie mu er	2549340
+潘柽章	pan cheng zhang	2548970
+承圣	cheng sheng	2548600
+齐田	qi tian	2548230
+钱俶	qian chu	2547860
+太宁	tai ning	2547490
+卫桓公	wei huan gong	2547120
+元宁宗	yuan ning zong	2546750
+周共王	zhou gong wang	2546380
+德达	de da	2546010
+德枢	de shu	2545640
+国辅	guo fu	2545270
+士季	shi ji	2544900
+思然	si ran	2544530
+文礼	wen li	2544160
+子全	zi quan	2543790
+子远	zi yuan	2543420
+子仲	zi zhong	2543050
+礼记正义	li ji zheng yi	2542680
+董绍	dong shao	2542310
+元颢	yuan hao	2541940
+赵善	zhao shan	2541570
+储英	chu ying	2541200
+第巴	di ba	2540830
+福全	fu quan	2540460
+嘎隆	ga long	2540090
+弘昼	hong zhou	2539720
+黄少春	huang shao chun	2539350
+溥伟	pu wei	2538980
+勤敏	qin min	2538610
+王宣	wang xuan	2538240
+吴如孝	wu ru xiao	2537870
+奕譞	yi xuan	2537500
+永璂	yong qi	2537130
+陈寅格	chen yin ge	2536760
+褙子	bei zi	2536390
+汉装	han zhuang	2536020
+跽坐	ji zuo	2535650
+裋褐	shu he	2535280
+莽阿	mang a	2534910
+伊图	yi tu	2534540
+哀宗完颜守绪	ai zong wan yan shou xu	2534170
+柏人	bai ren	2533800
+班氏	ban shi	2533430
+比阳	bi yang	2533060
+曹羲	cao xi	2532690
+孱陵	chan ling	2532320
+巢勋	chao xun	2531950
+陈劲松	chen jin song	2531580
+陈璋	chen zhang	2531210
+程秉	cheng bing	2530840
+成阳	cheng yang	2530470
+德敏	de min	2530100
+丁泰	ding tai	2529730
+樊建	fan jian	2529360
+范康	fan kang	2528990
+方凤	fang feng	2528620
+高佩	gao pei	2528250
+高翥	gao zhu	2527880
+顾承	gu cheng	2527510
+顾园	gu yuan	2527140
+故鄣	gu zhang	2526770
+管涛	guan tao	2526400
+郭妻	guo qi	2526030
+崞县	guo xian	2525660
+韩奕	han yi	2525290
+胡旦	hu dan	2524920
+黄熙	huang xi	2524550
+贾铭	jia ming	2524180
+监丞	jian cheng	2523810
+江乘	jiang cheng	2523440
+江泽	jiang ze	2523070
+焦波	jiao bo	2522700
+介卿	jie qing	2522330
+金李	jin li	2521960
+金坡	jin po	2521590
+靳祥	jin xiang	2521220
+李经	li jing	2520850
+李赞	li zan	2520480
+李瓒	li zan	2520110
+麟台	lin tai	2519740
+令支	ling zhi	2519370
+六曹	liu cao	2519000
+刘敞	liu chang	2518630
+刘起	liu qi	2518260
+刘泰	liu tai	2517890
+雒县	luo xian	2517520
+马烽	ma feng	2517150
+美阳	mei yang	2516780
+潘淑	pan shu	2516410
+钱缪	qian miu	2516040
+桥瑁	qiao mao	2515670
+遒人	qiu ren	2515300
+丘园	qiu yuan	2514930
+朐县	qu xian	2514560
+拳毛騧	quan mao gua	2514190
+荣妃	rong fei	2513820
+邵悌	shao ti	2513450
+沈卫	shen wei	2513080
+沈心	shen xin	2512710
+司历	si li	2512340
+宋理宗赵昀	song li zong zhao yun	2511970
+苏由	su you	2511600
+孙奕	sun yi	2511230
+陶必铨	tao bi quan	2510860
+外台	wai tai	2510490
+汪篯	wang jian	2510120
+王勋	wang xun	2509750
+王左	wang zuo	2509380
+威侯	wei hou	2509010
+魏宪	wei xian	2508640
+吴继	wu ji	2508270
+吴历	wu li	2507900
+下蔡	xia cai	2507530
+向县	xiang xian	2507160
+相县	xiang xian	2506790
+校事	xiao shi	2506420
+选侍	xuan shi	2506050
+燕阳	yan yang	2505680
+易军	yi jun	2505310
+尤良	you liang	2504940
+余集	yu ji	2504570
+俞涉	yu she	2504200
+张诗	zhang shi	2503830
+张音	zhang yin	2503460
+钟惺	zhong xing	2503090
+朱谏	zhu jian	2502720
+朱绣	zhu xiu	2502350
+辛路	xin lu	2501980
+陈蒨	chen qian	2501610
+高殷	gao yin	2501240
+李势	li shi	2500870
+李歆	li xin	2500500
+刘昱	liu yu	2500130
+吕稚	lv zhi	2499760
+石世	shi shi	2499390
+拓跋什翼犍	tuo ba shen yi jian	2499020
+杨侗	yang dong	2498650
+妫满	gui man	2498280
+建隆	jian long	2497910
+晋哀侯	jin ai hou	2497540
+晋孝侯	jin xiao hou	2497170
+宋穆公	song mu gong	2496800
+耶律直鲁古	ye lv zhi lu gu	2496430
+应顺	ying shun	2496060
+元熙	yuan xi	2495690
+之侯	zhi hou	2495320
+承先	cheng xian	2494950
+国山	guo shan	2494580
+季重	ji zhong	2494210
+平叔	ping shu	2493840
+叔武	shu wu	2493470
+文节	wen jie	2493100
+文举	wen ju	2492730
+文约	wen yue	2492360
+玄伯	xuan bo	2491990
+元异	yuan yi	2491620
+元颖	yuan ying	2491250
+仲麟	zhong lin	2490880
+仲真	zhong zhen	2490510
+子邦	zi bang	2490140
+周易正义	zhou yi zheng yi	2489770
+长恭	chang gong	2489400
+崔季舒	cui ji shu	2489030
+李远	li yuan	2488660
+秦族	qin zu	2488290
+萨保	sa bao	2487920
+沈重	shen zhong	2487550
+孝文帝拓跋宏	xiao wen di tuo ba hong	2487180
+许遵	xu zun	2486810
+元威	yuan wei	2486440
+元谐	yuan xie	2486070
+行吟泽畔	xing yin ze pan	2485700
+陛见	bi jian	2485330
+邓光明	deng guang ming	2484960
+哈达哈	ha da ha	2484590
+何璟	he jing	2484220
+骆国忠	luo guo zhong	2483850
+桑结嘉措	sang jie jia cuo	2483480
+顺承郡王	shun cheng jun wang	2483110
+松筠	song jun	2482740
+王士俊	wang shi jun	2482370
+彰宝	zhang bao	2482000
+鹤氅	he chang	2481630
+披帛	pi bo	2481260
+翟衣	zhai yi	2480890
+直领	zhi ling	2480520
+阿沙	a sha	2480150
+多罗	duo luo	2479780
+额勒	e le	2479410
+纳穆	na mu	2479040
+沈佳	shen jia	2478670
+佟佳	tong jia	2478300
+苌弘	chang hong	2477930
+阿速台	a su tai	2477560
+鲍康	bao kang	2477190
+鲍隆	bao long	2476820
+比景	bi jing	2476450
+毕然	bi ran	2476080
+卞喜	bian xi	2475710
+博明	bo ming	2475340
+苍红	cang hong	2474970
+曹永	cao yong	2474600
+曾璜	ceng huang	2474230
+昌国	chang guo	2473860
+巢于	chao yu	2473490
+陈鹤	chen he	2473120
+陈寰	chen huan	2472750
+陈晖	chen hui	2472380
+陈捷	chen jie	2472010
+陈逵	chen kui	2471640
+陈璘	chen lin	2471270
+陈武帝陈霸先	chen wu di chen ba xian	2470900
+陈原	chen yuan	2470530
+陈字	chen zi	2470160
+程远	cheng yuan	2469790
+崔烈	cui lie	2469420
+砀县	dang xian	2469050
+道安	dao an	2468680
+德立	de li	2468310
+德永直	de yong zhi	2467940
+典属国	dian shu guo	2467570
+雕阴	diao yin	2467200
+东武阳	dong wu yang	2466830
+范摅	fan shu	2466460
+废疾	fei ji	2466090
+费誓	fei shi	2465720
+奉高	feng gao	2465350
+肤施	fu shi	2464980
+工正	gong zheng	2464610
+公罪	gong zui	2464240
+谷正文	gu zheng wen	2463870
+关统	guan tong	2463500
+广至	guang zhi	2463130
+妫览	gui lan	2462760
+桂王朱由榔	gui wang zhu you lang	2462390
+鬼薪	gui xin	2462020
+河关	he guan	2461650
+侯咏	hou yong	2461280
+胡冲	hu chong	2460910
+胡廷	hu ting	2460540
+桓范	huan fan	2460170
+黄泓	huang hong	2459800
+惠栋	hui dong	2459430
+蒋玄	jiang xuan	2459060
+洁尘	jie chen	2458690
+晋简文帝司马昱	jin jian wen di si ma yu	2458320
+金理	jin li	2457950
+金尚	jin shang	2457580
+晋孝武帝司马曜	jin xiao wu di si ma yao	2457210
+沮县	ju xian	2456840
+沮阳	ju yang	2456470
+亢父	kang fu	2456100
+孔秀	kong xiu	2455730
+赖歇瑙	lai xie nao	2455360
+李撰	li zhuan	2454990
+梁畿	liang ji	2454620
+刘辅	liu fu	2454250
+六官	liu guan	2453880
+刘磐	liu pan	2453510
+龙编	long bian	2453140
+论破	lun po	2452770
+洛兵	luo bing	2452400
+吕通	lv tong	2452030
+马晋	ma jin	2451660
+明世宗朱厚熜	ming shi zong zhu hou cong	2451290
+木以	mu yi	2450920
+南省	nan sheng	2450550
+潘耒	pan lei	2450180
+庞柔	pang rou	2449810
+彭志强	peng zhi qiang	2449440
+平丘	ping qiu	2449070
+齐学启	qi xue qi	2448700
+前废帝刘子业	qian fei di liu zi ye	2448330
+桥玄	qiao xuan	2447960
+鄀国	ruo guo	2447590
+赛尔赫	sai er he	2447220
+盛远	sheng yuan	2446850
+淑人	shu ren	2446480
+思善	si shan	2446110
+汜胜之	si sheng zhi	2445740
+孙殿起	sun dian qi	2445370
+皖县	wan xian	2445000
+万政	wan zheng	2444630
+王纲	wang gang	2444260
+王颀	wang qi	2443890
+乌程侯	wu cheng hou	2443520
+武州	wu zhou	2443150
+夏侯敦	xia hou dun	2442780
+县令长	xian ling chang	2442410
+萧楚	xiao chu	2442040
+孝文帝元宏	xiao wen di yuan hong	2441670
+小媛	xiao yuan	2441300
+刑道荣	xing dao rong	2440930
+星瀚	xing han	2440560
+行汉法	xing han fa	2440190
+许令	xu ling	2439820
+许时	xu shi	2439450
+杨复	yang fu	2439080
+杨果	yang guo	2438710
+杨县	yang xian	2438340
+一泉	yi quan	2437970
+应祥	ying xiang	2437600
+俞明震	yu ming zhen	2437230
+章安	zhang an	2436860
+张榕	zhang rong	2436490
+张遂	zhang sui	2436120
+张特	zhang te	2435750
+张增	zhang zeng	2435380
+章宗完颜璟	zhang zong wan yan jing	2435010
+赵迁	zhao qian	2434640
+赵一清	zhao yi qing	2434270
+赵昱	zhao yu	2433900
+智浩	zhi hao	2433530
+钟志	zhong zhi	2433160
+周篆	zhou zhuan	2432790
+奏事处	zou shi chu	2432420
+祖弼	zu bi	2432050
+苻洪	fu hong	2431680
+慕容暐	mu rong wei	2431310
+慕容永	mu rong yong	2430940
+硕德八剌	shuo de ba la	2430570
+妥懽帖睦尔	tuo guan tie mu er	2430200
+王延钧	wang yan jun	2429830
+雍己	yong ji	2429460
+张祚	zhang zuo	2429090
+曹悼公	cao dao gong	2428720
+初元	chu yuan	2428350
+光熹	guang xi	2427980
+韩懿侯	han yi hou	2427610
+和帝	he di	2427240
+忽必列	hu bi lie	2426870
+桓子	huan zi	2426500
+皇庆	huang qing	2426130
+吕静	lv jing	2425760
+神鼎	shen ding	2425390
+义阳王	yi yang wang	2425020
+余祭	yu ji	2424650
+元光	yuan guang	2424280
+周顷王	zhou qing wang	2423910
+伯宁	bo ning	2423540
+德伟	de wei	2423170
+公曾	gong ceng	2422800
+公覆	gong fu	2422430
+公衡	gong heng	2422060
+公至	gong zhi	2421690
+公祖	gong zu	2421320
+季才	ji cai	2420950
+季玉	ji yu	2420580
+君嗣	jun si	2420210
+林叔	lin shu	2419840
+宪和	xian he	2419470
+兴霸	xing ba	2419100
+幼平	you ping	2418730
+元机	yuan ji	2418360
+子林	zi lin	2417990
+段荣	duan rong	2417620
+高济	gao ji	2417250
+皇甫氏	huang fu shi	2416880
+李弼	li bi	2416510
+李询	li xun	2416140
+李元忠	li yuan zhong	2415770
+卢辩	lu bian	2415400
+陆通	lu tong	2415030
+王雄	wang xiong	2414660
+王谊	wang yi	2414290
+杨愔	yang yin	2413920
+赵仲卿	zhao zhong qing	2413550
+易水悲歌	yi shui bei ge	2413180
+策凌	ce ling	2412810
+大迫尚敏	da po shang min	2412440
+代善	dai shan	2412070
+格登山	ge deng shan	2411700
+古隆贤	gu long xian	2411330
+刮耳崖	gua er ya	2410960
+广丙	guang bing	2410590
+贺世贤	he shi xian	2410220
+弘曕	hong yan	2409850
+勒乌围	le wu wei	2409480
+李能通	li neng tong	2409110
+钱桂仁	qian gui ren	2408740
+沈桂芬	shen gui fen	2408370
+汪安钧	wang an jun	2408000
+魏光焘	wei guang tao	2407630
+徐广缙	xu guang jin	2407260
+奕詝	yi nuo	2406890
+永璜	yong huang	2406520
+张光前	zhang guang qian	2406150
+郑袭	zheng xi	2405780
+周天爵	zhou tian jue	2405410
+诸申	zhu shen	2405040
+赐服	ci fu	2404670
+揖手	yi shou	2404300
+穆森	mu sen	2403930
+钱佳	qian jia	2403560
+生都	sheng dou	2403190
+图门	tu men	2402820
+魏黑	wei hei	2402450
+乌喇	wu la	2402080
+毕轨	bi gui	2401710
+曹鉴	cao jian	2401340
+曹泰	cao tai	2400970
+曹训	cao xun	2400600
+曾益	ceng yi	2400230
+陈横	chen heng	2399860
+陈奂	chen huan	2399490
+陈珏	chen jue	2399120
+陈相	chen xiang	2398750
+陈宜	chen yi	2398380
+陈造	chen zao	2398010
+陈植	chen zhi	2397640
+程功	cheng gong	2397270
+程荣	cheng rong	2396900
+程庭	cheng ting	2396530
+妲已	da yi	2396160
+戴员	dai yuan	2395790
+典满	dian man	2395420
+貂婵	diao chan	2395050
+丁义	ding yi	2394680
+杜路	du lu	2394310
+端氏	duan shi	2393940
+发平	fa ping	2393570
+范猛	fan meng	2393200
+繁县	fan xian	2392830
+方观	fang guan	2392460
+方豪	fang hao	2392090
+方夏	fang xia	2391720
+肥如	fei ru	2391350
+冯如	feng ru	2390980
+傅干	fu gan	2390610
+扶柳	fu liu	2390240
+傅阳	fu yang	2389870
+傅振嵩	fu zhen song	2389500
+干特	gan te	2389130
+高棅	gao bing	2388760
+高垲	gao kai	2388390
+耿飚	geng biao	2388020
+龚浩	gong hao	2387650
+龚贤	gong xian	2387280
+顾海	gu hai	2386910
+谷利	gu li	2386540
+谷熟	gu shu	2386170
+顾湘	gu xiang	2385800
+眭固	gui gu	2385430
+郭纯	guo chun	2385060
+韩昌	han chang	2384690
+韩猛	han meng	2384320
+韩融	han rong	2383950
+韩暹	han xian	2383580
+弘辉	hong hui	2383210
+胡赤儿	hu chi er	2382840
+胡泳	hu yong	2382470
+黄瀚	huang han	2382100
+黄彰	huang zhang	2381730
+浑弥	hun mi	2381360
+嵇璜	ji huang	2380990
+吉穆	ji mu	2380620
+贾华	jia hua	2380250
+建衡	jian heng	2379880
+姜桂	jiang gui	2379510
+焦触	jiao chu	2379140
+金成龙	jin cheng long	2378770
+金镛	jin yong	2378400
+金准	jin zhun	2378030
+九寺	jiu si	2377660
+浚仪	jun yi	2377290
+康乃心	kang nai xin	2376920
+孔昱	kong yu	2376550
+揆一	kui yi	2376180
+雷薄	lei bo	2375810
+李璧	li bi	2375440
+利城	li cheng	2375070
+李聃	li dan	2374700
+李辅	li fu	2374330
+李绂	li fu	2373960
+李嗣	li si	2373590
+李洵	li xun	2373220
+李晏	li yan	2372850
+李瑛	li ying	2372480
+李柷	li zhu	2372110
+廉县	lian xian	2371740
+良成	liang cheng	2371370
+廖淳	liao chun	2371000
+凌稚隆	ling zhi long	2370630
+柳楷	liu kai	2370260
+陆九州	lu jiu zhou	2369890
+陆英	lu ying	2369520
+陆纡	lu yu	2369150
+罗县	luo xian	2368780
+吕厚	lv hou	2368410
+吕震名	lv zhen ming	2368040
+毛扆	mao yi	2367670
+梅清	mei qing	2367300
+梅益	mei yi	2366930
+庙号太宗	miao hao tai zong	2366560
+闵贡	min gong	2366190
+明代宗朱祁钰	ming dai zong zhu qi yu	2365820
+南面官	nan mian guan	2365450
+平郭	ping guo	2365080
+乞氏	qi shi	2364710
+钱林	qian lin	2364340
+桥蕤	qiao rui	2363970
+秦汴	qin bian	2363600
+清高宗弘历	qing gao zong hong li	2363230
+全尚	quan shang	2362860
+沈度	shen du	2362490
+沈金鳌	shen jin ao	2362120
+沈潜	shen qian	2361750
+沈襄	shen xiang	2361380
+宋仁宗赵祯	song ren zong zhao zhen	2361010
+宋英宗赵曙	song ying zong zhao shu	2360640
+苏顒	su yong	2360270
+孙玥	sun yue	2359900
+唐文宗李昂	tang wen zong li ang	2359530
+田廷	tian ting	2359160
+铁之战	tie zhi zhan	2358790
+铜鞮	tong di	2358420
+王凤梧	wang feng wu	2358050
+汪国	wang guo	2357680
+王理	wang li	2357310
+王易	wang yi	2356940
+王屿	wang yu	2356570
+温睿临	wen rui lin	2356200
+吴旦	wu dan	2355830
+吴激	wu ji	2355460
+吴景帝孙休	wu jing di sun xiu	2355090
+吴钧	wu jun	2354720
+乌斯道	wu si dao	2354350
+吴修	wu xiu	2353980
+舞阴	wu yin	2353610
+西曹掾	xi cao yuan	2353240
+血翼	xue yi	2352870
+荀恺	xun kai	2352500
+郾县	yan xian	2352130
+严衍	yan yan	2351760
+也速迭尔	ye su die er	2351390
+叶永	ye yong	2351020
+宜禄	yi lu	2350650
+怡嫔	yi pin	2350280
+右校	you xiao	2349910
+余暨	yu ji	2349540
+俞山	yu shan	2349170
+元溥	yuan pu	2348800
+渊泉	yuan quan	2348430
+元太宗窝阔台	yuan tai zong wo kuo tai	2348060
+张丑	zhang chou	2347690
+张定	zhang ding	2347320
+张度	zhang du	2346950
+张符	zhang fu	2346580
+章甫	zhang fu	2346210
+张恭	zhang gong	2345840
+张坚	zhang jian	2345470
+张津	zhang jin	2345100
+章陵	zhang ling	2344730
+张纶	zhang lun	2344360
+张韬	zhang tao	2343990
+张统	zhang tong	2343620
+章溢	zhang yi	2343250
+赵璧	zhao bi	2342880
+赵廞	zhao qian	2342510
+赵韪	zhao wei	2342140
+赵宜真	zhao yi zhen	2341770
+郑袤	zheng mao	2341400
+智观	zhi guan	2341030
+种辑	zhong ji	2340660
+周厉王姬胡	zhou li wang ji hu	2340290
+周襄王姬郑	zhou xiang wang ji zheng	2339920
+朱棣文	zhu di wen	2339550
+朱彭	zhu peng	2339180
+朱裳	zhu shang	2338810
+王朴	wang pu	2338440
+春秋之世	chun qiu zhi shi	2338070
+超光	chao guang	2337700
+陈顼	chen xu	2337330
+大华兴	da hua xing	2336960
+高恒	gao heng	2336590
+姬静	ji jing	2336220
+李升	li sheng	2335850
+年号洪武	nian hao hong wu	2335480
+嬴则	ying ze	2335110
+元钊	yuan zhao	2334740
+中壬	zhong ren	2334370
+公孙轩辕	gong sun xuan yuan	2334000
+光宝	guang bao	2333630
+韩襄王	han xiang wang	2333260
+后废帝	hou fei di	2332890
+皇泰	huang tai	2332520
+姬将	ji jiang	2332150
+姬秋	ji qiu	2331780
+姬奭	ji shi	2331410
+姬武	ji wu	2331040
+景平	jing ping	2330670
+隋越王	sui yue wang	2330300
+田悼子	tian dao zi	2329930
+铁木耳	tie mu er	2329560
+顒琰	yong yan	2329190
+余昧	yu mei	2328820
+周安王	zhou an wang	2328450
+周烈王	zhou lie wang	2328080
+伯海	bo hai	2327710
+伯喈	bo jie	2327340
+伯瑜	bo yu	2326970
+公业	gong ye	2326600
+季珪	ji gui	2326230
+季平	ji ping	2325860
+君郎	jun lang	2325490
+孔璋	kong zhang	2325120
+梁道	liang dao	2324750
+伟度	wei du	2324380
+元逊	yuan xun	2324010
+正礼	zheng li	2323640
+仲德	zhong de	2323270
+仲翔	zhong xiang	2322900
+子叔	zi shu	2322530
+子台	zi tai	2322160
+子扬	zi yang	2321790
+子翼	zi yi	2321420
+窦毅	dou yi	2321050
+高绰	gao chuo	2320680
+高琳	gao lin	2320310
+高睿	gao rui	2319940
+高岳	gao yue	2319570
+高照容	gao zhao rong	2319200
+李昶	li chang	2318830
+李植	li zhi	2318460
+刘昉	liu fang	2318090
+王盟	wang meng	2317720
+魏玄	wei xuan	2317350
+宣武帝元恪	xuan wu di yuan ke	2316980
+杨纂	yang zuan	2316610
+姚察	yao cha	2316240
+于皇后	yu huang hou	2315870
+于翼	yu yi	2315500
+元昌	yuan chang	2315130
+结缨而死	jie ying er si	2314760
+五禽之戏	wu qin zhi xi	2314390
+在所自处	zai suo zi chu	2314020
+丈夫为志	zhang fu wei zhi	2313650
+宝鋆	bao yun	2313280
+陛辞	bi ci	2312910
+达尔扎	da er zha	2312540
+邓廷桢	deng ting zhen	2312170
+端慧	duan hui	2311800
+观音保	guan yin bao	2311430
+广甲	guang jia	2311060
+和通泊	he tong bo	2310690
+黄文英	huang wen ying	2310320
+济度	ji du	2309950
+嘉顺皇后	jia shun huang hou	2309580
+蒋州	jiang zhou	2309210
+康国器	kang guo qi	2308840
+李容发	li rong fa	2308470
+李如桢	li ru zhen	2308100
+良卿	liang qing	2307730
+隆文	long wen	2307360
+佟国维	tong guo wei	2306990
+吴文镕	wu wen rong	2306620
+武毅军	wu yi jun	2306250
+孝和睿	xiao he rui	2305880
+毅军	yi jun	2305510
+尹德	yin de	2305140
+永琏	yong lian	2304770
+永璐	yong lu	2304400
+赤鷩	chi bi	2304030
+鲜虞	xian yu	2303660
+氅衣	chang yi	2303290
+大带	da dai	2302920
+巾帻	jin ze	2302550
+如梦霓裳	ru meng ni chang	2302180
+腰绳	yao sheng	2301810
+褶裙	zhe qun	2301440
+爱新	ai xin	2301070
+方额	fang e	2300700
+噶哈	ga ha	2300330
+刚安	gang an	2299960
+更甘	geng gan	2299590
+果比	guo bi	2299220
+呼卢	hu lu	2298850
+贾扎拉	jia zha la	2298480
+蒋佳	jiang jia	2298110
+苏赫	su he	2297740
+阿鲁威	a lu wei	2297370
+安众	an zhong	2297000
+八赤蛮	ba chi man	2296630
+白寿	bai shou	2296260
+枹罕	bao han	2295890
+兵曹掾	bing cao yuan	2295520
+邴原	bing yuan	2295150
+布山	bu shan	2294780
+常伦	chang lun	2294410
+陈基	chen ji	2294040
+陈建翔	chen jian xiang	2293670
+陈箓	chen lu	2293300
+陈模	chen mo	2292930
+陈束	chen shu	2292560
+陈体芳	chen ti fang	2292190
+成昌	cheng chang	2291820
+程川	cheng chuan	2291450
+成乐	cheng le	2291080
+成廉	cheng lian	2290710
+楚武王熊通	chu wu wang xiong tong	2290340
+崔禹	cui yu	2289970
+大晟府	da sheng fu	2289600
+当徐	dang xu	2289230
+邓敦	deng dun	2288860
+邓岳	deng yue	2288490
+丁敬	ding jing	2288120
+丁申	ding shen	2287750
+丁晏	ding yan	2287380
+东昏侯萧宝卷	dong hun hou xiao bao juan	2287010
+堵阳	du yang	2286640
+段珪	duan gui	2286270
+发羌	fa qiang	2285900
+方技传	fang ji chuan	2285530
+方渐	fang jian	2285160
+方捷	fang jie	2284790
+方钧	fang jun	2284420
+丰坊	feng fang	2284050
+封阳	feng yang	2283680
+副监	fu jian	2283310
+傅潜	fu qian	2282940
+傅巽	fu xun	2282570
+浮阳	fu yang	2282200
+夫夷	fu yi	2281830
+高帝萧道成	gao di xiao dao cheng	2281460
+高淮	gao huai	2281090
+高咏	gao yong	2280720
+弓高	gong gao	2280350
+谷昌	gu chang	2279980
+顾璘	gu lin	2279610
+官告院	guan gao yuan	2279240
+观津	guan jin	2278870
+关彝	guan yi	2278500
+桂轮	gui lun	2278130
+郭传林	guo chuan lin	2277760
+郭贵人	guo gui ren	2277390
+郭庆藩	guo qing fan	2277020
+汉和帝刘肇	han he di liu zhao	2276650
+汉平帝刘衎	han ping di liu kan	2276280
+韩琪	han qi	2275910
+韩琼	han qiong	2275540
+韩巍	han wei	2275170
+韩拙	han zhuo	2274800
+何曼	he man	2274430
+何顒	he yong	2274060
+胡敬	hu jing	2273690
+胡梅	hu mei	2273320
+狐奴	hu nu	2272950
+胡希	hu xi	2272580
+胡震	hu zhen	2272210
+黄帝臣	huang di chen	2271840
+黄桂秋	huang gui qiu	2271470
+吉太	ji tai	2271100
+济阴郡	ji yin jun	2270730
+稼生	jia sheng	2270360
+湔氐道	jian di dao	2269990
+姜叙	jiang xu	2269620
+焦润	jiao run	2269250
+金黼	jin fu	2268880
+金维	jin wei	2268510
+駃騠	jue ti	2268140
+髡残	kun can	2267770
+赖恭	lai gong	2267400
+蓝瑛	lan ying	2267030
+冷枚	leng mei	2266660
+立德乐	li de le	2266290
+李封	li feng	2265920
+李伏	li fu	2265550
+李孚	li fu	2265180
+李丽珊	li li shan	2264810
+李濂	li lian	2264440
+李汶	li wen	2264070
+李意	li yi	2263700
+李昱	li yu	2263330
+李知先	li zhi xian	2262960
+梁簌铭	liang su ming	2262590
+梁县	liang xian	2262220
+辽兴宗耶律宗真	liao xing zong ye lv zong zhen	2261850
+列卿	lie qing	2261480
+林穗	lin sui	2261110
+令士	ling shi	2260740
+刘如孙	liu ru sun	2260370
+刘寔	liu shi	2260000
+刘仕才	liu shi cai	2259630
+娄健	lou jian	2259260
+吕霸	lv ba	2258890
+律高	lv gao	2258520
+马莳	ma shi	2258150
+忙牙长	mang ya chang	2257780
+梅雨田	mei yu tian	2257410
+孟湄	meng mei	2257040
+黾池	min chi	2256670
+明神宗朱翊钧	ming shen zong zhu yi jun	2256300
+明思宗朱由检	ming si zong zhu you jian	2255930
+明天启六年	ming tian qi liu nian	2255560
+明孝宗朱祐樘	ming xiao zong zhu you tang	2255190
+明中	ming zhong	2254820
+末帝完颜承麟	mo di wan yan cheng lin	2254450
+穆庄	mu zhuang	2254080
+农商部	nong shang bu	2253710
+平舒	ping shu	2253340
+平县	ping xian	2252970
+齐威王田因齐	qi wei wang tian yin qi	2252600
+牵弘	qian hong	2252230
+汧县	qian xian	2251860
+秦孝公嬴渠梁	qin xiao gong ying qu liang	2251490
+善阐	shan chan	2251120
+沈鲤	shen li	2250750
+沈钦韩	shen qin han	2250380
+沈西苓	shen xi ling	2250010
+沈真	shen zhen	2249640
+圣库	sheng ku	2249270
+守相	shou xiang	2248900
+顺仪	shun yi	2248530
+司典	si dian	2248160
+苏章	su zhang	2247790
+睢陵	sui ling	2247420
+孙髯	sun ran	2247050
+孙延	sun yan	2246680
+太宗完颜晟	tai zong wan yan sheng	2246310
+太祖朱温	tai zu zhu wen	2245940
+郯县	tan xian	2245570
+唐才常	tang cai chang	2245200
+唐敬宗李湛	tang jing zong li zhan	2244830
+洮阳	tao yang	2244460
+田雯	tian wen	2244090
+通琇	tong xiu	2243720
+宛陵	wan ling	2243350
+汪厚	wang hou	2242980
+王佳一	wang jia yi	2242610
+王竣	wang jun	2242240
+王谋	wang mou	2241870
+王三锡	wang san xi	2241500
+王咸	wang xian	2241130
+魏礼	wei li	2240760
+魏衍	wei yan	2240390
+吴长	wu chang	2240020
+吴令	wu ling	2239650
+吴襄	wu xiang	2239280
+武亿	wu yi	2238910
+武昭王李暠	wu zhao wang li gao	2238540
+析县	xi xian	2238170
+瑕丘	xia qiu	2237800
+下曲阳	xia qu yang	2237430
+险渎	xian du	2237060
+显美	xian mei	2236690
+襄贲	xiang ben	2236320
+象龙	xiang long	2235950
+许惠	xu hui	2235580
+许均	xu jun	2235210
+胥浦	xu pu	2234840
+徐烟	xu yan	2234470
+薛县	xue xian	2234100
+亚卿	ya qing	2233730
+厌次	yan ci	2233360
+杨本	yang ben	2232990
+杨丑	yang chou	2232620
+杨琦	yang qi	2232250
+杨霞清	yang xia qing	2231880
+易茗	yi ming	2231510
+仪同	yi tong	2231140
+阴安	yin an	2230770
+隐帝刘承祐	yin di liu cheng you	2230400
+尹赏	yin shang	2230030
+尹珍	yin zhen	2229660
+豫妃	yu fei	2229290
+御事	yu shi	2228920
+育阳	yu yang	2228550
+余治	yu zhi	2228180
+袁芳瑛	yuan fang ying	2227810
+掾史	yuan shi	2227440
+袁树	yuan shu	2227070
+元宪宗蒙哥	yuan xian zong meng ge	2226700
+韵可	yun ke	2226330
+在位十七年	zai wei shi qi nian	2225960
+臧旻	zang min	2225590
+翟灏	zhai hao	2225220
+张弼	zhang bi	2224850
+张缉	zhang ji	2224480
+张鉴	zhang jian	2224110
+张节	zhang jie	2223740
+张锦芯	zhang jin xin	2223370
+张曼菱	zhang man ling	2223000
+张綖	zhang xian	2222630
+张昀	zhang yun	2222260
+张枝	zhang zhi	2221890
+张著	zhang zhu	2221520
+张宗法	zhang zong fa	2221150
+赵殿成	zhao dian cheng	2220780
+赵藩	zhao fan	2220410
+珍嫔	zhen pin	2220040
+轵县	zhi xian	2219670
+周悫	zhou que	2219300
+周寿昌	zhou shou chang	2218930
+朱恒璧	zhu heng bi	2218560
+朱筠	zhu jun	2218190
+朱坤	zhu kun	2217820
+朱陵	zhu ling	2217450
+褚师	zhu shi	2217080
+宗宝	zong bao	2216710
+宗稷辰	zong ji chen	2216340
+宗室传	zong shi chuan	2215970
+祖厉	zu li	2215600
+左丰	zuo feng	2215230
+永宁元年	yong ning yuan nian	2214860
+爱新觉罗福临	ai xin jue luo fu lin	2214490
+爱新觉罗弘历	ai xin jue luo hong li	2214120
+苻登	fu deng	2213750
+苻丕	fu pi	2213380
+姬喜	ji xi	2213010
+刘晟	liu sheng	2212640
+吕绍	lv shao	2212270
+拓跋郁律	tuo ba yu lv	2211900
+张骏	zhang jun	2211530
+张实	zhang shi	2211160
+赵淳	zhao chun	2210790
+赵昀	zhao yun	2210420
+杨循吉	yang xun ji	2210050
+蔡仲	cai zhong	2209680
+曹成公	cao cheng gong	2209310
+曹靖公	cao jing gong	2208940
+曹隐公	cao yin gong	2208570
+曹昭公	cao zhao gong	2208200
+弘昌	hong chang	2207830
+皇始	huang shi	2207460
+姬仇	ji chou	2207090
+姬光	ji guang	2206720
+姬兰	ji lan	2206350
+姬申	ji shen	2205980
+姬宋	ji song	2205610
+姬同	ji tong	2205240
+姬已	ji yi	2204870
+间见	jian jian	2204500
+晋静公	jin jing gong	2204130
+晋小子	jin xiao zi	2203760
+鲁幽公	lu you gong	2203390
+末主	mo zhu	2203020
+秦桓公	qin huan gong	2202650
+清穆宗	qing mu zong	2202280
+清文宗	qing wen zong	2201910
+始光	shi guang	2201540
+收国	shou guo	2201170
+宋成公	song cheng gong	2200800
+卫成侯	wei cheng hou	2200430
+威帝	wei di	2200060
+应历	ying li	2199690
+雍已	yong yi	2199320
+赵敬侯	zhao jing hou	2198950
+昭文帝	zhao wen di	2198580
+周悼王	zhou dao wang	2198210
+周考王	zhou kao wang	2197840
+周慎靓王	zhou shen jing wang	2197470
+兹甫	zi fu	2197100
+伯圭	bo gui	2196730
+伯济	bo ji	2196360
+伯舆	bo yu	2195990
+公礼	gong li	2195620
+公孝	gong xiao	2195250
+公琰	gong yan	2194880
+季行	ji xing	2194510
+建公	jian gong	2194140
+景兴	jing xing	2193770
+亢宗	kang zong	2193400
+孔才	kong cai	2193030
+令明	ling ming	2192660
+曼才	man cai	2192290
+孟卓	meng zhuo	2191920
+叔弼	shu bi	2191550
+叔明	shu ming	2191180
+叔嗣	shu si	2190810
+土宗	tu zong	2190440
+文休	wen xiu	2190070
+休先	xiu xian	2189700
+休徵	xiu zheng	2189330
+彦龙	yan long	2188960
+义真	yi zhen	2188590
+幼节	you jie	2188220
+元嗣	yuan si	2187850
+稚叔	zhi shu	2187480
+仲权	zhong quan	2187110
+仲思	zhong si	2186740
+仲业	zhong ye	2186370
+子度	zi du	2186000
+子干	zi gan	2185630
+子廉	zi lian	2185260
+子弃	zi qi	2184890
+常善	chang shan	2184520
+崔仲方	cui zhong fang	2184150
+敦教化	dun jiao hua	2183780
+尔朱菩提	er zhu pu ti	2183410
+冯润	feng run	2183040
+高乾	gao qian	2182670
+高俨	gao yan	2182300
+广宁王	guang ning wang	2181930
+韩雄	han xiong	2181560
+蒋升	jiang sheng	2181190
+李穆	li mu	2180820
+刘逖	liu ti	2180450
+娄内干	lou nei gan	2180080
+娄睿	lou rui	2179710
+明德皇后	ming de huang hou	2179340
+司马消难	si ma xiao nan	2178970
+王罴	wang pi	2178600
+辛术	xin shu	2178230
+许善心	xu shan xin	2177860
+颜之仪	yan zhi yi	2177490
+延宗	yan zong	2177120
+姚僧垣	yao seng yuan	2176750
+虞庆则	yu qing ze	2176380
+宇文神举	yu wen shen ju	2176010
+元弼	yuan bi	2175640
+赵肃	zhao su	2175270
+邓艾口吃	deng ai kou chi	2174900
+记忆超人	ji yi chao ren	2174530
+李斯小篆	li si xiao zhuan	2174160
+阿灵阿	a ling a	2173790
+阿思哈	a si ha	2173420
+阿台	a tai	2173050
+巴海	ba hai	2172680
+蔡元隆	cai yuan long	2172310
+策楞	ce leng	2171940
+策凌敦多布	ce ling dun duo bu	2171570
+策妄多尔济	ce wang duo er ji	2171200
+董诰	dong gao	2170830
+额尔登额	e er deng e	2170460
+鄂辉	e hui	2170090
+鄂宁	e ning	2169720
+鄂齐尔图汗	e qi er tu han	2169350
+范汝增	fan ru zeng	2168980
+福润	fu run	2168610
+高连升	gao lian sheng	2168240
+格尔芬	ge er fen	2167870
+广乙	guang yi	2167500
+郭昌	guo chang	2167130
+胡中和	hu zhong he	2166760
+黄廷桂	huang ting gui	2166390
+靳辅	jin fu	2166020
+揆叙	kui xu	2165650
+来远	lai yuan	2165280
+林绍璋	lin shao zhang	2164910
+刘傲	liu ao	2164540
+刘蓉	liu rong	2164170
+刘韵珂	liu yun ke	2163800
+满达海	man da hai	2163430
+绵恺	mian kai	2163060
+那彦成	na yan cheng	2162690
+潘宗颜	pan zong yan	2162320
+尚善	shang shan	2161950
+索诺木	suo nuo mu	2161580
+田五	tian wu	2161210
+韦俊	wei jun	2160840
+吴长庆	wu chang qing	2160470
+萧启江	xiao qi jiang	2160100
+孝庄文	xiao zhuang wen	2159730
+薛焕	xue huan	2159360
+永琮	yong cong	2158990
+永璟	yong jing	2158620
+永瑢	yong rong	2158250
+永璇	yong xuan	2157880
+永璋	yong zhang	2157510
+岳乐	yue le	2157140
+扎萨克图	zha sa ke tu	2156770
+张运兰	zhang yun lan	2156400
+朱兴隆	zhu xing long	2156030
+徐君宝	xu jun bao	2155660
+大蒐	da sou	2155290
+斗牛服	dou niu fu	2154920
+幅巾	fu jin	2154550
+昏礼	hun li	2154180
+明华堂	ming hua tang	2153810
+上襦	shang ru	2153440
+揖礼	yi li	2153070
+中裙	zhong qun	2152700
+阿尔萨兰	a er sa lan	2152330
+巴代	ba dai	2151960
+达得	da de	2151590
+达礼	da li	2151220
+额鲁	e lu	2150850
+姑爸爸	gu ba ba	2150480
+郭布罗	guo bu luo	2150110
+胡班	hu ban	2149740
+胡兰	hu lan	2149370
+晃阿	huang a	2149000
+孔果洛	kong guo luo	2148630
+坤都	kun dou	2148260
+迈图	mai tu	2147890
+那拉	na la	2147520
+讷勒	ne le	2147150
+色勒	se le	2146780
+松克	song ke	2146410
+苏雅	su ya	2146040
+图萨	tu sa	2145670
+吴孙	wu sun	2145300
+阿会喃	a hui nan	2144930
+安传	an chuan	2144560
+安故	an gu	2144190
+安熙	an xi	2143820
+白粲	bai can	2143450
+北带	bei dai	2143080
+卑衍	bei yan	2142710
+表衣	biao yi	2142340
+僰道	bo dao	2141970
+蔡泳	cai yong	2141600
+曹尔堪	cao er kan	2141230
+曹文叔	cao wen shu	2140860
+曾灿	ceng can	2140490
+曾鼎	ceng ding	2140120
+曾玲	ceng ling	2139750
+查为仁	cha wei ren	2139380
+常雕	chang diao	2139010
+陈耽	chen dan	2138640
+陈鄂	chen e	2138270
+陈嘉谟	chen jia mo	2137900
+陈谏	chen jian	2137530
+陈栎	chen li	2137160
+陈麟	chen lin	2136790
+陈启天	chen qi tian	2136420
+陈汝言	chen ru yan	2136050
+陈鳣	chen shan	2135680
+陈文帝陈蒨	chen wen di chen qian	2135310
+陈奕禧	chen yi xi	2134940
+陈俞	chen yu	2134570
+成倅	cheng cui	2134200
+成妃	cheng fei	2133830
+程胜	cheng sheng	2133460
+程义	cheng yi	2133090
+程银	cheng yin	2132720
+赤电	chi dian	2132350
+触得	chu de	2131980
+爨习	cuan xi	2131610
+崔谅	cui liang	2131240
+达曾	da ceng	2130870
+大末	da mo	2130500
+大农令	da nong ling	2130130
+大欣	da xin	2129760
+邓实	deng shi	2129390
+邓铜	deng tong	2129020
+典官	dian guan	2128650
+丁管	ding guan	2128280
+丁瓒	ding zan	2127910
+董炳	dong bing	2127540
+东昏	dong hun	2127170
+东平国	dong ping guo	2126800
+董荼那	dong tu na	2126430
+钭江明	dou jiang ming	2126060
+杜本	du ben	2125690
+杜猛	du meng	2125320
+杜睿	du rui	2124950
+杜远	du yuan	2124580
+段克己	duan ke ji	2124210
+段芝贵	duan zhi gui	2123840
+惇妃	dun fei	2123470
+鄂焕	e huan	2123100
+范成	fan cheng	2122730
+方天丰	fang tian feng	2122360
+方元	fang yuan	2121990
+费国	fei guo	2121620
+费宏	fei hong	2121250
+冯大刚	feng da gang	2120880
+冯方女	feng fang nv	2120510
+冯简	feng jian	2120140
+冯庸	feng yong	2119770
+父城	fu cheng	2119400
+傅国	fu guo	2119030
+符节台	fu jie tai	2118660
+扶黎	fu li	2118290
+阜陵	fu ling	2117920
+复显	fu xian	2117550
+高汀	gao ting	2117180
+高玮	gao wei	2116810
+高祖石敬瑭	gao zu shi jing tang	2116440
+根本博	gen ben bo	2116070
+龚起	gong qi	2115700
+姑幕	gu mu	2115330
+辜限	gu xian	2114960
+顾知	gu zhi	2114590
+官廉	guan lian	2114220
+广牧	guang mu	2113850
+广年	guang nian	2113480
+广戚	guang qi	2113110
+贵山城	gui shan cheng	2112740
+国将	guo jiang	2112370
+郭胜	guo sheng	2112000
+郭図	guo tu	2111630
+郭绚	guo xuan	2111260
+韩福	han fu	2110890
+汉殇帝刘隆	han shang di liu long	2110520
+汉顺帝刘保	han shun di liu bao	2110150
+汉中离	han zhong li	2109780
+含资	han zi	2109410
+郝敬	hao jing	2109040
+何栋	he dong	2108670
+何琏	he lian	2108300
+何亮亮	he liang liang	2107930
+何迁	he qian	2107560
+何鑫	he xin	2107190
+赫奕	he yi	2106820
+何仪	he yi	2106450
+何云鹤	he yun he	2106080
+何宗	he zong	2105710
+洪声	hong sheng	2105340
+候城	hou cheng	2104970
+侯钟	hou zhong	2104600
+胡奋	hu fen	2104230
+呼揭	hu jie	2103860
+胡经	hu jing	2103490
+胡浚	hu jun	2103120
+胡尚英	hu shang ying	2102750
+湖熟	hu shu	2102380
+胡渭	hu wei	2102010
+胡一桂	hu yi gui	2101640
+胡忠	hu zhong	2101270
+华幼武	hua you wu	2100900
+淮陵	huai ling	2100530
+怀县	huai xian	2100160
+宦懋庸	huan mao yong	2099790
+黄爱	huang ai	2099420
+黄诚	huang cheng	2099050
+皇甫闿	huang fu kai	2098680
+黄节	huang jie	2098310
+黄奎	huang kui	2097940
+黄吕	huang lv	2097570
+黄卿	huang qing	2097200
+黄恕	huang shu	2096830
+黄尹	huang yin	2096460
+霍韬	huo tao	2096090
+吉奥夫	ji ao fu	2095720
+季本	ji ben	2095350
+继昌	ji chang	2094980
+嵇含	ji han	2094610
+吉黄	ji huang	2094240
+贾正	jia zheng	2093870
+监临	jian lin	2093500
+江柏	jiang bai	2093130
+蒋博	jiang bo	2092760
+蒋贵	jiang gui	2092390
+江桂	jiang gui	2092020
+蒋理	jiang li	2091650
+蒋显	jiang xian	2091280
+绛邑	jiang yi	2090910
+晋哀帝司马丕	jin ai di si ma pi	2090540
+晋废帝司马奕	jin fei di si ma yi	2090170
+晋穆帝司马聃	jin mu di si ma dan	2089800
+金铨	jin quan	2089430
+晋献公姬诡诸	jin xian gong ji gui zhu	2089060
+晋襄公姬欢	jin xiang gong ji huan	2088690
+晋阳侯	jin yang hou	2088320
+晶品	jing pin	2087950
+井勿幕	jing wu mu	2087580
+京县	jing xian	2087210
+沮鹄	ju hu	2086840
+居廉	ju lian	2086470
+可矜	ke jin	2086100
+科内霍	ke nei huo	2085730
+柯平	ke ping	2085360
+孔亻由	kong dan you	2084990
+馈人	kui ren	2084620
+赖先	lai xian	2084250
+李谷	li gu	2083880
+离狐	li hu	2083510
+李玑	li ji	2083140
+李莫儿	li mo er	2082770
+李时行	li shi xing	2082400
+利县	li xian	2082030
+李心怡	li xin yi	2081660
+李宗植	li zong zhi	2081290
+连道	lian dao	2080920
+辽队	liao dui	2080550
+列人	lie ren	2080180
+林福祥	lin fu xiang	2079810
+临泾	lin jing	2079440
+林景仁	lin jing ren	2079070
+临羌	lin qiang	2078700
+临沅	lin yuan	2078330
+柳贯	liu guan	2077960
+刘朴	liu pu	2077590
+刘羲仲	liu xi zhong	2077220
+刘原	liu yuan	2076850
+刘瞻	liu zhan	2076480
+龙勒	long le	2076110
+镂方	lou fang	2075740
+娄谅	lou liang	2075370
+娄县	lou xian	2075000
+騄耳	lu er	2074630
+陆圻	lu qi	2074260
+陆锡	lu xi	2073890
+陆友	lu you	2073520
+罗建文	luo jian wen	2073150
+吕旷	lv kuang	2072780
+吕则	lv ze	2072410
+吕旃蒙	lv zhan meng	2072040
+马励武	ma li wu	2071670
+马羌	ma qiang	2071300
+马中锡	ma zhong xi	2070930
+懋嫔	mao pin	2070560
+梅海	mei hai	2070190
+梅哲	mei zhe	2069820
+蒙古和朝鲜	meng gu he chao xian	2069450
+迷当	mi dang	2069080
+闵帝李从厚	min di li cong hou	2068710
+明惠帝朱允炆	ming hui di zhu yun wen	2068340
+明穆宗朱载垕	ming mu zong zhu zai hou	2067970
+明万历二十年	ming wan li er shi nian	2067600
+莫藏	mo cang	2067230
+牟县	mou xian	2066860
+内朝官	nei chao guan	2066490
+涅阳	nie yang	2066120
+潘昂霄	pan ang xiao	2065750
+彭浩祥	peng hao xiang	2065380
+彭其	peng qi	2065010
+彭任	peng ren	2064640
+彭士量	peng shi liang	2064270
+彭士望	peng shi wang	2063900
+普净	pu jing	2063530
+乞鞫	qi ju	2063160
+钱封	qian feng	2062790
+钱时	qian shi	2062420
+钱树	qian shu	2062050
+钱同爱	qian tong ai	2061680
+乔瑁	qiao mao	2061310
+钦察首领	qin cha shou ling	2060940
+钦那瓦	qin na wa	2060570
+秦子婴	qin zi ying	2060200
+庆贵妃	qing gui fei	2059830
+情实	qing shi	2059460
+卿事寮	qing shi liao	2059090
+清世祖福临	qing shi zu fu lin	2058720
+曲城	qu cheng	2058350
+全纪	quan ji	2057980
+任夔	ren kui	2057610
+任颐	ren yi	2057240
+三孤	san gu	2056870
+桑悦	sang yue	2056500
+沙陵	sha ling	2056130
+删丹	shan dan	2055760
+剡县	shan xian	2055390
+尚宝司	shang bao si	2055020
+商言志	shang yan zhi	2054650
+舌人	she ren	2054280
+沈珩	shen heng	2053910
+沈惠	shen hui	2053540
+审计院	shen ji yuan	2053170
+沈谧	shen mi	2052800
+沈铨	shen quan	2052430
+申徒	shen tu	2052060
+沈璇	shen xuan	2051690
+沈炎	shen yan	2051320
+沈应文	shen ying wen	2050950
+沈源	shen yuan	2050580
+盛如梓	sheng ru zi	2050210
+史弼	shi bi	2049840
+施存统	shi cun tong	2049470
+史东山	shi dong shan	2049100
+史杠	shi gang	2048730
+史念祖	shi nian zu	2048360
+史相	shi xiang	2047990
+实业部	shi ye bu	2047620
+石作衡	shi zuo heng	2047250
+司工	si gong	2046880
+斯学	si xue	2046510
+宋端宗赵昰	song duan zong zhao shi	2046140
+宋光宗赵惇	song guang zong zhao dun	2045770
+宋简	song jian	2045400
+宋珏	song jue	2045030
+宋宁宗赵扩	song ning zong zhao kuo	2044660
+宋钦宗赵桓	song qin zong zhao huan	2044290
+宋照	song zhao	2043920
+苏叔阳	su shu yang	2043550
+孙绍武	sun shao wu	2043180
+孙一奎	sun yi kui	2042810
+台县	tai xian	2042440
+太祖完颜旻	tai zu wan yan min	2042070
+汤尔和	tang er he	2041700
+唐开中	tang kai zhong	2041330
+汤玮	tang wei	2040960
+騊駼	tao tu	2040590
+同劳	tong lao	2040220
+童咏	tong yong	2039850
+秃发氏	tu fa shi	2039480
+托雷长子	tuo lei zhang zi	2039110
+汪琛	wang chen	2038740
+王大用	wang da yong	2038370
+王岱	wang dai	2038000
+王馥	wang fu	2037630
+王淦	wang gan	2037260
+王好古	wang hao gu	2036890
+王洪绪	wang hong xu	2036520
+王徽	wang hui	2036150
+王翚	wang hui	2035780
+王寂	wang ji	2035410
+王介之	wang jie zhi	2035040
+王纶	wang lun	2034670
+汪然	wang ran	2034300
+王嗣奭	wang si shi	2033930
+王文诰	wang wen gao	2033560
+王晔	wang ye	2033190
+王钺	wang yue	2032820
+汪周	wang zhou	2032450
+王宗炎	wang zong yan	2032080
+玮哥	wei ge	2031710
+魏际瑞	wei ji rui	2031340
+魏浚	wei jun	2030970
+魏邈	wei miao	2030600
+危素	wei su	2030230
+文伯仁	wen bo ren	2029860
+文昌台	wen chang tai	2029490
+吴臣	wu chen	2029120
+武悼天王冉闵	wu dao tian wang ran min	2028750
+吴辅	wu fu	2028380
+吴复	wu fu	2028010
+五官掾	wu guan yuan	2027640
+吴霁	wu ji	2027270
+武曼	wu man	2026900
+吾丘衍	wu qiu yan	2026530
+吴师机	wu shi ji	2026160
+邬县	wu xian	2025790
+吴绡	wu xiao	2025420
+吴新宇	wu xin yu	2025050
+吴元泰	wu yuan tai	2024680
+下博	xia bo	2024310
+夏鼎	xia ding	2023940
+夏宏	xia hong	2023570
+下雉	xia zhi	2023200
+纤离	xian li	2022830
+项县	xiang xian	2022460
+萧大亨	xiao da heng	2022090
+孝侯	xiao hou	2021720
+萧诗	xiao shi	2021350
+孝武帝刘骏	xiao wu di liu jun	2020980
+萧云从	xiao yun cong	2020610
+谢淞洲	xie song zhou	2020240
+谢墉	xie yong	2019870
+谢榛	xie zhen	2019500
+熊迪	xiong di	2019130
+须昌	xu chang	2018760
+徐复祚	xu fu zuo	2018390
+徐釚	xu qiu	2018020
+徐枢	xu shu	2017650
+徐校	xu xiao	2017280
+许宗	xu zong	2016910
+严独鹤	yan du he	2016540
+闫跃龙	yan yue long	2016170
+阳安	yang an	2015800
+杨官磷	yang guan lin	2015430
+杨介	yang jie	2015060
+杨密	yang mi	2014690
+杨时乔	yang shi qiao	2014320
+杨瑀	yang yu	2013950
+杨至质	yang zhi zhi	2013580
+騕褭	yao niao	2013210
+姚宋	yao song	2012840
+叶梦草	ye meng cao	2012470
+叶堂	ye tang	2012100
+宜妃	yi fei	2011730
+议贵	yi gui	2011360
+奕绘	yi hui	2010990
+猗氏	yi shi	2010620
+因成	yin cheng	2010250
+尹大目	yin da mu	2009880
+尹楷	yin kai	2009510
+阴平道	yin ping dao	2009140
+阴县	yin xian	2008770
+殷仲春	yin zhong chun	2008400
+营陵	ying ling	2008030
+右师	you shi	2007660
+尤怡	you yi	2007290
+右尹	you yin	2006920
+余锦源	yu jin yuan	2006550
+雩娄	yu lou	2006180
+虞谦	yu qian	2005810
+于诠	yu quan	2005440
+余万言	yu wan yan	2005070
+源长	yuan chang	2004700
+元定宗	yuan ding zong	2004330
+冤句	yuan ju	2003960
+袁守定	yuan shou ding	2003590
+元顺帝妥懽帖睦尔	yuan shun di tuo guan tie mu er	2003220
+载振	zai zhen	2002850
+曾敏行	zeng min xing	2002480
+章灿	zhang can	2002110
+张当	zhang dang	2001740
+张淦	zhang gan	2001370
+张诰	zhang gao	2001000
+张珪	zhang gui	2000630
+张淮	zhang huai	2000260
+张峻	zhang jun	1999890
+张普	zhang pu	1999520
+张申	zhang shen	1999150
+张绅	zhang shen	1998780
+掌书	zhang shu	1998410
+张旸	zhang yang	1998040
+张业	zhang ye	1997670
+章钰	zhang yu	1997300
+张约	zhang yue	1996930
+张祝	zhang zhu	1996560
+赵曾	zhao ceng	1996190
+赵丑厮	zhao chou si	1995820
+赵戴文	zhao dai wen	1995450
+赵桓子	zhao huan zi	1995080
+赵炅	zhao jiong	1994710
+赵浚	zhao jun	1994340
+昭梿	zhao lian	1993970
+赵衢	zhao qu	1993600
+赵士祯	zhao shi zhen	1993230
+赵孝成王丹	zhao xiao cheng wang dan	1992860
+郑桓公姬友	zheng huan gong ji you	1992490
+郑晋	zheng jin	1992120
+征羌	zheng qiang	1991750
+种放	zhong fang	1991380
+中射	zhong she	1991010
+钟绅	zhong shen	1990640
+仲升	zhong sheng	1990270
+周动	zhou dong	1989900
+周矩	zhou ju	1989530
+周釐王	zhou li wang	1989160
+周明帝宇文毓	zhou ming di yu wen yu	1988790
+周木斋	zhou mu zhai	1988420
+周赧王姬延	zhou nan wang ji yan	1988050
+周煦	zhou xu	1987680
+周中孚	zhou zhong fu	1987310
+周洲	zhou zhou	1986940
+朱芳	zhu fang	1986570
+朱辅	zhu fu	1986200
+诸葛原	zhu ge yuan	1985830
+朱晃	zhu huang	1985460
+朱谨	zhu jin	1985090
+朱奇龄	zhu qi ling	1984720
+朱绍良	zhu shao liang	1984350
+朱洗	zhu xi	1983980
+朱学范	zhu xue fan	1983610
+朱云谦	zhu yun qian	1983240
+朱载育	zhu zai yu	1982870
+庄妃	zhuang fei	1982500
+紫骍	zi xing	1982130
+邹方锷	zou fang e	1981760
+邹智	zou zhi	1981390
+左舜生	zuo shun sheng	1981020
+左校	zuo xiao	1980650
+佐幸	zuo xing	1980280
+思旧赋	si jiu fu	1979910
+刘煦	liu xu	1979540
+非其罪也	fei qi zui ye	1979170
+小字阿瞒	xiao zi a man	1978800
+周武王克殷	zhou wu wang ke yin	1978430
+翻羽	fan yu	1978060
+追电	zhui dian	1977690
+紫鳞	zi lin	1977320
+爱新觉罗玄烨	ai xin jue luo xuan ye	1976950
+爱新觉罗胤禛	ai xin jue luo yin zhen	1976580
+爱新觉罗颙琰	ai xin jue luo yong yan	1976210
+段业	duan ye	1975840
+苻生	fu sheng	1975470
+高从诲	gao cong hui	1975100
+姬宫湦	ji gong sheng	1974730
+姬骄	ji jiao	1974360
+姬去疾	ji qu ji	1973990
+姬叔	ji shu	1973620
+姬嵬	ji wei	1973250
+姬瑕	ji xia	1972880
+李漼	li cui	1972510
+李亶	li dan	1972140
+李恂	li xun	1971770
+刘淮	liu huai	1971400
+年号泰昌	nian hao tai chang	1971030
+年号天启	nian hao tian qi	1970660
+年号万历	nian hao wan li	1970290
+钱元瓘	qian yuan guan	1969920
+石祗	shi zhi	1969550
+秃发傉檀	tu fa nu tan	1969180
+拓跋翳槐	tuo ba yi huai	1968810
+萧纪	xiao ji	1968440
+杨渥	yang wo	1968070
+嬴楚	ying chu	1967700
+宇文赟	yu wen yun	1967330
+张重华	zhang chong hua	1966960
+宝义	bao yi	1966590
+陈厉公	chen li gong	1966220
+楚简王	chu jian wang	1965850
+楚声王	chu sheng wang	1965480
+更元	geng yuan	1965110
+光初	guang chu	1964740
+光始	guang shi	1964370
+海阳王	hai yang wang	1964000
+韩景侯	han jing hou	1963630
+皇建	huang jian	1963260
+姬度	ji du	1962890
+姬封	ji feng	1962520
+姬黑肱	ji hei gong	1962150
+姬黑臀	ji hei tun	1961780
+姬角	ji jiao	1961410
+姬晋	ji jin	1961040
+姬开	ji kai	1960670
+姬蒯聩	ji kuai kui	1960300
+姬露	ji lu	1959930
+姬寿	ji shou	1959560
+姬完	ji wan	1959190
+姬夷吾	ji yi wu	1958820
+姬辄	ji zhe	1958450
+姬终生	ji zhong sheng	1958080
+嘉佐	jia zuo	1957710
+敬帝	jing di	1957340
+开熙	kai xi	1956970
+康宗	kang zong	1956600
+烈宗	lie zong	1956230
+刘準	liu zhun	1955860
+鲁景公	lu jing gong	1955490
+鲁考公	lu kao gong	1955120
+鲁厉公	lu li gong	1954750
+鲁魏公	lu wei gong	1954380
+鲁武公	lu wu gong	1954010
+鲁献公	lu xian gong	1953640
+鲁懿公	lu yi gong	1953270
+鲁真公	lu zhen gong	1952900
+吕昭	lv zhao	1952530
+旻宁	min ning	1952160
+明宣帝	ming xuan di	1951790
+宁康	ning kang	1951420
+齐宣公	qi xuan gong	1951050
+齐昭公	qi zhao gong	1950680
+宋共公	song gong gong	1950310
+宋桓公	song huan gong	1949940
+太昌	tai chang	1949570
+滕光	teng guang	1949200
+剔成	ti cheng	1948830
+铁缪	tie miu	1948460
+完颜景	wan yan jing	1948090
+卫戴公	wei dai gong	1947720
+卫悼公	wei dao gong	1947350
+卫康伯	wei kang bo	1946980
+卫襄公	wei xiang gong	1946610
+卫昭公	wei zhao gong	1946240
+咸和	xian he	1945870
+孝敬帝	xiao jing di	1945500
+新兴王	xin xing wang	1945130
+杨隆演	yang long yan	1944760
+应乾	ying qian	1944390
+嬴任好	ying ren hao	1944020
+幽帝	you di	1943650
+幽公	you gong	1943280
+玉恒	yu heng	1942910
+御说	yu shuo	1942540
+赵献侯	zhao xian hou	1942170
+郑定公	zheng ding gong	1941800
+周哀王	zhou ai wang	1941430
+周思王	zhou si wang	1941060
+周僖王	zhou xi wang	1940690
+周贞定王	zhou zhen ding wang	1940320
+莊宗	zhuang zong	1939950
+伯恭	bo gong	1939580
+伯苗	bo miao	1939210
+伯业	bo ye	1938840
+公绩	gong ji	1938470
+公闾	gong lv	1938100
+公绪	gong xu	1937730
+公奕	gong yi	1937360
+公昭	gong zhao	1936990
+恭祖	gong zu	1936620
+惠恕	hui shu	1936250
+季佐	ji zuo	1935880
+敬才	jing cai	1935510
+巨先	ju xian	1935140
+孔硕	kong shuo	1934770
+令元	ling yuan	1934400
+孟玉	meng yu	1934030
+升济	sheng ji	1933660
+世元	shi yuan	1933290
+寿成	shou cheng	1932920
+遂高	sui gao	1932550
+土治	tu zhi	1932180
+伟章	wei zhang	1931810
+显甫	xian fu	1931440
+显思	xian si	1931070
+演长	yan chang	1930700
+彦林	yan lin	1930330
+友若	you ruo	1929960
+幼宰	you zai	1929590
+元放	yuan fang	1929220
+元化	yuan hua	1928850
+元叹	yuan tan	1928480
+昭伯	zhao bo	1928110
+子均	zi jun	1927740
+子柔	zi rou	1927370
+子师	zi shi	1927000
+子泰	zi tai	1926630
+子雍	zi yong	1926260
+阿斗泥	a dou ni	1925890
+常悲	chang bei	1925520
+大野氏	da ye shi	1925150
+道武帝拓跋珪	dao wu di tuo ba gui	1924780
+窦泰	dou tai	1924410
+冯景	feng jing	1924040
+高宾	gao bin	1923670
+高琛	gao chen	1923300
+恭皇后	gong huang hou	1922930
+韩凤	han feng	1922560
+何稠	he chou	1922190
+贺若敦	he ruo dun	1921820
+侯伏侯龙恩	hou fu hou long en	1921450
+华阳公主	hua yang gong zhu	1921080
+尽地利	jin di li	1920710
+均赋役	jun fu yi	1920340
+兰钦	lan qin	1919970
+梁睿	liang rui	1919600
+梁台	liang tai	1919230
+六条诏书	liu tiao zhao shu	1918860
+陆操	lu cao	1918490
+卢光	lu guang	1918120
+明元帝拓跋嗣	ming yuan di tuo ba si	1917750
+石平	shi ping	1917380
+司马令姬	si ma ling ji	1917010
+司马子如	si ma zi ru	1916640
+孙腾	sun teng	1916270
+王纮	wang hong	1915900
+王谦	wang qian	1915530
+魏兰根	wei lan gen	1915160
+卫元嵩	wei yuan song	1914790
+文成帝拓跋浚	wen cheng di tuo ba jun	1914420
+乌丸轨	wu wan gui	1914050
+献文帝拓跋弘	xian wen di tuo ba hong	1913680
+襄阳公主	xiang yang gong zhu	1913310
+孝珩	xiao heng	1912940
+孝琬	xiao wan	1912570
+孝瑜	xiao yu	1912200
+孝庄帝元子攸	xiao zhuang di yuan zi you	1911830
+萧综	xiao zong	1911460
+辛威	xin wei	1911090
+恤狱讼	xu yu song	1910720
+游夫人	you fu ren	1910350
+幽皇后冯润	you huang hou feng run	1909980
+尉迟运	yu chi yun	1909610
+宇文测	yu wen ce	1909240
+宇文会	yu wen hui	1908870
+于智	yu zhi	1908500
+元伟	yuan wei	1908130
+元恂	yuan xun	1907760
+元胄	yuan zhou	1907390
+赵隐	zhao yin	1907020
+郑大车	zheng da che	1906650
+褚该	zhu gai	1906280
+擢贤良	zhuo xian liang	1905910
+祖珽	zu ting	1905540
+秉公行事	bing gong xing shi	1905170
+黄香扇枕	huang xiang shan zhen	1904800
+目不窥园	mu bu kui yuan	1904430
+穷途痛哭	qiong tu tong ku	1904060
+舌在足矣	she zai zu yi	1903690
+苏门长啸	su men chang xiao	1903320
+八疏	ba shu	1902950
+巴约特部	ba yue te bu	1902580
+巴忠	ba zhong	1902210
+柏葰	bai sui	1901840
+博穆博果尔	bo mu bo guo er	1901470
+陈潢	chen huang	1901100
+程璧光	cheng bi guang	1900730
+成衮扎布	cheng gun zha bu	1900360
+丁太阳	ding tai yang	1899990
+杜翰	du han	1899620
+鄂容安	e rong an	1899250
+范承谟	fan cheng mo	1898880
+福沛	fu pei	1898510
+噶盖	ga gai	1898140
+拱卫军	gong wei jun	1897770
+龚照瑗	gong zhao yuan	1897400
+哈占	ha zhan	1897030
+弘晖	hong hui	1896660
+洪任辉	hong ren hui	1896290
+弘晓	hong xiao	1895920
+弘昀	hong yun	1895550
+吉尔杭阿	ji er hang a	1895180
+蒋凝学	jiang ning xue	1894810
+焦佑瀛	jiao you ying	1894440
+金光祖	jin guang zu	1894070
+喀尔吉善	ka er ji shan	1893700
+康慈	kang ci	1893330
+康济鼐	kang ji nai	1892960
+匡源	kuang yuan	1892590
+勒克德浑	le ke de hun	1892220
+李鹤年	li he nian	1891850
+李尚扬	li shang yang	1891480
+连顺	lian shun	1891110
+林履中	lin lv zhong	1890740
+刘官芳	liu guan fang	1890370
+刘渠	liu qu	1890000
+刘澍德	liu shu de	1889630
+陆顺德	lu shun de	1889260
+马新贻	ma xin yi	1888890
+马雄	ma xiong	1888520
+牡丹台	mu dan tai	1888150
+穆里玛	mu li ma	1887780
+穆荫	mu yin	1887410
+钱沣	qian feng	1887040
+秦定三	qin ding san	1886670
+仁寿皇太后	ren shou huang tai hou	1886300
+任柱	ren zhu	1885930
+僧格桑	seng ge sang	1885560
+沙喇	sha la	1885190
+硕塞	shuo sai	1884820
+苏天福	su tian fu	1884450
+谭体元	tan ti yuan	1884080
+谭星	tan xing	1883710
+汤聘	tang pin	1883340
+王錱	wang zhen	1882970
+温福	wen fu	1882600
+吴尚贤	wu shang xian	1882230
+吴毓芬	wu yu fen	1881860
+乌扎拉村	wu zha la cun	1881490
+吴之茂	wu zhi mao	1881120
+祥厚	xiang hou	1880750
+孝静成	xiao jing cheng	1880380
+孝敬宪	xiao jing xian	1880010
+孝钦显	xiao qin xian	1879640
+萧庆高	xiao qing gao	1879270
+孝慎成	xiao shen cheng	1878900
+徐邦道	xu bang dao	1878530
+阎鸣泰	yan ming tai	1878160
+杨昌濬	yang chang jun	1877790
+杨捷	yang jie	1877420
+杨载福	yang zai fu	1877050
+永珹	yong cheng	1876680
+永干	yong gan	1876310
+永瑆	yong xing	1875940
+玉保	yu bao	1875570
+余步云	yu bu yun	1875200
+余国柱	yu guo zhu	1874830
+载洵	zai xun	1874460
+载漪	zai yi	1874090
+札萨克图汗	zha sa ke tu han	1873720
+张芾	zhang fu	1873350
+张若霭	zhang ruo ai	1872980
+张荫恒	zhang yin heng	1872610
+郑蛟麟	zheng jiao lin	1872240
+周凤山	zhou feng shan	1871870
+周盛波	zhou sheng bo	1871500
+周文嘉	zhou wen jia	1871130
+朱昌祚	zhu chang zuo	1870760
+朱洪章	zhu hong zhang	1870390
+朱品隆	zhu pin long	1870020
+騩山	gui shan	1869650
+羬羊	yan yang	1869280
+阙巩	que gong	1868910
+衬袍	chen pao	1868540
+大明衣冠	da ming yi guan	1868170
+狄髻	di ji	1867800
+分裁	fen cai	1867430
+汉网	han wang	1867060
+内襟	nei jin	1866690
+翘头履	qiao tou lv	1866320
+绅带	shen dai	1865950
+双玉瓯	shuang yu ou	1865580
+通裁	tong cai	1865210
+右祍	you ren	1864840
+阿布哈	a bu ha	1864470
+爱根	ai gen	1864100
+爱星阿	ai xing a	1863730
+敖佳	ao jia	1863360
+巴克什	ba ke shen	1862990
+步固斯	bu gu si	1862620
+大伊	da yi	1862250
+额尔赫	e er he	1861880
+费莫	fei mo	1861510
+奉禄	feng lu	1861140
+丰生	feng sheng	1860770
+噶布喇	ga bu la	1860400
+赫图	he tu	1860030
+胡虎	hu hu	1859660
+济兰	ji lan	1859290
+景额	jing e	1858920
+隆古	long gu	1858550
+木臣	mu chen	1858180
+穆占	mu zhan	1857810
+那雅	na ya	1857440
+奇琳	qi lin	1857070
+绥哈	sui ha	1856700
+泰芬	tai fen	1856330
+瓦色	wa se	1855960
+席达	xi da	1855590
+伊三	yi san	1855220
+伊桑阿	yi sang a	1854850
+安盘	an pan	1854480
+鞍之战	an zhi zhan	1854110
+灞水	ba shui	1853740
+白茵	bai yin	1853370
+包宽	bao kuan	1853000
+鲍山	bao shan	1852630
+鲍思	bao si	1852260
+鲍汀	bao ting	1851890
+宝熙	bao xi	1851520
+鲍源深	bao yuan shen	1851150
+鲍忠	bao zhong	1850780
+孛儿只斤铁木真	bei er zhi jin tie mu zhen	1850410
+本诚	ben cheng	1850040
+弼德院	bi de yuan	1849670
+毕磊	bi lei	1849300
+边贡	bian gong	1848930
+边鲁	bian lu	1848560
+彬公	bin gong	1848190
+宾徒	bin tu	1847820
+布洛欣	bu luo xin	1847450
+卜士	bu shi	1847080
+蔡奡	cai ao	1846710
+蔡发	cai fa	1846340
+蔡松	cai song	1845970
+蔡绦	cai tao	1845600
+蔡辛	cai xin	1845230
+蔡羽	cai yu	1844860
+蔡渊	cai yuan	1844490
+财政处	cai zheng chu	1844120
+蔡中	cai zhong	1843750
+藏霸	cang ba	1843380
+曹孚	cao fu	1843010
+曹禾	cao he	1842640
+曹家达	cao jia da	1842270
+曹森	cao sen	1841900
+曹重	cao zhong	1841530
+曹遵	cao zun	1841160
+岑晊	cen zhi	1840790
+曾铣	ceng xi	1840420
+曾孝谷	ceng xiao gu	1840050
+曾宣	ceng xuan	1839680
+查礼	cha li	1839310
+查容	cha rong	1838940
+查嗣瑮	cha si li	1838570
+车鼎晋	che ding jin	1838200
+彻里吉	che li ji	1837830
+陈焯	chen chao	1837460
+陈大齐	chen da qi	1837090
+陈复	chen fu	1836720
+陈翰	chen han	1836350
+陈桓	chen huan	1835980
+陈鉴	chen jian	1835610
+陈锦泉	chen jin quan	1835240
+陈恺	chen kai	1834870
+陈廉	chen lian	1834500
+陈枚	chen mei	1834130
+陈丕显	chen pi xian	1833760
+陈其迈	chen qi mai	1833390
+陈其元	chen qi yuan	1833020
+陈樵	chen qiao	1832650
+陈虬	chen qiu	1832280
+陈球	chen qiu	1831910
+陈铨	chen quan	1831540
+陈韶	chen shao	1831170
+陈申	chen shen	1830800
+陈疏	chen shu	1830430
+陈舜俞	chen shun yu	1830060
+陈桐	chen tong	1829690
+陈文彬	chen wen bin	1829320
+陈文杞	chen wen qi	1828950
+陈晓林	chen xiao lin	1828580
+陈瑄	chen xuan	1828210
+陈宣帝陈顼	chen xuan di chen xu	1827840
+陈沂	chen yi	1827470
+陈祚明	chen zuo ming	1827100
+程法	cheng fa	1826730
+程还	cheng hai	1826360
+程晋芳	cheng jin fang	1825990
+程明佑	cheng ming you	1825620
+成平	cheng ping	1825250
+程邃	cheng sui	1824880
+程廷祚	cheng ting zuo	1824510
+程晓流	cheng xiao liu	1824140
+程雄	cheng xiong	1823770
+程勋	cheng xun	1823400
+程一身	cheng yi shen	1823030
+程羽文	cheng yu wen	1822660
+程哲	cheng zhe	1822290
+赤骥	chi ji	1821920
+崇宗李乾顺	chong zong li qian shun	1821550
+犨县	chou xian	1821180
+出帝石重贵	chu di shi zhong gui	1820810
+楚王熊负刍	chu wang xiong fu chu	1820440
+淳于丹	chun yu dan	1820070
+崔江熙	cui jiang xi	1819700
+崔冕	cui mian	1819330
+崔毅	cui yi	1818960
+大长秋	da chang qiu	1818590
+大涵	da han	1818220
+大谏	da jian	1817850
+戴进	dai jin	1817480
+戴荣光	dai rong guang	1817110
+戴文光	dai wen guang	1816740
+戴艺	dai yi	1816370
+淡稿	dan gao	1816000
+郸县	dan xian	1815630
+当利	dang li	1815260
+邓橘	deng ju	1814890
+邓良	deng liang	1814520
+邓郁	deng yu	1814150
+邓元锡	deng yuan xi	1813780
+邸阁督	di ge du	1813410
+甸人	dian ren	1813040
+丁封	ding feng	1812670
+丁佛言	ding fo yan	1812300
+鼎利	ding li	1811930
+丁谧	ding mi	1811560
+丁咸	ding xian	1811190
+定襄郡	ding xiang jun	1810820
+丁轶	ding yi	1810450
+董澄	dong cheng	1810080
+董含	dong han	1809710
+窦镇	dou zhen	1809340
+杜纲	du gang	1808970
+杜敬	du jing	1808600
+杜浚	du jun	1808230
+杜祺	du qi	1807860
+杜义	du yi	1807490
+段嵘	duan rong	1807120
+段兴智	duan xing zhi	1806750
+多君	duo jun	1806380
+多尹	duo yin	1806010
+鄂弼	e bi	1805640
+二祥	er xiang	1805270
+法良	fa liang	1804900
+法雄	fa xiong	1804530
+范澄	fan cheng	1804160
+繁畤	fan chou	1803790
+范理	fan li	1803420
+樊岐	fan qi	1803050
+范文若	fan wen ruo	1802680
+方导	fang dao	1802310
+防东	fang dong	1801940
+方炯	fang jiong	1801570
+方奇	fang qi	1801200
+方新	fang xin	1800830
+芳仪	fang yi	1800460
+方肇	fang zhao	1800090
+方珍	fang zhen	1799720
+方贞观	fang zhen guan	1799350
+斐度	fei du	1798980
+飞黄	fei huang	1798610
+冯长春	feng chang chun	1798240
+冯从吾	feng cong wu	1797870
+冯登府	feng deng fu	1797500
+冯溥	feng pu	1797130
+冯惟敏	feng wei min	1796760
+冯文炳	feng wen bing	1796390
+冯煦	feng xu	1796020
+封谞	feng xu	1795650
+冯雪松	feng xue song	1795280
+冯源济	feng yuan ji	1794910
+傅崇碧	fu chong bi	1794540
+辅广	fu guang	1794170
+傅京孙	fu jing sun	1793800
+扶乐	fu le	1793430
+符验	fu yan	1793060
+傅婴	fu ying	1792690
+傅瑜	fu yu	1792320
+符铸	fu zhu	1791950
+高秉	gao bing	1791580
+高鉴	gao jian	1791210
+高简	gao jian	1790840
+高凉	gao liang	1790470
+高旭	gao xu	1790100
+高延第	gao yan di	1789730
+高苑	gao yuan	1789360
+高兆	gao zhao	1788990
+高征	gao zheng	1788620
+高祖刘岩	gao zu liu yan	1788250
+葛元煦	ge yuan xu	1787880
+戈载	ge zai	1787510
+龚景	gong jing	1787140
+龚居中	gong ju zhong	1786770
+龚锡瑞	gong xi rui	1786400
+工尹	gong yin	1786030
+故安	gu an	1785660
+顾彩	gu cai	1785290
+顾大典	gu da dian	1784920
+顾鹤	gu he	1784550
+顾衡	gu heng	1784180
+顾介	gu jie	1783810
+顾锦	gu jin	1783440
+谷景生	gu jing sheng	1783070
+古灵益	gu ling yi	1782700
+顾起纶	gu qi lun	1782330
+顾闻	gu wen	1781960
+顾锡	gu xi	1781590
+顾信	gu xin	1781220
+顾瑶	gu yao	1780850
+顾英	gu ying	1780480
+顾钊	gu zhao	1780110
+顾震	gu zhen	1779740
+观成	guan cheng	1779370
+管纯	guan chun	1779000
+广柔	guang rou	1778630
+广衍	guang yan	1778260
+贵姬	gui ji	1777890
+归命侯	gui ming hou	1777520
+贵仪	gui yi	1777150
+鬼臾区	gui yu qu	1776780
+归允肃	gui yun su	1776410
+归庄	gui zhuang	1776040
+郭畀	guo bi	1775670
+郭澄	guo cheng	1775300
+郭崇兴	guo chong xing	1774930
+郭风	guo feng	1774560
+郭麟	guo lin	1774190
+郭晟	guo sheng	1773820
+郭石	guo shi	1773450
+郭暄	guo xuan	1773080
+海怀	hai huai	1772710
+海西公司马奕	hai xi gong si ma yi	1772340
+汉安帝刘祜	han an di liu hu	1771970
+汉冲帝刘炳	han chong di liu bing	1771600
+汉高后	han gao hou	1771230
+汉高后吕雉	han gao hou lv zhi	1770860
+汉嘉	han jia	1770490
+韩经	han jing	1770120
+汉孺子	han ru zi	1769750
+韩菼	han tan	1769380
+韩胤	han yin	1769010
+韩瑛	han ying	1768640
+汉质帝刘缵	han zhi di liu zuan	1768270
+韩重赟	han zhong yun	1767900
+郝散	hao san	1767530
+何凤	he feng	1767160
+何深	he shen	1766790
+何玉成	he yu cheng	1766420
+何中	he zhong	1766050
+弘景	hong jing	1765680
+洪如	hong ru	1765310
+洪钟贤	hong zhong xian	1764940
+侯承恩	hou cheng en	1764570
+后典军	hou dian jun	1764200
+后废帝刘昱	hou fei di liu yu	1763830
+侯野	hou ye	1763460
+胡达源	hu da yuan	1763090
+胡华	hu hua	1762720
+胡节	hu jie	1762350
+湖陆	hu lu	1761980
+胡璞	hu pu	1761610
+胡奇	hu qi	1761240
+胡薇元	hu wei yuan	1760870
+胡小石	hu xiao shi	1760500
+胡俨	hu yan	1760130
+胡友信	hu you xin	1759760
+胡喆	hu zhe	1759390
+胡直	hu zhi	1759020
+胡钟	hu zhong	1758650
+胡缵宗	hu zuan zong	1758280
+华岱	hua dai	1757910
+华复	hua fu	1757540
+华文漪	hua wen yi	1757170
+淮浦	huai pu	1756800
+怀贤	huai xian	1756430
+圜土	huan tu	1756060
+黄彪	huang biao	1755690
+黄登	huang deng	1755320
+黄杜	huang du	1754950
+黄焕	huang huan	1754580
+黄浚	huang jun	1754210
+黄岚	huang lan	1753840
+黄骝	huang liu	1753470
+黄茂	huang mao	1753100
+黄门丞	huang men cheng	1752730
+黄门令	huang men ling	1752360
+黄谦	huang qian	1751990
+黄珊	huang shan	1751620
+黄劭	huang shao	1751250
+黄省曾	huang sheng ceng	1750880
+黄淑	huang shu	1750510
+黄棠	huang tang	1750140
+黄晞	huang xi	1749770
+黄椅	huang yi	1749400
+黄沅	huang yuan	1749030
+黄中坚	huang zhong jian	1748660
+寄尘	ji chen	1748290
+吉妃	ji fei	1747920
+基马尔	ji ma er	1747550
+吉邈	ji miao	1747180
+济纳	ji na	1746810
+己吾	ji wu	1746440
+际祥	ji xiang	1746070
+稽徐	ji xu	1745700
+季振同	ji zhen tong	1745330
+贾范	jia fan	1744960
+贾可	jia ke	1744590
+家令	jia ling	1744220
+加滕	jia teng	1743850
+贾卧龙	jia wo long	1743480
+加役流	jia yi liu	1743110
+建伶	jian ling	1742740
+监马尹	jian ma yin	1742370
+简文帝萧纲	jian wen di xiao gang	1742000
+姜贵	jiang gui	1741630
+蒋骥	jiang ji	1741260
+蒋基	jiang ji	1740890
+蒋举	jiang ju	1740520
+蒋开	jiang kai	1740150
+蒋奇	jiang qi	1739780
+蒋深	jiang shen	1739410
+蒋坦	jiang tan	1739040
+江腾一	jiang teng yi	1738670
+蒋信	jiang xin	1738300
+江恂	jiang xun	1737930
+蒋延	jiang yan	1737560
+蒋伊	jiang yi	1737190
+江玉	jiang yu	1736820
+焦竑	jiao hong	1736450
+介文	jie wen	1736080
+晋安帝司马德宗	jin an di si ma de zong	1735710
+金敞	jin chang	1735340
+晋成公姬黑臀	jin cheng gong ji hei tun	1734970
+晋承魏	jin cheng wei	1734600
+金贵人	jin gui ren	1734230
+金继	jin ji	1733860
+金鉴	jin jian	1733490
+金筋	jin jin	1733120
+金凯平	jin kai ping	1732750
+金启	jin qi	1732380
+金檀	jin tan	1732010
+金璇	jin xuan	1731640
+惊帆	jing fan	1731270
+荆歌	jing ge	1730900
+净莲	jing lian	1730530
+井上要	jing shang yao	1730160
+景宗李元昊	jing zong li yuan hao	1729790
+句阳	ju yang	1729420
+卷县	juan xian	1729050
+觉堂	jue tang	1728680
+康懋	kang mao	1728310
+柯善林	ke shan lin	1727940
+柯铁	ke tie	1727570
+可韵	ke yun	1727200
+孔继汾	kong ji fen	1726830
+孔祥明	kong xiang ming	1726460
+赖妍彤	lai yan tong	1726090
+蓝廷珍	lan ting zhen	1725720
+劳春燕	lao chun yan	1725350
+雷公鞭	lei gong bian	1724980
+雷涅	lei nie	1724610
+李材	li cai	1724240
+李方膺	li fang ying	1723870
+李贡	li gong	1723500
+李塨	li gong	1723130
+李广田	li guang tian	1722760
+李桓	li huan	1722390
+李基德	li ji de	1722020
+李俊民	li jun min	1721650
+李昆芳	li kun fang	1721280
+李溥光	li pu guang	1720910
+李青海	li qing hai	1720540
+李腾蛟	li teng jiao	1720170
+李天宠	li tian chong	1719800
+李霨	li wei	1719430
+蠡吾	li wu	1719060
+李熹	li xi	1718690
+李徐	li xu	1718320
+李暄	li xuan	1717950
+李亚春	li ya chun	1717580
+李颐	li yi	1717210
+李仪祉	li yi zhi	1716840
+李应升	li ying sheng	1716470
+黎崱	li ze	1716100
+李仲南	li zhong nan	1715730
+李钟元	li zhong yuan	1715360
+李著	li zhu	1714990
+李子旸	li zi yang	1714620
+廉布	lian bu	1714250
+连震东	lian zhen dong	1713880
+梁末帝朱友贞	liang mo di zhu you zhen	1713510
+梁期	liang qi	1713140
+梁虔	liang qian	1712770
+梁士诒	liang shi yi	1712400
+梁希贤	liang xi xian	1712030
+廖磊	liao lei	1711660
+辽世宗耶律阮	liao shi zong ye lv ruan	1711290
+廖寿恒	liao shou heng	1710920
+临尘	lin chen	1710550
+林豪	lin hao	1710180
+临贺	lin he	1709810
+林虑	lin lv	1709440
+林美秀	lin mei xiu	1709070
+林宣根	lin xuan gen	1708700
+林育南	lin yu nan	1708330
+林云铭	lin yun ming	1707960
+林子扬	lin zi yang	1707590
+凌迪知	ling di zhi	1707220
+凌云汉	ling yun han	1706850
+刘次庄	liu ci zhuang	1706480
+刘坊	liu fang	1706110
+刘黻	liu fu	1705740
+刘合	liu he	1705370
+刘联军	liu lian jun	1705000
+刘连昆	liu lian kun	1704630
+留平	liu ping	1704260
+刘声木	liu sheng mu	1703890
+刘蜕	liu tui	1703520
+刘万永	liu wan yong	1703150
+刘永锡	liu yong xi	1702780
+刘有定	liu you ding	1702410
+刘毓	liu yu	1702040
+刘于义	liu yu yi	1701670
+刘元起	liu yuan qi	1701300
+刘元素	liu yuan su	1700930
+刘云华	liu yun hua	1700560
+刘允升	liu yun sheng	1700190
+刘致	liu zhi	1699820
+龙鲲	long kun	1699450
+龙舒	long shu	1699080
+楼玄	lou xuan	1698710
+娄子伯	lou zi bo	1698340
+陆采	lu cai	1697970
+陆复	lu fu	1697600
+陆桂	lu gui	1697230
+陆廉	lu lian	1696860
+卢琦	lu qi	1696490
+陆求可	lu qiu ke	1696120
+陆仁	lu ren	1695750
+陆绳	lu sheng	1695380
+鲁实先	lu shi xian	1695010
+卢县	lu xian	1694640
+陆釴	lu yi	1694270
+鲁一同	lu yi tong	1693900
+鲁贞	lu zhen	1693530
+陆治	lu zhi	1693160
+伦直	lun zhi	1692790
+罗璧	luo bi	1692420
+罗君强	luo jun qiang	1692050
+罗钦顺	luo qin shun	1691680
+罗世勋	luo shi xun	1691310
+漯阴	luo yin	1690940
+吕本富	lv ben fu	1690570
+吕纪	lv ji	1690200
+吕坚	lv jian	1689830
+吕陶	lv tao	1689460
+吕威璜	lv wei huang	1689090
+马负图	ma fu tu	1688720
+马稷	ma ji	1688350
+马石	ma shi	1687980
+马愈	ma yu	1687610
+马臻	ma zhen	1687240
+毛怀	mao huai	1686870
+鄮县	mao xian	1686500
+梅茵	mei yin	1686130
+苗泽	miao ze	1685760
+明景帝	ming jing di	1685390
+明南京	ming nan jing	1685020
+莫胜	mo sheng	1684650
+牟庭	mou ting	1684280
+南平阳	nan ping yang	1683910
+南企仲	nan qi zhong	1683540
+南行唐	nan xing tang	1683170
+潘班	pan ban	1682800
+潘眉	pan mei	1682430
+潘遂	pan sui	1682060
+潘廷章	pan ting zhang	1681690
+庞羲	pang xi	1681320
+彭灿	peng can	1680950
+彭祖寿	peng zu shou	1680580
+平步青	ping bu qing	1680210
+平皋	ping gao	1679840
+平襄	ping xiang	1679470
+普尔塔	pu er ta	1679100
+蒲吾	pu wu	1678730
+普泽	pu ze	1678360
+普周	pu zhou	1677990
+齐璜	qi huang	1677620
+郪县	qi xian	1677250
+戚勋	qi xun	1676880
+钱邦芑	qian bang qi	1676510
+钱厚	qian hou	1676140
+钱名世	qian ming shi	1675770
+羌道	qiang dao	1675400
+羌同	qiang tong	1675030
+乔楠	qiao nan	1674660
+谯纵	qiao zong	1674290
+取虑	qu lv	1673920
+朐忍	qu ren	1673550
+全绵	quan mian	1673180
+任启运	ren qi yun	1672810
+任源祥	ren yuan xiang	1672440
+仁宗李仁孝	ren zong li ren xiao	1672070
+日勒	ri le	1671700
+如澈	ru che	1671330
+瑞常	rui chang	1670960
+瑞澄	rui cheng	1670590
+僧录司	seng lu si	1670220
+沙明	sha ming	1669850
+商部	shang bu	1669480
+上禄	shang lu	1669110
+上雒	shang luo	1668740
+邵亨贞	shao heng zhen	1668370
+邵仁泓	shao ren hong	1668000
+奢香	she xiang	1667630
+沈炳震	shen bing zhen	1667260
+沈伯俊	shen bo jun	1666890
+沈昌宇	shen chang yu	1666520
+审官院	shen guan yuan	1666150
+沈淮	shen huai	1665780
+沈辽	shen liao	1665410
+慎嫔	shen pin	1665040
+申贤俊	shen xian jun	1664670
+沈玄庐	shen xuan lu	1664300
+沈莹	shen ying	1663930
+申用嘉	shen yong jia	1663560
+申用懋	shen yong mao	1663190
+沈永年	shen yong nian	1662820
+沈贞	shen zhen	1662450
+石春祯	shi chun zhen	1662080
+时大彬	shi da bin	1661710
+十年四月	shi nian si yue	1661340
+施愚	shi yu	1660970
+时远	shi yuan	1660600
+世祖苻坚	shi zu fu jian	1660230
+兽臣	shou chen	1659860
+顺嫔	shun pin	1659490
+司过	si guo	1659120
+宋曹	song cao	1658750
+宋度宗赵禥	song du zong zhao qi	1658380
+宋耕	song geng	1658010
+宋念申	song nian shen	1657640
+宋少帝刘义符	song shao di liu yi fu	1657270
+宋绶	song shou	1656900
+宋顺帝刘準	song shun di liu zhun	1656530
+宋僖	song xi	1656160
+宋咸熙	song xian xi	1655790
+宋旭	song xu	1655420
+苏随	su sui	1655050
+苏昕	su xin	1654680
+苏友龙	su you long	1654310
+苏震	su zhen	1653940
+孙恭	sun gong	1653570
+孙固	sun gu	1653200
+孙玺	sun xi	1652830
+孙绪	sun xu	1652460
+孙逸	sun yi	1652090
+孙智正	sun zhi zheng	1651720
+孙志祖	sun zhi zu	1651350
+太府监	tai fu jian	1650980
+太史亨	tai shi heng	1650610
+太祖萧道成	tai zu xiao dao cheng	1650240
+谭炎午	tan yan wu	1649870
+唐哀帝李柷	tang ai di li zhu	1649500
+唐妃	tang fei	1649130
+汤汉	tang han	1648760
+唐孙华	tang sun hua	1648390
+唐愈	tang yu	1648020
+陶汉章	tao han zhang	1647650
+陶熔	tao rong	1647280
+陶应	tao ying	1646910
+陶煜	tao yu	1646540
+腾雾	teng wu	1646170
+天顺帝阿速吉八	tian shun di a su ji ba	1645800
+挑斩	tiao zhan	1645430
+童得	tong de	1645060
+童萼塘	tong e tang	1644690
+童品	tong pin	1644320
+童时	tong shi	1643950
+土安	tu an	1643580
+万适	wan shi	1643210
+万斯大	wan si da	1642840
+王偁	wang chen	1642470
+王答	wang da	1642100
+王得臣	wang de chen	1641730
+王飞雪	wang fei xue	1641360
+王凤仪	wang feng yi	1640990
+汪谷	wang gu	1640620
+王宏亮	wang hong liang	1640250
+汪辉	wang hui	1639880
+汪机	wang ji	1639510
+王季烈	wang ji lie	1639140
+汪继培	wang ji pei	1638770
+汪价	wang jia	1638400
+王建章	wang jian zhang	1638030
+王景岐	wang jing qi	1637660
+汪连	wang lian	1637290
+汪龙	wang long	1636920
+王懋竑	wang mao hong	1636550
+王铭琬	wang ming wan	1636180
+王慎中	wang shen zhong	1635810
+汪士鋐	wang shi hong	1635440
+王思文	wang si wen	1635070
+王泰林	wang tai lin	1634700
+王献唐	wang xian tang	1634330
+王休	wang xiu	1633960
+汪野	wang ye	1633590
+汪绎	wang yi	1633220
+王友石	wang you shi	1632850
+王堉	wang yu	1632480
+王余佑	wang yu you	1632110
+汪曰桢	wang yue zhen	1631740
+王之敬	wang zhi jing	1631370
+王子兴	wang zi xing	1631000
+魏彬	wei bin	1630630
+卫出公姬辄	wei chu gong ji zhe	1630260
+魏高贵乡公	wei gao gui xiang gong	1629890
+魏克斯	wei ke si	1629520
+卫湜	wei shi	1629150
+卫王赵昺	wei wang zhao bing	1628780
+魏武侯魏击	wei wu hou wei ji	1628410
+惟寅	wei yin	1628040
+魏攸	wei you	1627670
+文成帝拓跋濬	wen cheng di tuo ba jun	1627300
+文淑	wen shu	1626930
+吴秉权	wu bing quan	1626560
+吴德功	wu de gong	1626190
+伍孚	wu fu	1625820
+吴琯	wu guan	1625450
+吾进	wu jin	1625080
+吴浚	wu jun	1624710
+吴兰修	wu lan xiu	1624340
+吴履	wu lv	1623970
+吴敏树	wu min shu	1623600
+吴末帝孙皓	wu mo di sun hao	1623230
+伍瑞隆	wu rui long	1622860
+吴绍周	wu shao zhou	1622490
+吴栻	wu shi	1622120
+吴天保	wu tian bao	1621750
+吴廷康	wu ting kang	1621380
+吴雯	wu wen	1621010
+吴文熔	wu wen rong	1620640
+伍习	wu xi	1620270
+吴熙	wu xi	1619900
+吴锡麒	wu xi qi	1619530
+吴茵	wu yin	1619160
+武云	wu yun	1618790
+邬正伟	wu zheng wei	1618420
+吴正治	wu zheng zhi	1618050
+吴志淳	wu zhi chun	1617680
+武之望	wu zhi wang	1617310
+伍洲彤	wu zhou tong	1616940
+吴铸	wu zhu	1616570
+西安平	xi an ping	1616200
+奚冈	xi gang	1615830
+西卷	xi juan	1615460
+西随	xi sui	1615090
+锡县	xi xian	1614720
+西于	xi yu	1614350
+戏之战	xi zhi zhan	1613980
+夏侯存	xia hou cun	1613610
+夏敬渠	xia jing qu	1613240
+下隽	xia juan	1612870
+相室	xiang shi	1612500
+相职	xiang zhi	1612130
+萧炳	xiao bing	1611760
+萧晨	xiao chen	1611390
+效谷	xiao gu	1611020
+萧观音	xiao guan yin	1610650
+肖劲	xiao jin	1610280
+肖良志	xiao liang zhi	1609910
+孝明帝元诩	xiao ming di yuan xu	1609540
+萧三	xiao san	1609170
+萧显	xiao xian	1608800
+小仪	xiao yi	1608430
+谢六逸	xie liu yi	1608060
+谢堂	xie tang	1607690
+谢天祐	xie tian you	1607320
+新淦	xin gan	1606950
+新汲	xin ji	1606580
+陉县	xing xian	1606210
+熊朋来	xiong peng lai	1605840
+修县	xiu xian	1605470
+徐邦	xu bang	1605100
+徐炳	xu bing	1604730
+徐敦	xu dun	1604360
+徐官	xu guan	1603990
+徐涵	xu han	1603620
+徐宏祖	xu hong zu	1603250
+徐玑	xu ji	1602880
+徐鉴	xu jian	1602510
+徐景达	xu jing da	1602140
+徐璆	xu qiu	1601770
+徐珊	xu shan	1601400
+徐树丕	xu shu pi	1601030
+徐叔向	xu shu xiang	1600660
+许庭坚	xu ting jian	1600290
+许湘	xu xiang	1599920
+徐养原	xu yang yuan	1599550
+许永	xu yong	1599180
+徐钰	xu yu	1598810
+徐元朗	xu yuan lang	1598440
+许云峰	xu yun feng	1598070
+徐中行	xu zhong hang	1597700
+徐宗亮	xu zong liang	1597330
+宣鼎	xuan ding	1596960
+薛涵	xue han	1596590
+薛蕙	xue hui	1596220
+薛季宣	xue ji xuan	1595850
+薛姗姗	xue shan shan	1595480
+循贵妃	xun gui fei	1595110
+衙县	ya xian	1594740
+严颢	yan hao	1594370
+衍庆宫	yan qing gong	1594000
+严栻	yan shi	1593630
+阎晏	yan yan	1593260
+严翼	yan yi	1592890
+严舆	yan yu	1592520
+杨澄	yang cheng	1592150
+杨光国	yang guang guo	1591780
+杨暨	yang ji	1591410
+杨济	yang ji	1591040
+杨龄	yang ling	1590670
+杨抡	yang lun	1590300
+杨铨	yang quan	1589930
+杨庭	yang ting	1589560
+杨巍	yang wei	1589190
+扬无咎	yang wu jiu	1588820
+杨沂孙	yang yi sun	1588450
+杨应奎	yang ying kui	1588080
+杨祚	yang zuo	1587710
+姚桐寿	yao tong shou	1587340
+叶暗	ye an	1586970
+叶封	ye feng	1586600
+叶溥	ye pu	1586230
+叶树藩	ye shu fan	1585860
+叶维庚	ye wei geng	1585490
+叶希明	ye xi ming	1585120
+叶玉森	ye yu sen	1584750
+夷安	yi an	1584380
+义存	yi cun	1584010
+弋居	yi ju	1583640
+议能	yi neng	1583270
+议贤	yi xian	1582900
+尹奉	yin feng	1582530
+阴馆	yin guan	1582160
+尹台	yin tai	1581790
+尹襄	yin xiang	1581420
+殷子衡	yin zi heng	1581050
+嬴子婴	ying zi ying	1580680
+尤乘	you cheng	1580310
+羽蝶	yu die	1579940
+御馆样	yu guan yang	1579570
+余汗	yu han	1579200
+于红木	yu hong mu	1578830
+虞琴	yu qin	1578460
+郁松年	yu song nian	1578090
+余文台	yu wen tai	1577720
+虞县	yu xian	1577350
+圉县	yu xian	1576980
+俞远	yu yuan	1576610
+袁綝	yuan chen	1576240
+袁剑飞	yuan jian fei	1575870
+爰邵	yuan shao	1575500
+元太祖铁木真	yuan tai zu tie mu zhen	1575130
+元武宗海山	yuan wu zong hai shan	1574760
+袁煕	yuan xi	1574390
+圆瑛	yuan ying	1574020
+圆至	yuan zhi	1573650
+越林	yue lin	1573280
+岳美中	yue mei zhong	1572910
+增食	zeng shi	1572540
+翟泉	zhai quan	1572170
+翟元	zhai yuan	1571800
+詹希元	zhan xi yuan	1571430
+张百龄	zhang bai ling	1571060
+张伯声	zhang bo sheng	1570690
+张次仲	zhang ci zhong	1570320
+张存惠	zhang cun hui	1569950
+张德纯	zhang de chun	1569580
+张东禄	zhang dong lu	1569210
+张钫	zhang fang	1568840
+张贯	zhang guan	1568470
+张贵人	zhang gui ren	1568100
+张洪谟	zhang hong mo	1567730
+张弘至	zhang hong zhi	1567360
+章瑾	zhang jin	1566990
+张久可	zhang jiu ke	1566620
+张弥	zhang mi	1566250
+张沐	zhang mu	1565880
+张柠	zhang ning	1565510
+张潜	zhang qian	1565140
+张邵刚	zhang shao gang	1564770
+张慎	zhang shen	1564400
+张恕	zhang shu	1564030
+张唐英	zhang tang ying	1563660
+张位	zhang wei	1563290
+张渥	zhang wo	1562920
+张锡嘏	zhang xi gu	1562550
+张襄	zhang xiang	1562180
+张象	zhang xiang	1561810
+张孝思	zhang xiao si	1561440
+张铉	zhang xuan	1561070
+张宣	zhang xuan	1560700
+张学潮	zhang xue chao	1560330
+张燕昌	zhang yan chang	1559960
+张颐	zhang yi	1559590
+张懿	zhang yi	1559220
+张轸	zhang zhen	1558850
+张振勋	zhang zhen xun	1558480
+张翥	zhang zhu	1558110
+长子军西征	zhang zi jun xi zheng	1557740
+赵灿	zhao can	1557370
+赵超构	zhao chao gou	1557000
+赵沨	zhao feng	1556630
+赵干	zhao gan	1556260
+赵孟奎	zhao meng kui	1555890
+赵明阳	zhao ming yang	1555520
+赵穆	zhao mu	1555150
+赵起	zhao qi	1554780
+赵三多	zhao san duo	1554410
+赵时春	zhao shi chun	1554040
+赵桐珊	zhao tong shan	1553670
+赵献可	zhao xian ke	1553300
+赵小源	zhao xiao yuan	1552930
+赵咨	zhao zi	1552560
+赵滋	zhao zi	1552190
+赵紫阳	zhao zi yang	1551820
+贞阳侯	zhen yang hou	1551450
+郑采	zheng cai	1551080
+郑廉	zheng lian	1550710
+郑梁	zheng liang	1550340
+郑培	zheng pei	1549970
+正森	zheng sen	1549600
+政幸	zheng xing	1549230
+郑沅	zheng yuan	1548860
+郑元庆	zheng yuan qing	1548490
+雉县	zhi xian	1548120
+钟复	zhong fu	1547750
+种拂	zhong fu	1547380
+中陵	zhong ling	1547010
+中卢	zhong lu	1546640
+钟树	zhong shu	1546270
+钟文丞	zhong wen cheng	1545900
+钟以敬	zhong yi jing	1545530
+钟羽正	zhong yu zheng	1545160
+周成王姬诵	zhou cheng wang ji song	1544790
+周岱	zhou dai	1544420
+周砥	zhou di	1544050
+周定王姬瑜	zhou ding wang ji yu	1543680
+周二学	zhou er xue	1543310
+周干	zhou gan	1542940
+周恭帝柴宗训	zhou gong di chai zong xun	1542570
+周奂	zhou huan	1542200
+周楫	zhou ji	1541830
+周简王姬夷	zhou jian wang ji yi	1541460
+周景王姬贵	zhou jing wang ji gui	1541090
+周堪赓	zhou kan geng	1540720
+周克成	zhou ke cheng	1540350
+周匡王姬班	zhou kuang wang ji ban	1539980
+州陵	zhou ling	1539610
+周灵王姬泄心	zhou ling wang ji xie xin	1539240
+周平王姬宜臼	zhou ping wang ji yi jiu	1538870
+周起元	zhou qi yuan	1538500
+周顷王姬壬臣	zhou qing wang ji ren chen	1538130
+周文炜	zhou wen wei	1537760
+周熊	zhou xiong	1537390
+周宣帝宇文赟	zhou xuan di yu wen yun	1537020
+周宣王姬静	zhou xuan wang ji jing	1536650
+周诏	zhou zhao	1536280
+周志兴	zhou zhi xing	1535910
+周佐	zhou zuo	1535540
+朱诚泳	zhu cheng yong	1535170
+朱多煴	zhu duo yun	1534800
+朱鹤龄	zhu he ling	1534430
+朱鉴	zhu jian	1534060
+朱期	zhu qi	1533690
+朱绶	zhu shou	1533320
+主书	zhu shu	1532950
+朱孝纯	zhu xiao chun	1532580
+朱樟	zhu zhang	1532210
+祝仲宁	zhu zhong ning	1531840
+祝宗	zhu zong	1531470
+篆玉	zhuan yu	1531100
+庄鸿	zhuang hong	1530730
+庄闲	zhuang xian	1530360
+子合	zi he	1529990
+宗朗	zong lang	1529620
+宗涛	zong tao	1529250
+邹森	zou sen	1528880
+邹澍	zou shu	1528510
+邹一桂	zou yi gui	1528140
+祖狄	zu di	1527770
+左灵	zuo ling	1527400
+戴明扬	dai ming yang	1527030
+幽愤诗	you fen shi	1526660
+徐知浩	xu zhi hao	1526290
+加位特进	jia wei te jin	1525920
+节不与争	jie bu yu zheng	1525550
+绝而复绍	jue er fu shao	1525180
+西晋陈寿	xi jin chen shou	1524810
+碧云霞	bi yun xia	1524440
+盗骊	dao li	1524070
+绿耳	lv er	1523700
+渠黄	qu huang	1523330
+玉花骢	yu hua cong	1522960
+汉改满	han gai man	1522590
+爱新觉罗皇太极	ai xin jue luo huang tai ji	1522220
+爱新觉罗旻宁	ai xin jue luo min ning	1521850
+爱新觉罗努尔哈赤	ai xin jue luo nu er ha chi	1521480
+爱新觉罗奕詝	ai xin jue luo yi zhu	1521110
+爱新觉罗载淳	ai xin jue luo zai chun	1520740
+爱新觉罗载湉	ai xin jue luo zai tian	1520370
+沮渠牧犍	ju qu mu jian	1520000
+马乃真后	ma nai zhen hou	1519630
+年号成化	nian hao cheng hua	1519260
+年号崇祯	nian hao chong zhen	1518890
+年号洪熙	nian hao hong xi	1518520
+年号弘治	nian hao hong zhi	1518150
+年号嘉靖	nian hao jia jing	1517780
+年号建文	nian hao jian wen	1517410
+年号景泰	nian hao jing tai	1517040
+年号隆庆	nian hao long qing	1516670
+年号宣德	nian hao xuan de	1516300
+年号永乐	nian hao yong le	1515930
+年号正德	nian hao zheng de	1515560
+年号正统天顺	nian hao zheng tong tian shun	1515190
+乞伏炽盘	qi fu chi pan	1514820
+乞伏慕末	qi fu mu mo	1514450
+秃发利鹿孤	tu fa li lu gu	1514080
+拓跋纥那	tuo ba he na	1513710
+拓跋贺傉	tuo ba he nu	1513340
+拓跋普根	tuo ba pu gen	1512970
+拓跋始生	tuo ba shi sheng	1512600
+宛颜守绪	wan yan shou xu	1512230
+宣仁太后高氏	xuan ren tai hou gao shi	1511860
+完颜腾宇	wan yan teng yu	1511490
+阿速温和吉八	a su wen he ji ba	1511120
+沮渠安固	ju qu an gu	1510750
+沮渠无讳	ju qu wu hui	1510380
+吕晏孺子	lv yan ru zi	1510010
+杞谋娶公	qi mou qu gong	1509640
+齐晏孺子	qi yan ru zi	1509270
+唐昭宣帝	tang zhao xuan di	1508900
+秃发偄檀	tu fa ruan tan	1508530
+拓跋什翼键	tuo ba shi yi jian	1508160
+妥怀帖睦尔	tuo huai tie mu er	1507790
+熊堵敖喜	xiong du ao xi	1507420
+嬴后伯车	ying hou bo che	1507050
+宇文衍大象	yu wen yan da xiang	1506680
+安德公主	an de gong zhu	1506310
+安定靖王拓跋休	an ding jing wang tuo ba xiu	1505940
+安定殇王拓跋弥	an ding shang wang tuo ba mi	1505570
+安丰匡王拓跋猛	an feng kuang wang tuo ba meng	1505200
+安乐厉王拓跋长乐	an le li wang tuo ba chang le	1504830
+百保鲜卑	bai bao xian bei	1504460
+北海平王元祥	bei hai ping wang yuan xiang	1504090
+北乡长公主	bei xiang zhang gong zhu	1503720
+博陵公主	bo ling gong zhu	1503350
+步六孤氏	bu liu gu shi	1502980
+蔡佑蔡祐	cai you cai you	1502610
+昌乐大长公主	chang le da zhang gong zhu	1502240
+长乐公主元瑛	chang le gong zhu yuan ying	1501870
+长乐王拓跋处文	chang le wang tuo ba chu wen	1501500
+常山公主	chang shan gong zhu	1501130
+城阳康王拓跋长寿	cheng yang kang wang tuo ba chang shou	1500760
+楚王拓跋建	chu wang tuo ba jian	1500390
+达步干氏	da bu gan shi	1500020
+大利稽氏	da li ji shi	1499650
+第一领民酋长	di yi ling min qiu zhang	1499280
+东平王拓跋翰	dong ping wang tuo ba han	1498910
+豆卢永恩	dou lu yong en	1498540
+独孤库者	du gu ku zhe	1498170
+顿丘公主	dun qiu gong zhu	1497800
+尔朱文畅	er zhu wen chang	1497430
+尔朱文略	er zhu wen lue	1497060
+尔朱文殊	er zhu wen shu	1496690
+尔朱御女	er zhu yu nv	1496320
+废后冯清	fei hou feng qing	1495950
+冯翊王元季海	feng yi wang yuan ji hai	1495580
+冯翊长公主	feng yi zhang gong zhu	1495210
+富平公主	fu ping gong zhu	1494840
+高阿那肱	gao a na gong	1494470
+高平公主	gao ping gong zhu	1494100
+高阳文穆王元雍	gao yang wen mu wang yuan yong	1493730
+广川庄王拓跋略	guang chuan zhuang wang tuo ba lue	1493360
+广陵惠王元羽	guang ling hui wang yuan yu	1492990
+广陵王元诩	guang ling wang yuan xu	1492620
+广平殇王拓	guang ping shang wang tuo	1492250
+广平王拓跋连	guang ping wang tuo ba lian	1491880
+广平王元赞	guang ping wang yuan zan	1491510
+广平武穆王元怀	guang ping wu mu wang yuan huai	1491140
+广阳王元深	guang yang wang yuan shen	1490770
+韩哀王拓跋平	han ai wang tuo ba ping	1490400
+贺拔度拔	he ba du ba	1490030
+纥豆陵步藩	he dou ling bu fan	1489660
+纥豆陵氏	he dou ling shi	1489290
+纥豆陵伊利	he dou ling yi li	1488920
+河间王拓跋修	he jian wang tuo ba xiu	1488550
+河间孝王拓跋若	he jian xiao wang tuo ba ruo	1488180
+贺兰初真	he lan chu zhen	1487810
+赫连皇后	he lian huang hou	1487440
+赫连子悦	he lian zi yue	1487070
+贺娄乌兰	he lou wu lan	1486700
+河南公主	he nan gong zhu	1486330
+河南王拓跋曜	he nan wang tuo ba yao	1485960
+侯吕陵氏	hou lv ling shi	1485590
+侯莫陈凯	hou mo chen kai	1485220
+侯莫陈琼	hou mo chen qiong	1484850
+侯莫陈芮	hou mo chen rui	1484480
+侯莫陈氏	hou mo chen shi	1484110
+侯莫陈相	hou mo chen xiang	1483740
+斛律沙门	hu lv sha men	1483370
+斛律世雄	hu lv shi xiong	1483000
+斛律须达	hu lv xu da	1482630
+华林遍略	hua lin bian lue	1482260
+华阴公主获泽公主	hua yin gong zhu huo ze gong zhu	1481890
+淮安王元育	huai an wang yuan yu	1481520
+淮阳长公主	huai yang zhang gong zhu	1481150
+济北公元迪	ji bei gong yuan di	1480780
+济南公主	ji nan gong zhu	1480410
+济阴王拓跋小新成	ji yin wang tuo ba xiao xin cheng	1480040
+建安长公主	jian an zhang gong zhu	1479670
+建德公主	jian de gong zhu	1479300
+建宁王拓跋崇	jian ning wang tuo ba chong	1478930
+解拔弥俄突	jie ba mi e tu	1478560
+金明公主	jin ming gong zhu	1478190
+晋王拓跋伏罗	jin wang tuo ba fu luo	1477820
+静德皇后	jing de huang hou	1477450
+景穆帝拓跋晃	jing mu di tuo ba huang	1477080
+京兆康王拓跋子推	jing zhao kang wang tuo ba zi tui	1476710
+京兆王拓跋黎	jing zhao wang tuo ba li	1476340
+京兆王元愉	jing zhao wang yuan yu	1475970
+沮渠夫人	ju qu fu ren	1475600
+可贺敦皇后	ke he dun huang hou	1475230
+可朱浑元	ke zhu hun yuan	1474860
+库狄回洛	ku di hui luo	1474490
+琅琊公主元玉仪	lang ya gong zhu yuan yu yi	1474120
+乐陵康王拓跋胡儿	lao ling kang wang tuo ba hu er	1473750
+乐安公主	le an gong zhu	1473380
+乐安宣王拓跋范	le an xuan wang tuo ba fan	1473010
+乐良公主	le liang gong zhu	1472640
+乐良厉王拓跋万寿	le liang li wang tuo ba wan shou	1472270
+乐平戾王拓跋丕	le ping li wang tuo ba pi	1471900
+溧阳公主	li yang gong zhu	1471530
+临淮王拓跋谭	lin huai wang tuo ba tan	1471160
+临淮王元彧	lin huai wang yuan yu	1470790
+庐陵长公主	lu ling zhang gong zhu	1470420
+闾左昭仪	lv zuo zhao yi	1470050
+灭齐三策	mie qi san ce	1469680
+明帝独孤皇后	ming di du gu huang hou	1469310
+莫多娄贷文	mo duo lou dai wen	1468940
+莫多娄敬显	mo duo lou jing xian	1468570
+莫胡卢氏	mo hu lu shi	1468200
+万俟受洛干	mo qi shou luo gan	1467830
+慕容皇后	mu rong huang hou	1467460
+慕容三藏	mu rong san zang	1467090
+南安公主	nan an gong zhu	1466720
+南安惠王拓跋桢	nan an hui wang tuo ba zhen	1466350
+南安隐王拓跋余	nan an yin wang tuo ba yu	1465980
+南赵郡公	nan zhao jun gong	1465610
+彭城公主	peng cheng gong zhu	1465240
+彭城武宣王元勰	peng cheng wu xuan wang yuan xie	1464870
+破六韩拔陵	po liu han ba ling	1464500
+破六汗拔陵	po liu han ba ling	1464130
+破六韩常	po liu han chang	1463760
+破六汗裒	po liu han pou	1463390
+乞伏令和	qi fu ling he	1463020
+齐郡顺王拓跋简	qi jun shun wang tuo ba jian	1462650
+綦母怀文	qi mu huai wen	1462280
+谯国夫人洗氏	qiao guo fu ren xi shi	1461910
+清河王拓跋绍	qing he wang tuo ba shao	1461540
+清河王元怿	qing he wang yuan yi	1461170
+任城康王拓跋云	ren cheng kang wang tuo ba yun	1460800
+汝南王元悦	ru nan wang yuan yue	1460430
+茹茹公主	ru ru gong zhu	1460060
+蠕蠕公主	ru ru gong zhu	1459690
+汝阴灵王拓跋天赐	ru yin ling wang tuo ba tian ci	1459320
+若口引氏	ruo kou yin shi	1458950
+三辅著姓	san fu zhu xing	1458580
+上谷公主	shang gu gong zhu	1458210
+始平公元孝矩	shi ping gong yuan xiao ju	1457840
+顺阳公主	shun yang gong zhu	1457470
+宋安公元景山	song an gong yuan jing shan	1457100
+太原公主	tai yuan gong zhu	1456730
+太原长公主	tai yuan zhang gong zhu	1456360
+拓跋绰立	tuo ba chuo li	1455990
+拓跋禄官	tuo ba lu guan	1455620
+拓跋涉圭	tuo ba she gui	1455250
+拓跋悉鹿	tuo ba xi lu	1454880
+万纽于氏	wan niu yu shi	1454510
+文明皇后冯有	wen ming huang hou feng you	1454140
+文宣叱奴皇后	wen xuan chi nu huang hou	1453770
+武帝阿史那皇后	wu di a shi na huang hou	1453400
+武邑公主	wu yi gong zhu	1453030
+西河公主	xi he gong zhu	1452660
+西河长公主	xi he zhang gong zhu	1452290
+咸阳王元禧	xian yang wang yuan xi	1451920
+鲜于世荣	xian yu shi rong	1451550
+襄城郡公主	xiang cheng jun gong zhu	1451180
+孝明皇帝元诩	xiao ming huang di yuan xu	1450810
+小蠕蠕公主	xiao ru ru gong zhu	1450440
+新兴公主	xin xing gong zhu	1450070
+新兴王拓跋俊	xin xing wang tuo ba jun	1449700
+阳平公主	yang ping gong zhu	1449330
+阳平王拓跋熙	yang ping wang tuo ba xi	1448960
+阳平幽王拓跋新成	yang ping you wang tuo ba xin cheng	1448590
+阳翟公主	yang zhai gong zhu	1448220
+义安长公主	yi an zhang gong zhu	1447850
+乙弗库根	yi fu ku gen	1447480
+义归公主	yi gui gong zhu	1447110
+永昌庄王拓跋健	yong chang zhuang wang tuo ba jian	1446740
+永富公主	yong fu gong zhu	1446370
+尉迟炽繁	yu chi chi fan	1446000
+尉迟俟兜	yu chi si dou	1445630
+尉迟真檀	yu chi zhen tan	1445260
+宇文黑獭	yu wen hei ta	1444890
+宇文洛生	yu wen luo sheng	1444520
+宇文菩提	yu wen pu ti	1444150
+宇文什肥	yu wen shen fei	1443780
+宇文神庆	yu wen shen qing	1443410
+宇文元宝	yu wen yuan bao	1443040
+元皇后李氏	yuan huang hou li shi	1442670
+长孙绍远	zhang sun shao yuan	1442300
+章武敬王拓跋太洛	zhang wu jing wang tuo ba tai luo	1441930
+赵郡灵王元干	zhao jun ling wang yuan gan	1441560
+赵王拓跋深	zhao wang tuo ba shen	1441190
+安贫求道	an pin qiu dao	1440820
+霸道悦君	ba dao yue jun	1440450
+罢酒励君	ba jiu li jun	1440080
+半面之交	ban mian zhi jiao	1439710
+葆申笞王	bao shen chi wang	1439340
+报书申志	bao shu shen zhi	1438970
+悲歌诀别	bei ge jue bie	1438600
+悲恸尸冢	bei tong shi zhong	1438230
+闭门投辖	bi men tou xia	1437860
+避世金马	bi shi jin ma	1437490
+比食侏儒	bi shi zhu ru	1437120
+辩言好色	bian yan hao se	1436750
+辩冤免死	bian yuan mian si	1436380
+秉公报恩	bing gong bao en	1436010
+丙吉问牛	bing ji wen niu	1435640
+病免家居	bing mian jia ju	1435270
+病危易篑	bing wei yi kui	1434900
+伯乐荐贤	bo le jian xian	1434530
+伯牙移情	bo ya yi qing	1434160
+步尘追师	bu chen zhui shi	1433790
+不负童约	bu fu tong yue	1433420
+不敬当世	bu jing dang shi	1433050
+不惧惊雷	bu ju jing lei	1432680
+卜筮说教	bu shi shuo jiao	1432310
+不为咒诅	bu wei zhou zu	1431940
+不肖使楚	bu xiao shi chu	1431570
+布衣赴任	bu yi fu ren	1431200
+才女答难	cai nv da nan	1430830
+材与不材	cai yu bu cai	1430460
+蚕室被刑	can shi bei xing	1430090
+曹丕悼友	cao pi dao you	1429720
+曹氏书仓	cao shi shu cang	1429350
+曹植神思	cao zhi shen si	1428980
+曹植咏牛	cao zhi yong niu	1428610
+察言观行	cha yan guan xing	1428240
+掣肘谏君	che zhou jian jun	1427870
+程邈隶书	cheng miao li shu	1427500
+耻食周粟	chi shi zhou su	1427130
+杵臼之交	chu jiu zhi jiao	1426760
+楚狂歌凤	chu kuang ge feng	1426390
+春服舞雩	chun fu wu yu	1426020
+刺股勋志	ci gu xun zhi	1425650
+辞官自责	ci guan zi ze	1425280
+赐画授意	ci hua shou yi	1424910
+辞激彭宠	ci ji peng chong	1424540
+辞激贤士	ci ji xian shi	1424170
+刺客弃刀	ci ke qi dao	1423800
+慈明论士	ci ming lun shi	1423430
+此中多有	ci zhong duo you	1423060
+慈主慰仆	ci zhu wei pu	1422690
+大说遭困	da shuo zao kun	1422320
+大笑绝缨	da xiao jue ying	1421950
+带经而锄	dai jing er chu	1421580
+代拟长门	dai ni chang men	1421210
+啖枣弃妇	dan zao qi fu	1420840
+丹朱之比	dan zhu zhi bi	1420470
+德化稚心	de hua zhi xin	1420100
+殿斥君命	dian chi jun ming	1419730
+殿堂折槛	dian tang zhe kan	1419360
+定亲阿娇	ding qin a jiao	1418990
+东阁延贤	dong ge yan xian	1418620
+东观续史	dong guan xu shi	1418250
+东郭待诏	dong guo dai zhao	1417880
+斗酒只鸡	dou jiu zhi ji	1417510
+断识古文	duan shi gu wen	1417140
+断织劝学	duan zhi quan xue	1416770
+多言何益	duo yan he yi	1416400
+二班怀文	er ban huai wen	1416030
+儿妾屏语	er qie ping yu	1415660
+法礼分明	fa li fen ming	1415290
+梵呗唱经	fan bai chang jing	1414920
+放马寻途	fang ma xun tu	1414550
+飞笔成赋	fei bi cheng fu	1414180
+赋歌瓠子	fu ge hu zi	1413810
+傅嘏识人	fu gu shi ren	1413440
+复局无误	fu ju wu wu	1413070
+服虔注书	fu qian zhu shu	1412700
+赴任访贤	fu ren fang xian	1412330
+腐儒正气	fu ru zheng qi	1411960
+负薪行歌	fu xin xing ge	1411590
+高官妻怨	gao guan qi yuan	1411220
+高阳八龙	gao yang ba long	1410850
+高祖论功	gao zu lun gong	1410480
+贡公弹冠	gong gong tan guan	1410110
+佝偻承蜩	gou lou cheng tiao	1409740
+关尹教射	guan yin jiao she	1409370
+贵病难医	gui bing nan yi	1409000
+归骸天地	gui hai tian di	1408630
+酣歌大风	han ge da feng	1408260
+汉武幽情	han wu you qing	1407890
+濠上之辩	hao shang zhi bian	1407520
+呵壁问天	he bi wen tian	1407150
+何氏之庐	he shi zhi lu	1406780
+后羿丧射	hou yi sang she	1406410
+胡广之名	hu guang zhi ming	1406040
+虎口阿谀	hu kou e yu	1405670
+护粮固本	hu liang gu ben	1405300
+虎穴虎子	hu xue hu zi	1404930
+画地学书	hua di xue shu	1404560
+华王优劣	hua wang you lie	1404190
+怀刺寻贤	huai ci xun xian	1403820
+怀铅提椠	huai qian ti qian	1403450
+怀肉自责	huai rou zi ze	1403080
+怀友伤质	huai you shang zhi	1402710
+黄石传书	huang shi chuan shu	1402340
+黄宪人望	huang xian ren wang	1401970
+秽宝不受	hui bao bu shou	1401600
+挥金防堕	hui jin fang duo	1401230
+慧童谈月	hui tong tan yue	1400860
+诲贼诫子	hui zei jie zi	1400490
+惠子救生	hui zi jiu sheng	1400120
+火中识材	huo zhong shi cai	1399750
+纪昌练功	ji chang lian gong	1399380
+击鼓辱曹	ji gu ru cao	1399010
+嵇康锻铁	ji kang duan tie	1398640
+寂寞投阁	ji mo tou ge	1398270
+讥诮说客	ji qiao shui ke	1397900
+价等武库	jia deng wu ku	1397530
+谏君勤政	jian jun qin zheng	1397160
+教子谄事	jiao zi chan shi	1396790
+借石喻冤	jie shi yu yuan	1396420
+精思学书	jing si xue shu	1396050
+九江渡虎	jiu jiang du hu	1395680
+旧袍求升	jiu pao qiu sheng	1395310
+拒充牺牛	ju chong xi niu	1394940
+拒娶王女	ju qu wang nv	1394570
+居士受瓠	ju shi shou hu	1394200
+绝妙好辞	jue miao hao ci	1393830
+骏马报德	jun ma bao de	1393460
+孔壁尚书	kong bi shang shu	1393090
+孔李世家	kong li shi jia	1392720
+孔门不官	kong men bu guan	1392350
+口不论人	kou bu lun ren	1391980
+口下卅城	kou xia sa cheng	1391610
+狂人独行	kuang ren du xing	1391240
+困陈砺志	kun chen li zhi	1390870
+老莱童心	lao lai tong xin	1390500
+老牛舐犊	lao niu shi du	1390130
+丽娟买笑	li juan mai xiao	1389760
+利人谓巧	li ren wei qiao	1389390
+离位谋政	li wei mou zheng	1389020
+礼迎缝掖	li ying feng ye	1388650
+礼葬君马	li zang jun ma	1388280
+梁园盛会	liang yuan sheng hui	1387910
+裂织教子	lie zhi jiao zi	1387540
+列子失技	lie zi shi ji	1387170
+临池习书	lin chi xi shu	1386800
+灵悟杀机	ling wu sha ji	1386430
+龙珠报讯	long zhu bao xun	1386060
+鲁殿灵光	lu dian ling guang	1385690
+鲁肃指囷	lu su zhi qun	1385320
+论经夺席	lun jing duo xi	1384950
+论经折角	lun jing zhe jiao	1384580
+囵囹收徒	lun ling shou tu	1384210
+落甑识材	luo zeng shi cai	1383840
+吕安题凤	lv an ti feng	1383470
+马工枚速	ma gong mei su	1383100
+马融爱乐	ma rong ai yue	1382730
+买官铜臭	mai guan tong xiu	1382360
+埋名求学	mai ming qiu xue	1381990
+麦秀悲殷	mai xiu bei yin	1381620
+美食服丧	mei shi fu sang	1381250
+孟公惊座	meng gong jing zuo	1380880
+孟母三徙	meng mu san xi	1380510
+蒙冤注书	meng yuan zhu shu	1380140
+迷经忘麦	mi jing wang mai	1379770
+迷途问津	mi tu wen jin	1379400
+妙言日食	miao yan ri shi	1379030
+庙垣风波	miao yuan feng bo	1378660
+民怨石言	min yuan shi yan	1378290
+明镜盟约	ming jing meng yue	1377920
+鸣琴而治	ming qin er zhi	1377550
+墨子驳谬	mo zi bo miu	1377180
+谋和将相	mou he jiang xiang	1376810
+谋施赛马	mou shi sai ma	1376440
+谋说韩信	mou shuo han xin	1376070
+穆生归隐	mu sheng gui yin	1375700
+牧豕听经	mu shi ting jing	1375330
+暮夜却金	mu ye que jin	1374960
+纳才善用	na cai shan yong	1374590
+宁戚讴歌	ning qi ou ge	1374220
+牛鼎烹鸡	niu ding peng ji	1373850
+牛山嘲君	niu shan chao jun	1373480
+弄玉乘凤	nong yu cheng feng	1373110
+潘勖策命文	pan xu ce ming wen	1372740
+贫士叹禄	pin shi tan lu	1372370
+蒲草学识	pu cao xue shi	1372000
+乞火曹参	qi huo cao shen	1371630
+棋理通圣	qi li tong sheng	1371260
+欹器之叹	qi qi zhi tan	1370890
+潜夫疾世	qian fu ji shi	1370520
+潜思论衡	qian si lun heng	1370150
+巧解吴蜀	qiao jie wu shu	1369780
+巧语解嘲	qiao yu jie chao	1369410
+琴觅知音	qin mi zhi yin	1369040
+秦青饯歌	qin qing jian ge	1368670
+庆吊不行	qing diao bu xing	1368300
+穷达两叹	qiong da liang tan	1367930
+穷追论辩	qiong zhui lun bian	1367560
+去织拔葵	qu zhi ba kui	1367190
+劝教有方	quan jiao you fang	1366820
+劝君秉烛	quan jun bing zhu	1366450
+染丝之叹	ran si zhi tan	1366080
+任末诫徒	ren mo jie tu	1365710
+仁者必勇	ren zhe bi yong	1365340
+汝南月旦	ru nan yue dan	1364970
+入圈击彘	ru quan ji zhi	1364600
+入室操戈	ru shi cao ge	1364230
+儒乡乏儒	ru xiang fa ru	1363860
+孺子不戏	ru zi bu xi	1363490
+阮籍放达	ruan ji fang da	1363120
+阮瑀逃官	ruan yu tao guan	1362750
+赛马论御	sai ma lun yu	1362380
+三具能书	san ju neng shu	1362010
+山鸡舞镜	shan ji wu jing	1361640
+善哉瞿所	shan zai qu suo	1361270
+伤骥负重	shang ji fu zhong	1360900
+赏乐忘味	shang le wang wei	1360530
+少年辩才	shao nian bian cai	1360160
+舍家弃身	she jia qi shen	1359790
+舍子诛盗	she zi zhu dao	1359420
+神刀割秽	shen dao ge hui	1359050
+神马西来	shen ma xi lai	1358680
+圣师梦奠	sheng shi meng dian	1358310
+圣贤受窘	sheng xian shou jiong	1357940
+圣贤知心	sheng xian zhi xin	1357570
+声震朝野	sheng zhen chao ye	1357200
+识蔽求真	shi bi qiu zhen	1356830
+拾尘惑孔	shi chen huo kong	1356460
+士贵于王	shi gui yu wang	1356090
+侍护以诚	shi hu yi cheng	1355720
+师旷调琴	shi kuang tiao qin	1355350
+十吏书函	shi li shu han	1354980
+十年一赋	shi nian yi fu	1354610
+使蜀识蛙	shi shu shi wa	1354240
+矢志书史	shi zhi shu shi	1353870
+守孝失形	shou xiao shi xing	1353500
+守正不斜	shou zheng bu xie	1353130
+竖碑正字	shu bei zheng zi	1352760
+束帛赎马	shu bo shu ma	1352390
+书谏逐客	shu jian zhu ke	1352020
+说诗解颐	shuo shi jie yi	1351650
+宋登龙门	song deng long men	1351280
+宿店识美	su dian shi mei	1350910
+缩食待客	suo shi dai ke	1350540
+太常罪妻	tai chang zui qi	1350170
+太子难换	tai zi nan huan	1349800
+叹息陨身	tan xi yun shen	1349430
+汤武之辩	tang wu zhi bian	1349060
+天地为棺	tian di wei guan	1348690
+天寒道死	tian han dao si	1348320
+天象之辨	tian xiang zhi bian	1347950
+铁窗讽诵	tie chuang feng song	1347580
+听诵舌耕	ting song she geng	1347210
+庭议焚书	ting yi fen shu	1346840
+庭院悬鱼	ting yuan xuan yu	1346470
+同类相荐	tong lei xiang jian	1346100
+徒木示信	tu mu shi xin	1345730
+万石父子	wan shi fu zi	1345360
+婉言辞辇	wan yan ci nian	1344990
+亡羊悲思	wang yang bei si	1344620
+为君数罪	wei jun shu zui	1344250
+危胜累卵	wei sheng lei luan	1343880
+为师察徒	wei shi cha tu	1343510
+为师请命	wei shi qing ming	1343140
+为相辞鱼	wei xiang ci yu	1342770
+闻过欣然	wen guo xin ran	1342400
+文姬之才	wen ji zhi cai	1342030
+文翁化俗	wen weng hua su	1341660
+问一得三	wen yi de san	1341290
+闻音落泪	wen yin luo lei	1340920
+卧冰求鱼	wo bing qiu yu	1340550
+卧虎强项	wo hu qiang xiang	1340180
+卧雪吞毡	wo xue tun zhan	1339810
+武帝凌云	wu di ling yun	1339440
+吴宫教阵	wu gong jiao zhen	1339070
+五经纷纶	wu jing fen lun	1338700
+五经无双	wu jing wu shuang	1338330
+五日京兆	wu ri jing zhao	1337960
+戏言牛刀	xi yan niu dao	1337590
+下榻徐稚	xia ta xu zhi	1337220
+下座为贵	xia zuo wei gui	1336850
+闲居不朝	xian ju bu chao	1336480
+仙舟济河	xian zhou ji he	1336110
+相伴隐居	xiang ban yin ju	1335740
+乡居傲相	xiang ju ao xiang	1335370
+相如题柱	xiang ru ti zhu	1335000
+萧何举将	xiao he ju jiang	1334630
+晓喻太守	xiao yu tai shou	1334260
+笑子索骥	xiao zi suo ji	1333890
+心交知己	xin jiao zhi ji	1333520
+行楚救宋	xing chu jiu song	1333150
+行酒诛吕	xing jiu zhu lv	1332780
+行途更误	xing tu geng wu	1332410
+行义灭亲	xing yi mie qin	1332040
+许劭评操	xu shao ping cao	1331670
+许身抵债	xu shen di zhai	1331300
+悬梁苦读	xuan liang ku du	1330930
+宣室聆教	xuan shi ling jiao	1330560
+学宫拒王	xue gong ju wang	1330190
+延年荐妹	yan nian jian mei	1329820
+扬诺求欢	yang nuo qiu huan	1329450
+扬雄改志	yang xiong gai zhi	1329080
+杨修才智	yang xiu cai zhi	1328710
+杨子护狗	yang zi hu gou	1328340
+羊子弃金	yang zi qi jin	1327970
+谒主哭丧	ye zhu ku sang	1327600
+蚁穿宝珠	yi chuan bao zhu	1327230
+依法治郡	yi fa zhi jun	1326860
+一钱太守	yi qian tai shou	1326490
+以诗谏主	yi shi jian zhu	1326120
+遗嗣清白	yi si qing bai	1325750
+以速易缓	yi su yi huan	1325380
+衣污不怒	yi wu bu nu	1325010
+以巫治巫	yi wu zhi wu	1324640
+以战喻政	yi zhan yu zheng	1324270
+隐士狂态	yin shi kuang tai	1323900
+永巷囚歌	yong xiang qiu ge	1323530
+踊责屦贱	yong ze ju jian	1323160
+佣作求书	yong zuo qiu shu	1322790
+幼帝明察	you di ming cha	1322420
+游说长君	you shui zhang jun	1322050
+幽王绝唱	you wang jue chang	1321680
+语诫子侄	yu jie zi zhi	1321310
+狱书雄辩	yu shu xiong bian	1320940
+与文同存	yu wen tong cun	1320570
+寓言谏王	yu yan jian wang	1320200
+狱中求师	yu zhong qiu shi	1319830
+袁安卧雪	yuan an wo xue	1319460
+怨曲题扇	yuan qu ti shan	1319090
+原宪甘贫	yuan xian gan pin	1318720
+越年践约	yue nian jian yue	1318350
+载道东归	zai dao dong gui	1317980
+凿璧偷光	zao bi tou guang	1317610
+责徒避怒	ze tu bi nu	1317240
+展禽三黜	zhan qin san chu	1316870
+章草鸣世	zhang cao ming shi	1316500
+张敞画眉	zhang chang hua mei	1316130
+张纲埋轮	zhang gang mai lun	1315760
+掌故受书	zhang gu shou shu	1315390
+张汤劾鼠	zhang tang he shu	1315020
+蒸饭成粥	zheng fan cheng zhou	1314650
+郑家奴婢	zheng jia nu bi	1314280
+智捕群贼	zhi bu qun zei	1313910
+知臣为忠	zhi chen wei zhong	1313540
+知当世务	zhi dang shi wu	1313170
+智对折辱	zhi dui she ru	1312800
+智救乳母	zhi jiu ru mu	1312430
+治学左传	zhi xue zuo zhuan	1312060
+至言诫帝	zhi yan jie di	1311690
+知音共鸣	zhi yin gong ming	1311320
+志宰天下	zhi zai tian xia	1310950
+终军弃繻	zhong jun qi ru	1310580
+终军请缨	zhong jun qing ying	1310210
+中郎飞白	zhong lang fei bai	1309840
+重农利民	zhong nong li min	1309470
+仲宣眉落	zhong xuan mei luo	1309100
+诸葛之驴	zhu ge zhi lv	1308730
+祝酒解忧	zhu jiu jie you	1308360
+著书覆瓿	zhu shu fu bu	1307990
+庄周贷粟	zhuang zhou dai su	1307620
+卓茂解马	zhuo mao jie ma	1307250
+子贡崇师	zi gong chong shi	1306880
+子夏制冠	zi xia zhi guan	1306510
+子云奇字	zi yun qi zi	1306140
+自责教化	zi ze jiao hua	1305770
+奏书新语	zou shu xin yu	1305400
+作碑无愧	zuo bei wu kui	1305030
+作法自敝	zuo fa zi bi	1304660
+作佣谏兄	zuo yong jian xiong	1304290
+阿尔布巴	a er bu ba	1303920
+阿尔吉善	a er ji shan	1303550
+阿尔松阿	a er song a	1303180
+阿尔通阿	a er tong a	1302810
+安费扬古	an fei yang gu	1302440
+昂邦章京	ang bang zhang jing	1302070
+奥巴贝勒	ao ba bei le	1301700
+北白川能久	bei bai chuan neng jiu	1301330
+博硕克图汗	bo shuo ke tu han	1300960
+策妄达什	ce wang da shen	1300590
+策妄札卜	ce wang zha bu	1300220
+察珲多尔济	cha hui duo er ji	1299850
+长谷川好道	chang gu chuan hao dao	1299480
+慈和皇太后	ci he huang tai hou	1299110
+聪古图格格	cong gu tu ge ge	1298740
+大策凌敦多卜	da ce ling dun duo bu	1298370
+大策零敦多布	da ce ling dun duo bu	1298000
+大岛久直	da dao jiu zhi	1297630
+大岛义昌	da dao yi chang	1297260
+大寺安纯	da si an chun	1296890
+达瓦党阿	da wa dang a	1296520
+东果格格	dong guo ge ge	1296150
+敦哲格格	dun zhe ge ge	1295780
+额尔景额	e er jing e	1295410
+额勒登保	e le deng bao	1295040
+额勒登额	e le deng e	1294670
+恩格德尔	en ge de er	1294300
+费阿拉城	fei a la cheng	1293930
+伏见贞爱	fu jian zhen ai	1293560
+噶尔丹丹衷	ga er dan dan zhong	1293190
+噶勒藏多尔济	ga le cang duo er ji	1292820
+古尔布什	gu er bu shi	1292450
+广略贝勒	guang lue bei le	1292080
+黄金山炮台	huang jin shan pao tai	1291710
+皇舆全图	huang yu quan tu	1291340
+九白之贡	jiu bai zhi gong	1290970
+坤舆全图	kun yu quan tu	1290600
+赖和木图拉	lai he mu tu la	1290230
+立见尚文	li jian shang wen	1289860
+辽南条约	liao nan tiao yue	1289490
+罗卜藏扎什	luo bu cang zha shen	1289120
+莽古济格格	mang gu ji ge ge	1288750
+梅勒章京	mei le zhang jing	1288380
+穆尔哈齐	mu er ha qi	1288010
+嫩哲格格	nen zhe ge ge	1287640
+钦定西藏章程	qin ding xi zang zhang cheng	1287270
+全州和约	quan zhou he yue	1286900
+仁宪皇太后	ren xian huang tai hou	1286530
+三方布置策	san fang bu zhi ce	1286160
+色布腾巴尔珠尔	se bu teng ba er zhu er	1285790
+色布腾巴勒珠尔	se bu teng ba le zhu er	1285420
+山地元治	shan di yuan zhi	1285050
+山根信成	shan gen xin cheng	1284680
+淑勒贝勒	shu le bei le	1284310
+索诺木策凌	suo nuo mu ce ling	1283940
+乌尔古岱	wu er gu dai	1283570
+乌碣岩大战	wu jie yan da zhan	1283200
+乌兰巴雅尔	wu lan ba ya er	1282830
+雅尔哈齐	ya er ha qi	1282460
+野津道贯	ye jin dao guan	1282090
+伊东祐亨	yi dong you heng	1281720
+意希嘉措	yi xi jia cuo	1281350
+椅子山炮台	yi zi shan pao tai	1280980
+皂埠嘴炮台	zao bu zui pao tai	1280610
+扎拉丰阿	zha la feng a	1280240
+珠尔默特策布登	zhu er mo te ce bu deng	1279870
+珠尔默特那木札勒	zhu er mo te na mu zha le	1279500
+佐久间左马太	zuo jiu jian zuo ma tai	1279130
+鏚钺秬鬯	qi yue ju chang	1278760
+彤弓虎贲	tong gong hu ben	1278390
+单绕曲裾	dan rao qu ju	1278020
+方心曲领	fang xin qu ling	1277650
+飞燕衔泥	fei yan xian ni	1277280
+福建汉服天下	fu jian han fu tian xia	1276910
+黼秀长安	fu xiu chang an	1276540
+高腰襦裙	gao yao ru qun	1276170
+汉风时装	han feng shi zhuang	1275800
+汉服杏猫网	han fu xing mao wang	1275430
+稷下论坛	ji xia lun tan	1275060
+六合一统帽	lu he yi tong mao	1274690
+齐腰襦裙	qi yao ru qun	1274320
+双绕及地曲裾	shuang rao ji di qu ju	1273950
+双绕曲裾	shuang rao qu ju	1273580
+雅韵华章	ya yun hua zhang	1273210
+衤曳衤散	yi ye yi san	1272840
+鱼尾曲裾	yu wei qu ju	1272470
+月蝶飞坊	yue die fei fang	1272100
+朱子深衣	zhu zi shen yi	1271730
+阿布凯和尔吉库	a bu kai he er ji ku	1271360
+阿布凯茂林	a bu kai mao lin	1270990
+阿尔哈图	a er ha tu	1270620
+阿哈旦老獾	a ha dan lao huan	1270250
+阿喇善阿噶	a la shan a ga	1269880
+阿玛哈额莫克	a ma ha e mo ke	1269510
+阿纳呼占	a na hu zhan	1269140
+安巴毕西棱	an ba bi xi leng	1268770
+安巴额图珲	an ba e tu hun	1268400
+安巴玲谷	an ba ling gu	1268030
+安巴灵武	an ba ling wu	1267660
+敖克多礼宜尔哈	ao ke duo li yi er ha	1267290
+敖勒多尔	ao le duo er	1266920
+敖勒和硕比	ao le he shuo bi	1266550
+敖莫西玛玛	ao mo xi ma ma	1266180
+巴彦沃西晖	ba yan wo xi hui	1265810
+博充奥沃赫	bo chong ao wo he	1265440
+博多衡奥	bo duo heng ao	1265070
+博吉利宜尔哈	bo ji li yi er ha	1264700
+步勒默齐特	bu le mo qi te	1264330
+布雅里墨尔根	bu ya li mo er gen	1263960
+布颜代额附	bu yan dai e fu	1263590
+布耶楚克	bu ye chu ke	1263220
+车勒库车	che le ku che	1262850
+绰勒果罗科	chuo le guo luo ke	1262480
+绰勒果罗科比	chuo le guo luo ke bi	1262110
+绰勒和罗孔额	chuo le he luo kong e	1261740
+绰奇前奔颅	chuo qi qian ben lu	1261370
+达巴里沃新比	da ba li wo xin bi	1261000
+戴尔佳戴佳	dai er jia dai jia	1260630
+德克济克	de ke ji ke	1260260
+德色勒克	de se le ke	1259890
+德泽生赵尔	de ze sheng zhao er	1259520
+杜尔根基特	du er gen ji te	1259150
+厄尔必和	e er bi he	1258780
+额尔德克	e er de ke	1258410
+额尔德里乌西哈	e er de li wu xi ha	1258040
+额尔德蒙额	e er de meng e	1257670
+额尔德谟	e er de mo	1257300
+额尔登布	e er deng bu	1256930
+鄂尔和岱	e er he dai	1256560
+鄂福和鄂哈	e fu he e ha	1256190
+恩特和谟	en te he mo	1255820
+法富尔申比	fa fu er shen bi	1255450
+法士尚阿	fa shi shang a	1255080
+法士申比	fa shi shen bi	1254710
+费雅思哈	fei ya si ha	1254340
+费扬塔珲	fei yang ta hun	1253970
+丰克里宜尔哈	feng ke li yi er ha	1253600
+佛尔果充	fo er guo chong	1253230
+佛尔果楚科	fo er guo chu ke	1252860
+傅成达班	fu cheng da ban	1252490
+富苏里宜尔哈	fu su li yi er ha	1252120
+富诸隆阿	fu zhu long a	1251750
+噶博西罕	ga bo xi han	1251380
+噶布喇巴图鲁	ga bu la ba tu lu	1251010
+噶尔宾阿	ga er bin a	1250640
+格博克勒甄比	ge bo ke le zhen bi	1250270
+格布阿勒济喀	ge bu a le ji ka	1249900
+格冈肯敖布	ge gang ken ao bu	1249530
+葛勒达苏	ge le da su	1249160
+格勒莫尔甄比	ge le mo er zhen bi	1248790
+更甘图吉	geng gan tu ji	1248420
+更济佟阿	geng ji tong a	1248050
+龚克里宜尔哈	gong ke li yi er ha	1247680
+果尔勒斯	guo er le si	1247310
+郭罗玛法	guo luo ma fa	1246940
+郭罗妈妈	guo luo ma ma	1246570
+果齐司珲	guo qi si hun	1246200
+果西楚喀	guo xi chu ka	1245830
+哈尔额敦	ha er e dun	1245460
+哈季兰比	ha ji lan bi	1245090
+哈克萨哈东基	ha ke sa ha dong ji	1244720
+哈拉布哈	ha la bu ha	1244350
+罕吉拉锦	han ji la jin	1243980
+罕札博勒果	han zha bo le guo	1243610
+何和礼额驸	he he li e fu	1243240
+和吉里宜尔哈	he ji li yi er ha	1242870
+和其坤宜尔哈	he qi kun yi er ha	1242500
+和准宜尔哈	he zhun yi er ha	1242130
+胡尔哈剌	hu er ha la	1241760
+瑚图里丰生札喇芬	hu tu li feng sheng zha la fen	1241390
+瑚图里宜敏比	hu tu li yi min bi	1241020
+瑚图玲阿	hu tu ling a	1240650
+瑚渥坤比	hu wo kun bi	1240280
+黄乌罗特	huang wu luo te	1239910
+吉尔坤比	ji er kun bi	1239540
+吉勒玛尔甄比	ji le ma er zhen bi	1239170
+吉勒塔珲	ji le ta hun	1238800
+吉勒塔吉勒塔	ji le ta ji le ta	1238430
+吉勒塔里纽沃里	ji le ta li niu wo li	1238060
+吉勒图堪	ji le tu kan	1237690
+吉勒章阿	ji le zhang a	1237320
+嘉布塔拉	jia bu ta la	1236950
+喀达喇库	ka da la ku	1236580
+喀喀奔比	ka ka ben bi	1236210
+康塔尔琛比	kang ta er chen bi	1235840
+克里叶特	ke li ye te	1235470
+礼喇丰阿	li la feng a	1235100
+玛克塔充	ma ke ta chong	1234730
+孟克宜勒	meng ke yi le	1234360
+孟勒吉勒	meng le ji le	1233990
+墨尔迪勒	mo er di le	1233620
+墨尔济吉特	mo er ji ji te	1233250
+墨尔奇特	mo er qi te	1232880
+墨尔哲勒	mo er zhe le	1232510
+牧笃里茂林	mu du li mao lin	1232140
+牧费宜尔哈	mu fei yi er ha	1231770
+牧克德克	mu ke de ke	1231400
+牧克登布	mu ke deng bu	1231030
+牧克屯比	mu ke tun bi	1230660
+牧克乌西哈	mu ke wu xi ha	1230290
+纳穆绰科	na mu chuo ke	1229920
+能丹宜尔哈	neng dan yi er ha	1229550
+尼充宜尔哈	ni chong yi er ha	1229180
+尼堪巴图禄	ni kan ba tu lu	1228810
+纽瓦尔吉噶司哈	niu wa er ji ga si ha	1228440
+纽望阿瑁	niu wang a mao	1228070
+纽望甘谷	niu wang gan gu	1227700
+帕勒塔里	pa le ta li	1227330
+齐布松敖	qi bu song ao	1226960
+奇那宜尔哈	qi na yi er ha	1226590
+琼古里宜尔哈	qiong gu li yi er ha	1226220
+萨比佛尔果纯	sa bi fo er guo chun	1225850
+萨秉阿敖尔和	sa bing a ao er he	1225480
+萨秉阿参彻	sa bing a can che	1225110
+萨布当阿	sa bu dang a	1224740
+僧吉里宜尔哈	seng ji li yi er ha	1224370
+沙浑沙礼	sha hun sha li	1224000
+沙里甘追	sha li gan zhui	1223630
+善彦布勒翰	shan yan bu le han	1223260
+舒彻里宜尔哈	shu che li yi er ha	1222890
+舒舒勒栋阿	shu shu le dong a	1222520
+舒宜尔哈	shu yi er ha	1222150
+硕翁科罗	shuo weng ke luo	1221780
+硕翁科罗巴固鲁	shuo weng ke luo ba gu lu	1221410
+松阿宜尔哈	song a yi er ha	1221040
+松果备巴图鲁	song guo bei ba tu lu	1220670
+松克里宜尔哈	song ke li yi er ha	1220300
+苏瓦彦雅达纳	su wa yan ya da na	1219930
+苏完瓜尔佳	su wan gua er jia	1219560
+索尼巴克什	suo ni ba ke shen	1219190
+索宁巴图鲁	suo ning ba tu lu	1218820
+唐乌勒特	tang wu le te	1218450
+特博勤比	te bo qin bi	1218080
+图里宜琛比	tu li yi chen bi	1217710
+屯多阿克敦	tun duo a ke dun	1217340
+屯多吉尔占	tun duo ji er zhan	1216970
+翁库玛法	weng ku ma fa	1216600
+乌尔衮阿	wu er gun a	1216230
+乌尔衮色布真	wu er gun se bu zhen	1215860
+吴尔佳齐	wu er jia qi	1215490
+乌库妈妈	wu ku ma ma	1215120
+乌勒黑苏	wu le hei su	1214750
+伍哲布勒	wu zhe bu le	1214380
+喜达棱比	xi da leng bi	1214010
+奚尔佳奚赫特	xi er jia xi he te	1213640
+西尔拉特	xi er la te	1213270
+希福巴克什	xi fu ba ke shen	1212900
+喜吉尔珲	xi ji er hun	1212530
+希克特里	xi ke te li	1212160
+西林觉罗	xi lin jue luo	1211790
+喜特珲比	xi te hun bi	1211420
+页博充额	ye bo chong e	1211050
+页博肯哈哈	ye bo ken ha ha	1210680
+叶赫朱玛喇	ye he zhu ma la	1210310
+宜博诺比	yi bo nuo bi	1209940
+伊尔根觉罗	yi er gen jue luo	1209570
+宜勒达蒙阿	yi le da meng a	1209200
+伊勒根觉罗	yi le gen jue luo	1208830
+宜齐芬涅贺	yi qi fen nie he	1208460
+宜齐司浑	yi qi si hun	1208090
+宜齐喜阿库	yi qi xi a ku	1207720
+札博笃杭阿	zha bo du hang a	1207350
+札克萨喀	zha ke sa ka	1206980
+札勒甘果勒敏	zha le gan guo le min	1206610
+朱成额巴图鲁	zhu cheng e ba tu lu	1206240
+诸尔刚阿	zhu er gang a	1205870
+褚库巴图鲁	zhu ku ba tu lu	1205500
+卓博喇库宜尔哈	zhuo bo la ku yi er ha	1205130
+卓克陀达	zhuo ke tuo da	1204760
+哀平帝苻丕	ai ping di fu pi	1204390
+哀王沮渠牧犍	ai wang ju qu mu jian	1204020
+安德王高延宗	an de wang gao yan zong	1203650
+安定王元朗	an ding wang yuan lang	1203280
+北海王慕容超	bei hai wang mu rong chao	1202910
+孛兰合剌孙	bei lan he la sun	1202540
+蔡叔度姬度	cai shu du ji du	1202170
+蔡仲姬胡	cai zhong ji hu	1201800
+曹成公姬负刍	cao cheng gong ji fu chu	1201430
+曹戴伯姬苏	cao dai bo ji su	1201060
+曹悼公姬午	cao dao gong ji wu	1200690
+曹宫伯姬侯	cao gong bo ji hou	1200320
+曹共公姬襄	cao gong gong ji xiang	1199950
+曹桓公姬终生	cao huan gong ji zhong sheng	1199580
+曹惠公姬兕	cao hui gong ji si	1199210
+曹靖公姬露	cao jing gong ji lu	1198840
+曹穆公姬武	cao mu gong ji wu	1198470
+曹平公姬须	cao ping gong ji xu	1198100
+曹叔姬振铎	cao shu ji zhen duo	1197730
+曹太伯姬脾	cao tai bo ji pi	1197360
+曹文公姬寿	cao wen gong ji shou	1196990
+曹武公姬胜	cao wu gong ji sheng	1196620
+曹僖公姬夷	cao xi gong ji yi	1196250
+曹襄公姬野	cao xiang gong ji ye	1195880
+曹孝伯姬云	cao xiao bo ji yun	1195510
+曹宣公姬强	cao xuan gong ji qiang	1195140
+曹夷伯姬喜	cao yi bo ji xi	1194770
+曹隐公姬通	cao yin gong ji tong	1194400
+曹幽伯姬强	cao you bo ji qiang	1194030
+曹昭公姬班	cao zhao gong ji ban	1193660
+曹仲君姬平	cao zhong jun ji ping	1193290
+曹庄公姬夕姑	cao zhuang gong ji xi gu	1192920
+长广王元晔	chang guang wang yuan ye	1192550
+长宁侯张祚	chang ning hou zhang zuo	1192180
+朝觐贡献	chao jin gong xian	1191810
+陈哀公妫弱	chen ai gong gui ruo	1191440
+陈成公妫午	chen cheng gong gui wu	1191070
+陈废帝陈伯宗	chen fei di chen bo zong	1190700
+陈共公妫朔	chen gong gong gui shuo	1190330
+陈胡公妫满	chen hu gong gui man	1189960
+陈怀公妫柳	chen huai gong gui liu	1189590
+陈桓公妫鲍	chen huan gong gui bao	1189220
+陈惠公妫吴	chen hui gong gui wu	1188850
+陈厉公妫佗	chen li gong gui tuo	1188480
+陈灵公妫平国	chen ling gong gui ping guo	1188110
+陈留王曹奂	chen liu wang cao huan	1187740
+陈闵公妫越	chen min gong gui yue	1187370
+陈穆公妫款	chen mu gong gui kuan	1187000
+陈平公妫燮	chen ping gong gui xie	1186630
+陈申公妫犀侯	chen shen gong gui xi hou	1186260
+陈慎公妫圉戎	chen shen gong gui yu rong	1185890
+陈文公妫圉	chen wen gong gui yu	1185520
+陈武公妫灵	chen wu gong gui ling	1185150
+陈僖公妫孝	chen xi gong gui xiao	1184780
+陈相公妫皋羊	chen xiang gong gui gao yang	1184410
+陈孝公妫突	chen xiao gong gui tu	1184040
+陈宣公妫杵臼	chen xuan gong gui chu jiu	1183670
+陈夷公妫说	chen yi gong gui shuo	1183300
+陈幽公妫宁	chen you gong gui ning	1182930
+陈庄公妫林	chen zhuang gong gui lin	1182560
+成公张茂	cheng gong zhang mao	1182190
+承天后耶律普速完	cheng tian hou ye lv pu su wan	1181820
+称制海迷失后	cheng zhi hai mi shi hou	1181450
+称制乃马真后	cheng zhi nai ma zhen hou	1181080
+楚灵王熊熊围	chu ling wang xiong xiong wei	1180710
+楚穆王熊商臣	chu mu wang xiong shang chen	1180340
+楚平王熊弃疾	chu ping wang xiong qi ji	1179970
+楚顷襄王熊横	chu qing xiang wang xiong heng	1179600
+楚昭王熊珍	chu zhao wang xiong zhen	1179230
+楚庄王熊侣	chu zhuang wang xiong lv	1178860
+大清创建者	da qing chuang jian zhe	1178490
+带兵攻打明朝	dai bing gong da ming chao	1178120
+悼公张天锡	dao gong zhang tian xi	1177750
+德宗耶律大石	de zong ye lv da shi	1177380
+帝昺赵昺	di bing zhao bing	1177010
+东海王元晔	dong hai wang yuan ye	1176640
+对外相继	dui wai xiang ji	1176270
+二世皇帝嬴胡亥	er shi huang di ying hu hai	1175900
+废帝元钦	fei di yuan qin	1175530
+福王朱由菘	fu wang zhu you song	1175160
+改国号大清	gai guo hao da qing	1174790
+改元崇德	gai yuan chong de	1174420
+感天后萧塔不烟	gan tian hou xiao ta bu yan	1174050
+高祖苻健	gao zu fu jian	1173680
+高祖刘暠	gao zu liu gao	1173310
+高祖孟知祥	gao zu meng zhi xiang	1172940
+高祖石勒	gao zu shi le	1172570
+高祖杨隆演	gao zu yang long yan	1172200
+高祖姚兴	gao zu yao xing	1171830
+恭懿王王延政	gong yi wang wang yan zheng	1171460
+海陵王萧昭文	hai ling wang xiao zhao wen	1171090
+海阳王石弘	hai yang wang shi hong	1170720
+汉少帝刘辨	han shao di liu bian	1170350
+和帝萧宝融	he di xiao bao rong	1169980
+后金第二代君主	hou jin di er dai jun zhu	1169610
+后主李势	hou zhu li shi	1169240
+后主刘鋹	hou zhu liu chang	1168870
+后主乞伏暮末	hou zhu qi fu mu mo	1168500
+后主萧琮	hou zhu xiao cong	1168130
+后主姚泓	hou zhu yao hong	1167760
+桓宗李纯祐	huan zong li chun you	1167390
+黄帝公孙轩辕	huang di gong sun xuan yuan	1167020
+惠帝王延钧	hui di wang yan jun	1166650
+惠懿帝高云	hui yi di gao yun	1166280
+惠宗李秉常	hui zong li bing chang	1165910
+济北王慕容泓	ji bei wang mu rong hong	1165540
+继后金汗位	ji hou jin han wei	1165170
+监国拖雷	jian guo tuo lei	1164800
+建康公段业	jian kang gong duan ye	1164430
+建康公吕隆	jian kang gong lv long	1164060
+将西部边界	jiang xi bu bian jie	1163690
+节闵帝元恭	jie min di yuan gong	1163320
+晋哀侯姬光	jin ai hou ji guang	1162950
+晋成侯姬服人	jin cheng hou ji fu ren	1162580
+晋出公姬骄	jin chu gong ji jiao	1162210
+晋悼公姬周	jin dao gong ji zhou	1161840
+晋定公姬午	jin ding gong ji wu	1161470
+晋鄂侯姬郗	jin e hou ji xi	1161100
+晋恭帝司马德文	jin gong di si ma de wen	1160730
+晋侯姬燮	jin hou ji xie	1160360
+晋桓公姬邤	jin huan gong ji xin	1159990
+晋惠公姬夷吾	jin hui gong ji yi wu	1159620
+晋景公姬据	jin jing gong ji ju	1159250
+晋静公姬俱酒	jin jing gong ji ju jiu	1158880
+晋敬公姬凿	jin jing gong ji zao	1158510
+晋靖侯姬宜臼	jin jing hou ji yi jiu	1158140
+晋康帝司马岳	jin kang di si ma yue	1157770
+晋厉公姬寿曼	jin li gong ji shou man	1157400
+晋厉侯姬福	jin li hou ji fu	1157030
+晋烈公姬止	jin lie gong ji zhi	1156660
+晋灵公姬夷皋	jin ling gong ji yi gao	1156290
+晋闵公姬缗	jin min gong ji mian	1155920
+晋穆侯姬费王	jin mu hou ji fei wang	1155550
+晋平公姬彪	jin ping gong ji biao	1155180
+晋顷公姬去疾	jin qing gong ji qu ji	1154810
+晋殇叔姬殇叔	jin shang shu ji shang shu	1154440
+晋唐叔姬虞	jin tang shu ji yu	1154070
+晋文侯姬仇	jin wen hou ji chou	1153700
+晋武侯姬宁族	jin wu hou ji ning zu	1153330
+晋僖侯姬司徒	jin xi hou ji si tu	1152960
+晋献侯姬籍	jin xian hou ji ji	1152590
+晋孝侯姬平	jin xiao hou ji ping	1152220
+晋小子姬小子	jin xiao zi ji xiao zi	1151850
+晋幽公姬抑	jin you gong ji yi	1151480
+晋昭公姬夷	jin zhao gong ji yi	1151110
+晋昭侯姬伯	jin zhao hou ji bo	1150740
+敬悼公张玄靓	jing dao gong zhang xuan liang	1150370
+敬帝萧方智	jing di xiao fang zhi	1150000
+敬烈公张重华	jing lie gong zhang chong hua	1149630
+景王秃发偄檀	jing wang tu fa ru tan	1149260
+景宗王曦	jing zong wang xi	1148890
+开封公慕容详	kai feng gong mu rong xiang	1148520
+康王秃发利鹿孤	kang wang tu fa li lu gu	1148150
+康宗王昶	kang zong wang chang	1147780
+会稽王孙亮	kuai ji wang sun liang	1147410
+扩张至锦州	kuo zhang zhi jin zhou	1147040
+凉公李歆	liang gong li xin	1146670
+梁末帝朱瑱	liang mo di zhu zhen	1146300
+辽穆宗耶律璟	liao mu zong ye lv jing	1145930
+辽天祚帝耶律延禧	liao tian zuo di ye lv yan xi	1145560
+烈宗刘聪	lie zong liu cong	1145190
+烈宗慕容实	lie zong mu rong shi	1144820
+烈祖李昇	lie zu li sheng	1144450
+烈祖慕容儁	lie zu mu rong jun	1144080
+烈祖乞伏国仁	lie zu qi fu guo ren	1143710
+烈祖秃发乌孤	lie zu tu fa wu gu	1143340
+灵帝吕纂	ling di lv zuan	1142970
+鲁哀公姬将	lu ai gong ji jiang	1142600
+鲁成公姬黑肱	lu cheng gong ji hei gong	1142230
+鲁悼公姬宁	lu dao gong ji ning	1141860
+鲁定公姬宋	lu ding gong ji song	1141490
+鲁共公姬奋	lu gong gong ji fen	1141120
+鲁公姬伯禽	lu gong ji bo qin	1140750
+鲁桓公姬允	lu huan gong ji yun	1140380
+鲁惠公姬弗湟	lu hui gong ji fu huang	1140010
+鲁景公姬偃	lu jing gong ji yan	1139640
+鲁康公姬屯	lu kang gong ji tun	1139270
+鲁考公姬酋	lu kao gong ji qiu	1138900
+鲁厉公姬擢	lu li gong ji zhuo	1138530
+鲁闵公姬开	lu min gong ji kai	1138160
+鲁闵公姬启	lu min gong ji qi	1137790
+鲁穆公姬显	lu mu gong ji xian	1137420
+鲁平公姬叔	lu ping gong ji shu	1137050
+鲁顷公姬仇	lu qing gong ji chou	1136680
+鲁魏公姬费	lu wei gong ji fei	1136310
+鲁文公姬贾	lu wen gong ji jia	1135940
+鲁文公姬兴	lu wen gong ji xing	1135570
+鲁武公姬敖	lu wu gong ji ao	1135200
+鲁僖公姬申	lu xi gong ji shen	1134830
+鲁献公姬具	lu xian gong ji ju	1134460
+鲁襄公姬午	lu xiang gong ji wu	1134090
+鲁孝公姬夷宫	lu xiao gong ji yi gong	1133720
+鲁宣公姬妥	lu xuan gong ji tuo	1133350
+鲁炀公姬熙	lu yang gong ji xi	1132980
+鲁懿公姬戏	lu yi gong ji xi	1132610
+鲁隐公姬息	lu yin gong ji xi	1132240
+鲁幽公姬宰	lu you gong ji zai	1131870
+鲁元公姬嘉	lu yuan gong ji jia	1131500
+鲁昭公姬稠	lu zhao gong ji chou	1131130
+鲁真公姬濞	lu zhen gong ji bi	1130760
+鲁庄公姬同	lu zhuang gong ji tong	1130390
+忙哥撒儿	mang ge sa er	1130020
+名皇太极	ming huang tai ji	1129650
+明景帝朱祁钰	ming jing di zhu qi yu	1129280
+明王韩山童	ming wang han shan tong	1128910
+明宣帝朱瞻基	ming xuan di zhu zhan ji	1128540
+摩河罗峻	mo he luo jun	1128170
+末主苻崇	mo zhu fu chong	1127800
+末主李睍	mo zhu li xian	1127430
+末主耶律直鲁古	mo zhu ye lv zhi lu gu	1127060
+南安王拓跋余	nan an wang tuo ba yu	1126690
+内外闻奏	nei wai wen zou	1126320
+宁远一线	ning yuan yi xian	1125950
+平康王赫连定	ping kang wang he lian ding	1125580
+齐哀公吕不辰	qi ai gong lv bu chen	1125210
+杞哀公阈路	qi ai gong yu lu	1124840
+齐成公吕脱	qi cheng gong lv tuo	1124470
+杞出公敕	qi chu gong chi	1124100
+杞悼公成	qi dao gong cheng	1123730
+齐悼公吕阳生	qi dao gong lv yang sheng	1123360
+齐丁公吕及	qi ding gong lv ji	1122990
+齐癸公吕慈母	qi gui gong lv ci mu	1122620
+齐胡公吕静	qi hu gong lv jing	1122250
+杞桓公姑容	qi huan gong gu rong	1121880
+齐桓公吕小白	qi huan gong lv xiao bai	1121510
+齐桓公田午	qi huan gong tian wu	1121140
+齐惠公吕元	qi hui gong lv yuan	1120770
+杞简公春	qi jian gong chun	1120400
+齐简公吕王	qi jian gong lv wang	1120030
+齐景公吕杵臼	qi jing gong lv chu jiu	1119660
+齐康公吕贷	qi kang gong lv dai	1119290
+齐厘公吕禄甫	qi li gong lv lu fu	1118920
+齐厉公吕无忌	qi li gong lv wu ji	1118550
+齐灵公吕球	qi ling gong lv qiu	1118180
+杞闵公维	qi min gong wei	1117810
+齐闵王田地	qi min wang tian di	1117440
+杞平公麓	qi ping gong lu	1117070
+齐平公吕骜	qi ping gong lv ao	1116700
+齐顷公吕无野	qi qing gong lv wu ye	1116330
+齐太公吕尚	qi tai gong lv shang	1115960
+齐文公吕赤	qi wen gong lv chi	1115590
+杞文公益姑	qi wen gong yi gu	1115220
+齐武公吕寿	qi wu gong lv shou	1114850
+杞僖公遂	qi xi gong sui	1114480
+齐献公吕山	qi xian gong lv shan	1114110
+齐襄公吕诸儿	qi xiang gong lv zhu er	1113740
+齐襄王田法章	qi xiang wang tian fa zhang	1113370
+杞孝公匄	qi xiao gong gai	1113000
+齐孝公吕昭	qi xiao gong lv zhao	1112630
+齐宣公吕积	qi xuan gong lv ji	1112260
+齐宣王田辟彊	qi xuan wang tian pi jiang	1111890
+齐晏孺子吕晏孺子	qi yan ru zi lv yan ru zi	1111520
+齐乙公吕得	qi yi gong lv de	1111150
+齐懿公吕商人	qi yi gong lv shang ren	1110780
+杞隐公乞	qi yin gong qi	1110410
+齐昭公吕潘	qi zhao gong lv pan	1110040
+齐庄公吕购	qi zhuang gong lv gou	1109670
+齐庄公吕光	qi zhuang gong lv guang	1109300
+秦二世嬴胡亥	qin er shi ying hu hai	1108930
+秦惠文王赢驷	qin hui wen wang ying si	1108560
+秦景公嬴后伯车	qin jing gong ying hou bo che	1108190
+秦康公嬴弘	qin kang gong ying hong	1107820
+秦穆公嬴任好	qin mu gong ying ren hao	1107450
+秦王赫连昌	qin wang he lian chang	1107080
+秦孝文王嬴柱	qin xiao wen wang ying zhu	1106710
+秦昭襄王嬴则	qin zhao xiang wang ying ze	1106340
+秦庄襄王嬴子楚	qin zhuang xiang wang ying zi chu	1105970
+清德宗载湉	qing de zong zai tian	1105600
+清穆宗载淳	qing mu zong zai chun	1105230
+清仁宗颙琰	qing ren zong yong yan	1104860
+清圣祖玄烨	qing sheng zu xuan ye	1104490
+清世宗胤禛	qing shi zong yin zhen	1104120
+清文宗奕詝	qing wen zong yi zhu	1103750
+清宣宗旻宁	qing xuan zong min ning	1103380
+仁宗耶律夷列	ren zong ye lv yi lie	1103010
+少主刘粲	shao zhu liu can	1102640
+赦段兴智	she duan xing zhi	1102270
+沈阳北陵	shen yang bei ling	1101900
+神宗李遵顼	shen zong li zun xu	1101530
+世祖赫连勃勃	shi zu he lian bo bo	1101160
+始祖李特	shi zu li te	1100790
+世祖刘旻	shi zu liu min	1100420
+世祖慕容垂	shi zu mu rong chui	1100050
+庶人朱友珪	shu ren zhu you gui	1099680
+蜀昭烈帝刘备	shu zhao lie di liu bei	1099310
+宋成公王臣	song cheng gong wang chen	1098940
+宋悼公购由	song dao gong gou you	1098570
+宋丁公申	song ding gong shen	1098200
+宋恭帝赵显	song gong di zhao xian	1097830
+宋共公瑕	song gong gong xia	1097460
+宋桓公御说	song huan gong yu shuo	1097090
+宋惠公间见	song hui gong jian jian	1096720
+宋景公头曼	song jing gong tou man	1096350
+宋厉公鲋祀	song li gong fu si	1095980
+宋闵公共	song min gong gong	1095610
+宋闵公捷	song min gong jie	1095240
+宋穆公和	song mu gong he	1094870
+宋辟公辟兵	song pi gong pi bing	1094500
+宋平公成	song ping gong cheng	1094130
+宋殇公与夷	song shang gong yu yi	1093760
+宋太宗赵炅	song tai zong zhao jiong	1093390
+宋太宗赵匡义	song tai zong zhao kuang yi	1093020
+宋微仲衍	song wei zhong yan	1092650
+宋微子启	song wei zi qi	1092280
+宋文公鲍革	song wen gong bao ge	1091910
+宋武公司空	song wu gong si kong	1091540
+宋僖公举	song xi gong ju	1091170
+宋襄公兹甫	song xiang gong zi fu	1090800
+宋孝宗赵昚	song xiao zong zhao shen	1090430
+宋休公田	song xiu gong tian	1090060
+宋宣公力	song xuan gong li	1089690
+宋炀公熙	song yang gong xi	1089320
+宋元公佐	song yuan gong zuo	1088950
+宋昭公杵臼	song zhao gong chu jiu	1088580
+宋昭公特	song zhao gong te	1088210
+宋庄公冯	song zhuang gong ping	1087840
+隋恭帝杨侑	sui gong di yang you	1087470
+隋越王杨侗	sui yue wang yang dong	1087100
+泰定帝也孙铁木儿	tai ding di ye sun tie mu er	1086730
+太宗苻登	tai zong fu deng	1086360
+太宗李雄	tai zong li xiong	1085990
+太祖吕光	tai zu lv guang	1085620
+太祖石虎	tai zu shi hu	1085250
+太祖完颜阿骨打	tai zu wan yan a gu da	1084880
+太祖姚苌	tai zu yao chang	1084510
+太祖朱全忠	tai zu zhu quan zhong	1084140
+唐顺宗李诵	tang shun zong li song	1083770
+唐王朱聿钅粤	tang wang zhu yu jin yue	1083400
+唐尧放勋	tang yao fang xun	1083030
+唐懿宗李漼	tang yi zong li cui	1082660
+唐昭宣帝李柷	tang zhao xuan di li zhu	1082290
+唐中宗李哲	tang zhong zong li zhe	1081920
+魏安王假	wei an wang jia	1081550
+魏安王圉	wei an wang yu	1081180
+魏安僖王圉	wei an xi wang yu	1080810
+卫成公姬郑	wei cheng gong ji zheng	1080440
+卫成侯姬速	wei cheng hou ji su	1080070
+卫戴公姬申	wei dai gong ji shen	1079700
+卫悼公姬黔	wei dao gong ji qian	1079330
+威帝慕容冲	wei di mu rong chong	1078960
+卫定公姬臧	wei ding gong ji zang	1078590
+魏高贵乡公曹髦	wei gao gui xiang gong cao mao	1078220
+卫怀公姬宜	wei huai gong ji yi	1077850
+卫怀君姬嗣君	wei huai jun ji si jun	1077480
+卫桓公姬完	wei huan gong ji wan	1077110
+卫惠公姬朔	wei hui gong ji shuo	1076740
+卫敬公姬弗	wei jing gong ji fu	1076370
+卫康侯姬康	wei kang hou ji kang	1076000
+卫康叔姬封	wei kang shu ji feng	1075630
+卫灵公姬元	wei ling gong ji yuan	1075260
+卫穆公姬速	wei mu gong ji su	1074890
+魏齐王曹芳	wei qi wang cao fang	1074520
+卫殇公姬秋	wei shang gong ji qiu	1074150
+卫绍王完颜永济	wei shao wang wan yan yong ji	1073780
+卫慎公姬颓	wei shen gong ji tui	1073410
+卫声公姬训	wei sheng gong ji xun	1073040
+卫文公姬毁	wei wen gong ji hui	1072670
+卫武公姬共伯	wei wu gong ji gong bo	1072300
+卫献公姬衍	wei xian gong ji yan	1071930
+卫襄公姬恶	wei xiang gong ji e	1071560
+卫宣公姬晋	wei xuan gong ji jin	1071190
+卫懿公姬赤	wei yi gong ji chi	1070820
+卫昭公姬纠	wei zhao gong ji jiu	1070450
+卫庄公姬蒯聩	wei zhuang gong ji kuai kui	1070080
+卫庄公姬扬	wei zhuang gong ji yang	1069710
+卫子君姬角	wei zi jun ji jiao	1069340
+文成帝冯跋	wen cheng di feng ba	1068970
+文帝元宝炬	wen di yuan bao ju	1068600
+温王李重茂	wen wang li zhong mao	1068230
+文昭王乞伏炽盘	wen zhao wang qi fu chi pan	1067860
+乌程侯孙皓	wu cheng hou sun hao	1067490
+武后武曌	wu hou wu zhao	1067120
+武肃王钱缪	wu su wang qian miu	1066750
+武宣王沮渠蒙逊	wu xuan wang ju qu meng xun	1066380
+武元王乞伏乾归	wu yuan wang qi fu qian gui	1066010
+武则天武曌	wu ze tian wu zhao	1065640
+熙宗完颜亶	xi zong wan yan dan	1065270
+鲜卑乞氏	xian bei qi shi	1064900
+献武帝慕容德	xian wu di mu rong de	1064530
+献宗李德旺	xian zong li de wang	1064160
+襄公李安全	xiang gong li an quan	1063790
+孝静帝元善见	xiao jing di yuan shan jian	1063420
+孝文帝萧岿	xiao wen di xiao kui	1063050
+孝武帝元脩	xiao wu di yuan xiu	1062680
+孝昭帝高演	xiao zhao di gao yan	1062310
+孝庄大玉儿	xiao zhuang da yu er	1061940
+新兴王石袛	xin xing wang shi di	1061570
+宣帝萧察	xuan di xiao cha	1061200
+宣发号令	xuan fa hao ling	1060830
+宣宗完颜珣	xuan zong wan yan xun	1060460
+燕召公姬奭	yan zhao gong ji shi	1060090
+燕昭王姬平	yan zhao wang ji ping	1059720
+义阳王石鉴	yi yang wang shi jian	1059350
+毅宗李谅祚	yi zong li liang zuo	1058980
+英武帝刘继元	ying wu di liu ji yuan	1058610
+永嘉王萧庄	yong jia wang xiao zhuang	1058240
+幽帝慕容暐	you di mu rong wei	1057870
+幽公李期	you gong li qi	1057500
+幼主阿速温和吉八	you zhu a su wen he ji ba	1057130
+幼主高恒	you zhu gao heng	1056760
+鬱林王萧昭业	yu lin wang xiao zhao ye	1056390
+虞舜重华	yu shun chong hua	1056020
+禹姒文命	yu si wen ming	1055650
+豫章王萧栋	yu zhang wang xiao dong	1055280
+元定宗贵由	yuan ding zong gui you	1054910
+元公张实	yuan gong zhang shi	1054540
+元明宗和世瓎	yuan ming zong he shi la	1054170
+元宁宗懿璘质班	yuan ning zong yi lin zhi ban	1053800
+元英宗硕德八剌	yuan ying zong shuo de ba la	1053430
+元宗李璟	yuan zong li jing	1053060
+掌传驿所需	zhang chuan yi suo xu	1052690
+掌道教事	zhang dao jiao shi	1052320
+掌佛教事	zhang fo jiao shi	1051950
+昭成帝拓跋什翼键	zhao cheng di tuo ba shi yi jian	1051580
+赵代王嘉	zhao dai wang jia	1051210
+赵王慕容麟	zhao wang mu rong lin	1050840
+昭文帝慕容熙	zhao wen di mu rong xi	1050470
+昭武帝冯弘	zhao wu di feng hong	1050100
+赵主刘曜	zhao zhu liu yao	1049730
+郑哀公姬易	zheng ai gong ji yi	1049360
+郑成公姬婨	zheng cheng gong ji lun	1048990
+郑悼公姬费	zheng dao gong ji fei	1048620
+郑定公姬宁	zheng ding gong ji ning	1048250
+郑共公姬丑	zheng gong gong ji chou	1047880
+郑简公姬嘉	zheng jian gong ji jia	1047510
+郑君姬乙	zheng jun ji yi	1047140
+郑厉公姬突	zheng li gong ji tu	1046770
+郑灵公姬夷	zheng ling gong ji yi	1046400
+郑穆公姬兰	zheng mu gong ji lan	1046030
+郑繻公姬骀	zheng ru gong ji dai	1045660
+郑声公姬胜	zheng sheng gong ji sheng	1045290
+郑文公姬踕	zheng wen gong ji jie	1044920
+郑武公姬掘突	zheng wu gong ji jue tu	1044550
+郑僖公姬恽	zheng xi gong ji yun	1044180
+郑献公姬虿	zheng xian gong ji chai	1043810
+郑襄公姬坚	zheng xiang gong ji jian	1043440
+郑幽公姬已	zheng you gong ji yi	1043070
+郑昭公姬祭仲	zheng zhao gong ji zhai zhong	1042700
+郑庄公姬寐生	zheng zhuang gong ji mei sheng	1042330
+只儿斡带	zhi er wo dai	1041960
+忠成公张骏	zhong cheng gong zhang jun	1041590
+中宗李寿	zhong zong li shou	1041220
+中宗慕容盛	zhong zong mu rong sheng	1040850
+周哀王姬去疾	zhou ai wang ji qu ji	1040480
+周安王姬骄	zhou an wang ji jiao	1040110
+周悼王姬猛	zhou dao wang ji meng	1039740
+周共王姬繄扈	zhou gong wang ji yi hu	1039370
+周桓王姬林	zhou huan wang ji lin	1039000
+周惠王姬阆	zhou hui wang ji lang	1038630
+周静帝宇文阐	zhou jing di yu wen chan	1038260
+周敬王姬匄	zhou jing wang ji gai	1037890
+周康王姬钊	zhou kang wang ji zhao	1037520
+周考王姬嵬	zhou kao wang ji wei	1037150
+周釐王姬胡齐	zhou li wang ji hu qi	1036780
+周烈王姬喜	zhou lie wang ji xi	1036410
+周穆王姬满	zhou mu wang ji man	1036040
+周慎靓王姬定	zhou shen jing wang ji ding	1035670
+周思王姬叔	zhou si wang ji shu	1035300
+周太祖宇文泰	zhou tai zu yu wen tai	1034930
+周威烈王姬午	zhou wei lie wang ji wu	1034560
+周显王姬扁	zhou xian wang ji bian	1034190
+周孝闵帝	zhou xiao min di	1033820
+周孝闵帝宇文觉	zhou xiao min di yu wen jue	1033450
+周孝王姬辟方	zhou xiao wang ji pi fang	1033080
+周懿王姬囏	zhou yi wang ji jian	1032710
+周夷王姬燮	zhou yi wang ji xie	1032340
+周元王姬仁	zhou yuan wang ji ren	1031970
+周昭王姬瑕	zhou zhao wang ji xia	1031600
+周贞定王姬介	zhou zhen ding wang ji jie	1031230
+周庄王姬佗	zhou zhuang wang ji tuo	1030860
+诸色目官职	zhu se mu guan zhi	1030490
+朱聿钅粤	zhu yu jin yue	1030120
+颛顼姜烈山	zhuan xu jiang lie shan	1029750
+庄宗李存勖	zhuang zong li cun xu	1029380
+难养生论	nan yang sheng lun	1029010
+并辞谢节	bing ci xie jie	1028640
+并奏腾内臣外交	bing zou teng nei chen wai jiao	1028270
+曹参以功封平阳侯	cao can yi gong feng ping yang hou	1027900
+常称叹暠	chang cheng tan gao	1027530
+次子叔兴	ci zi shu xing	1027160
+次子仲兴	ci zi zhong xing	1026790
+存先世之后	cun xian shi zhi hou	1026420
+逮至战国	dai zhi zhan guo	1026050
+当高阳世	dang gao yang shi	1025680
+而不伐其善	er bu fa qi shan	1025310
+二养子嵩嗣	er yang zi song si	1024940
+封曹侠于邾	feng cao xia yu zhu	1024570
+封费亭侯	feng fei ting hou	1024200
+暠后为司徒	gao hou wei si tu	1023830
+汉高祖之起	han gao zu zhi qi	1023460
+汉相国参之后	han xiang guo can zhi hou	1023090
+好进达贤能	hao jin da xian neng	1022720
+弘农张奂	hong nong zhang huan	1022350
+桓帝即位	huan di ji wei	1021980
+或家于沛	huo jia yu pei	1021610
+笺自外来	jian zi wai lai	1021240
+节笑而受之	jie xiao er shou zhi	1020870
+皆致位公卿	jie zhi wei gong qing	1020500
+今日为公	jin ri wei gong	1020130
+历事四帝未尝有过	li shi si di wei chang you guo	1019760
+邻人有亡豕者	lin ren you wang shi zhe	1019390
+陆终之子曰安	lu zhong zhi zi yue an	1019020
+莫能审其生出本末	mo neng shen qi sheng chu ben mo	1018650
+乃曹常侍恩也	nai cao chang shi en ye	1018280
+乃寝暠奏	nai qin gao zou	1017910
+南阳延固张温	nan yang yan gu zhang wen	1017540
+沛国谯人也	pei guo qiao ren ye	1017170
+其所称荐	qi suo cheng jian	1016800
+其先出于黄帝	qi xian chu yu huang di	1016430
+迁至中常侍大长秋	qian zhi zhong chang shi da chang qiu	1016060
+请免官治罪	qing mian guan zhi zui	1015690
+若陈留虞放边韶	ruo chen liu yu fang bian shao	1015320
+三嵩生太祖	san song sheng tai zu	1014950
+少除黄门从官	shao chu huang men cong guan	1014580
+世袭爵土	shi xi jue tu	1014210
+豕主人大惭	shi zhu ren da can	1013840
+顺帝即位	shun di ji wei	1013470
+司马彪续汉书曰	si ma biao xu han shu yue	1013100
+送所认豕	song suo ren shi	1012730
+素以仁厚称	su yi ren hou cheng	1012360
+所不当为	suo bu dang wei	1011990
+太子特亲爱腾	tai zi te qin ai teng	1011620
+太祖一名吉利	tai zu yi ming ji li	1011250
+腾不以介意	teng bu yi jie yi	1010880
+腾书不出	teng shu bu chu	1010510
+腾应其选	teng ying qi xuan	1010140
+腾之行事	teng zhi xing shi	1009770
+腾字季兴	teng zi ji xing	1009400
+王沈魏书曰	wang shen wei shu yue	1009030
+为楚所灭	wei chu suo mie	1008660
+为小黄门	wei xiao huang men	1008290
+武帝纪太祖武皇帝	wu di ji tai zu wu huang di	1007920
+一桓帝世	yi huan di shi	1007550
+诣门认之	yi men ren zhi	1007180
+以腾先帝旧臣	yi teng xian di jiu chen	1006810
+以为暠得事上之节	yi wei gao de shi shang zhi jie	1006440
+饮食赏赐与觽有异	yin shi shang ci yu wei you yi	1006070
+颍川堂溪典等	ying chuan tang xi dian deng	1005700
+与节豕相类	yu jie shi xiang lei	1005330
+与于盟会	yu yu meng hui	1004960
+在省闼三十余年	zai sheng ta san shi yu nian	1004590
+长子伯兴	zhang zi bo xing	1004220
+至今适嗣国于容城	zhi jin shi si guo yu rong cheng	1003850
+终无所毁伤	zhong wu suo hui shang	1003480
+忠孝彰着	zhong xiao zhang zhe	1003110
+追尊腾曰高皇帝	zhui zun teng yue gao huang di	1002740
+子孙分流	zi sun fen liu	1002370
+丁香叱拨	ding xiang chi bo	1002000
+滑州龙子	hua zhou long zi	1001630
+黄门四骏	huang men si jun	1001260
+雷首良马	lei shou liang ma	1000890
+太原异马	tai yuan yi ma	1000520
+唐太宗十骥	tang tai zong shi ji	1000150
+桃花叱拨	tao hua chi bo	1000000
+元佑三马	yuan you san ma	1000000
+周穆王八骏	zhou mu wang ba jun	1000000
