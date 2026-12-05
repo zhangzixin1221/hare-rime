@@ -36,7 +36,7 @@ jobs:
           python tools/gen_meme.py
           python tools/gen_terms.py
 
-      - name: 抓热榜并重建热词库
+      - name: 抓官媒要闻并重建事件词库
         run: python tools/gen_hot.py
 
       - name: 词典自检

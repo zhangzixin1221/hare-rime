@@ -1,6 +1,6 @@
 # hare-rime
 
-给 [紫毫 Hare](https://hareime.com)（iOS 上的 Rime 输入法）用的 Rime 方案仓库：**雾凇拼音全量词库 + 网络梗词库 + 每天自动更新的热搜词**。
+给 [紫毫 Hare](https://hareime.com)（iOS 上的 Rime 输入法）用的 Rime 方案仓库：**雾凇拼音全量词库 + 网络梗词库 + 每天自动更新的官媒事件词**。
 
 紫毫可以直接把这个仓库当远程方案导入，并设成每天自动更新——仓库每天有新提交，手机上的词库就跟着更新。
 
@@ -8,7 +8,7 @@
 |---|---|---|
 | `cn_dicts/base` `ext` `tencent` `8105` `others` | 约 187 万 | 雾凇拼音全量，和紫毫内置方案同源同量级（含腾讯词向量 98 万条） |
 | `cn_dicts/meme.dict.yaml` | 514 | 网络梗、流行语、互联网黑话，人工整理，见 `data/memes.tsv` |
-| `cn_dicts/hot.dict.yaml` | 每日 10–40 | 微博 / 百度 / 头条 / 抖音 / B站 热榜清洗后当天热词，保留 30 天滚动 |
+| `cn_dicts/hot.dict.yaml` | 每日 20–60 | 新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻里，多家同时报的核心事件词，保留 30 天滚动 |
 | `cn_dicts/term_*.dict.yaml` | 2185 | 领域词库：船舶 259、海洋/水下/水声 157、工程数学与力学 183、编程运维 180、修图剪辑 146、番剧游戏 79、论文写作 54、校园职场生活 183、地名 547（国内，含学校与家乡区县）+ 403（国外） |
 | `cn_dicts/term_place_wanxiang.dict.yaml` | 13,211 | 万象地名库，砍到县级及以上，去重后并入 |
 | `cn_dicts/term_name_wanxiang.dict.yaml` | 24,810 | 万象名人、艺人名单 |
@@ -36,7 +36,7 @@
 
 > 导入的是独立方案，不动紫毫内置的雾凇拼音。想回退：切回内置「雾凇拼音」，把导入的仓库方案删掉即可。
 
-验证（键位按小鹤双拼）：打 `gw li` 出「给力」、`ji ni td mw` 出「鸡你太美」、`jntm` 应在「鸡你太美」一类梗词上；再打当天热搜词的双拼码看是否在首位。
+验证（键位按小鹤双拼）：打 `gw li` 出「给力」、`ji ni td mw` 出「鸡你太美」、`jntm` 应在「鸡你太美」一类梗词上；再打当天官媒事件词的双拼码看是否在首位。
 
 ---
 
@@ -46,11 +46,11 @@
 
 1. `tools/gen_meme.py`：`data/memes.tsv` → `cn_dicts/meme.dict.yaml`（幂等，没改清单就不会产生 diff）。
 2. `tools/gen_terms.py`：`data/terms/*.tsv` → `cn_dicts/term_*.dict.yaml`（同上，幂等）。
-3. `tools/gen_hot.py`：抓 5 个热榜 → 清洗 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
+3. `tools/gen_hot.py`：抓 5 家官媒要闻 → 多源共识抽事件词 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
 4. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，出错就不提交。
 5. 有变化才 commit + push；没变化就留空，手机上也不会白重部署一次。
 
-热词权重固定按名次给（名次越前权重越高，6,000,000–9,500,000），同一个词的权重不随天数变化，避免每天整表重排。
+热词权重按「几家官媒同时报 + 页面名次」算（6,000,000–9,500,000），4 家同报的事件排在 2 家前面；同一个词当天权重固定，不随天数变化。
 
 万象派生的三份词库（地名、人名、词频）**不在每日任务里**，只在万象发新版时手动重建：
 
@@ -86,23 +86,24 @@ python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flyp
 pip install -r requirements.txt
 python tools/gen_meme.py      # 生成梗词库
 python tools/gen_terms.py     # 生成领域词库
-python tools/gen_hot.py       # 抓热搜、生成热词库（需要能访问外网）
+python tools/gen_hot.py       # 抓官媒要闻、生成事件词库（需要能访问外网）
 python tools/check_dicts.py   # 自检，0 个错误才算过
 ```
 
-`tools/gen_hot.py --dry-run` 只打印统计不写文件；`--date 2026-12-03` 可固定日期复现。
+`tools/gen_hot.py --dry-run` 只打印统计不写文件；`--date 2026-12-05`、`--sources xinhua,people` 可固定日期 / 只跑指定官媒复现。
 
-`data/hot_blacklist.txt` 是手写黑名单：一行一个词，命中就既不进热词库，也会从 `data/hot_state.tsv` 滚动池里删掉，避免 30 天内反复出现。
+`data/hot_stopwords.txt` 是通用公文词停用表（中国、发展、建设这类天天上标题的词），`data/hot_blacklist.txt` 是人工黑名单：一行一个词，命中就既不进热词库，也会从 `data/hot_state.tsv` 滚动池里删掉，避免 30 天内反复出现。
 
 ---
 
 ## 已知限制
 
-- **热搜是新闻标题，不是词表。** 脚本把标题按标点/数字切成 2–8 字的段，用 jieba 词性剔掉带谓语的句子片段和数字量词残段，再丢掉现有词库里已有的词，只留新词；每天约 10–40 条能入词库，硬塞长标题只会让候选栏变脏。抓歪的词写进 `data/hot_blacklist.txt` 即可永久排除。
+- **官媒标题是新闻句子，不是词表。** 所以只做「多源共识」：同一个专名/名词性词条要在 ≥2 家官媒当天的要闻标题里出现才收（普通名词要 ≥3 家 + 至少 4 字，专名 ≥4 字起步），再用 jieba 词性剔掉动作词、半截词和通稿套话。每天约 20–60 条能入词库；硬塞长标题只会让候选栏变脏。抓歪的词写进 `data/hot_blacklist.txt` 即可永久排除。
+- **只覆盖官媒会写的事件。** 娱乐八卦、明星绯闻、网络流行语基本不会进这个库（那部分靠 `meme.dict.yaml` 人工维护）；官媒用的是规范表述，网络新造词也很少出现。
 - **拉丁字母/数字梗收不了**（yyds、city不city、3Q 之类）。Rime 词典的编码必须是拼音，这类词要单独做英文/缩写方案，本仓库没做。
 - **多音字**靠 pypinyin 词组注音，个别会错，用 `data/pinyin_overrides.tsv` 修。
 - **部署开销**：首次编译全量词库比较久；之后每天只重编热词词典，通常几秒到十几秒。
-- 热榜接口会变、会被限流。任一源失败只少那一份数据，五个源全挂则保留旧热词，不会把词库写坏。
+- 官媒页面会改版、会被限流。任一源失败只少那一份数据（共识门槛自动变高，宁少不乱），全部源失败则保留旧热词，不会把词库写坏。
 
 ---
 
