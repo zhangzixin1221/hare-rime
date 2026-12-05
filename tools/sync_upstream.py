@@ -26,7 +26,7 @@ def fetch(rel, dest):
     for attempt in range(5):
         try:
             req = urllib.request.Request(url, headers={
-                "User-Agent": "hare-rime-sync",
+                "User-Agent": "rime-dict-sync",
                 "Accept": "application/vnd.github.raw",
             })
             with urllib.request.urlopen(req, timeout=300) as r:
