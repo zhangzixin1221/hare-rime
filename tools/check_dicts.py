@@ -134,6 +134,16 @@ def main():
         if not os.path.exists(path):
             errors.append("schema_list 缺少 %s.schema.yaml" % name)
 
+    print("== 日常词优先 ==")
+    import apply_priority
+    bad_priority, per_file = apply_priority.process(check=True)
+    if bad_priority:
+        errors.append("有 %d 条非日常词压过日常词，跑 python tools/apply_priority.py" % bad_priority)
+        for k, v in sorted(per_file.items(), key=lambda kv: -kv[1])[:8]:
+            print("  BAD  %-32s %5d" % (k, v))
+    else:
+        print("  OK   没有非日常词压过日常词")
+
     print("\n结果：%d 个错误，%d 个警告" % (len(errors), len(warnings)))
     for e in errors[:60]:
         print("  [ERR]", e)

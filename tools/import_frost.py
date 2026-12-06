@@ -73,6 +73,8 @@ def main():
     convert("base.dict.yaml", "base", "基础词库（白霜 rime-frost）")
     if os.path.exists(os.path.join(SRC, "ext.dict.yaml")):
         convert("ext.dict.yaml", "ext", "扩展词库（白霜 rime-frost）")
+    import apply_priority
+    apply_priority.run()
     return 0
 
 

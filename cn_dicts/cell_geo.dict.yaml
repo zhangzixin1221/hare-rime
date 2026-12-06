@@ -18,27 +18,27 @@ columns:
 泥岩	ni yan	1999527
 晶胞	jing bao	1999054
 冷圈	leng quan	1998581
-冰碛	bing qi	1998108
-宇治	yu zhi	1997635
+冰碛	bing qi	42300
+宇治	yu zhi	34362
 测井	ce jing	1997162
 入渗	ru shen	1996689
 地质结构	di zhi jie gou	1996216
 泥质	ni zhi	1995743
 第四纪冰期	di si ji bing qi	1995270
-象岛	xiang dao	1994797
+象岛	xiang dao	321102
 地理遥感	di li yao gan	1994324
 历史地图集	li shi de tu ji	1993851
 岩性	yan xing	1993378
 地理数据库	di li shu ju ku	1992905
 新仙女木事件	xin xian nv mu shi jian	1992432
 地磁倒转	di ci dao zhuan	1991959
-粒雪	li xue	1991486
+粒雪	li xue	60066
 透镜体	tou jing ti	1991013
 盐沼	yan zhao	1990540
 储层	chu ceng	1990067
 阶地	jie di	1989594
 圆柱投影	yuan zhu tou ying	1989121
-冲沟	chong gou	1988648
+冲沟	chong gou	42318
 地球辐射	di qiu fu she	1988175
 群礁	qun jiao	1987702
 板块边界	ban kuai bian jie	1987229
@@ -52,7 +52,7 @@ columns:
 片岩	pian yan	1983445
 海洋性冰川	hai yang xing bing chuan	1982972
 凝结高度	ning jie gao du	1982499
-断陷	duan xian	1982026
+断陷	duan xian	38448
 反扭	fan niu	1981553
 合成波	he cheng bo	1981080
 基岩层	ji yan ceng	1980607
@@ -76,16 +76,16 @@ columns:
 固体地球	gu ti di qiu	1972093
 洪积扇	hong ji shan	1971620
 火山作用	huo shan zuo yong	1971147
-剧震	ju zhen	1970674
+剧震	ju zhen	84006
 泥流	ni liu	1970201
 应力积累	ying li ji lei	1969728
 等时线	deng shi xian	1969255
-海相	hai xiang	1968782
-湖相	hu xiang	1968309
+海相	hai xiang	111510
+湖相	hu xiang	226890
 曲流	qu liu	1967836
 形谷	xing gu	1967363
 岩崩	yan beng	1966890
-斑晶	ban jing	1966417
+斑晶	ban jing	46980
 捕虏体	bu lu ti	1965944
 城市蔓延	cheng shi man yan	1965471
 等距投影	deng ju tou ying	1964998
@@ -100,7 +100,7 @@ columns:
 粒雪盆	li xue pen	1960741
 面波	mian bo	1960268
 内地核	nei di he	1959795
-纹泥	wen ni	1959322
+纹泥	wen ni	74430
 矽卡岩	xi ka yan	1958849
 欣盖提	xin gai ti	1958376
 新构造	xin gou zao	1957903
@@ -155,7 +155,7 @@ columns:
 外地核	wai di he	1934726
 岩浆水	yan jiang shui	1934253
 月震仪	yue zhen yi	1933780
-雨极	yu ji	1933307
+雨极	yu ji	138834
 辫状河	bian zhuang he	1932834
 潮汐带	chao xi dai	1932361
 大地构造学	da di gou zao xue	1931888
@@ -174,7 +174,7 @@ columns:
 洪积物	hong ji wu	1925739
 环境灾害	huan jing zai hai	1925266
 会安古镇	hui an gu zhen	1924793
-加积	jia ji	1924320
+加积	jia ji	27666
 流水地貌	liu shui di mao	1923847
 内盖夫	nei gai fu	1923374
 逆冲断层	ni chong duan ceng	1922901
@@ -192,7 +192,7 @@ columns:
 岩石圈板块	yan shi quan ban kuai	1917225
 羊背石	yang bei shi	1916752
 折射面	zhe she mian	1916279
-志留	zhi liu	1915806
+志留	zhi liu	33732
 中天山	zhong tian shan	1915333
 自然电位	zi ran dian wei	1914860
 自然疫源地	zi ran yi yuan di	1914387
@@ -341,7 +341,7 @@ columns:
 新锡德尔湖	xin xi de er hu	1846748
 新鲜面	xin xian mian	1846275
 岩床	yan chuang	1845802
-岩基	yan ji	1845329
+岩基	yan ji	94626
 岩浆库	yan jiang ku	1844856
 遗迹群	yi ji qun	1844383
 犹太人居住区	you tai ren ju zhu qu	1843910
@@ -417,7 +417,7 @@ columns:
 堆积阶地	dui ji jie di	1810800
 钒矿	fan kuang	1810327
 钒酸盐	fan suan yan	1809854
-反象	fan xiang	1809381
+反象	fan xiang	56754
 方柱石	fang zhu shi	1808908
 非地带性	fei di dai xing	1808435
 分层设色法	fen ceng she se fa	1807962
@@ -498,7 +498,7 @@ columns:
 普林塞萨	pu lin sai sa	1772487
 气体色谱	qi ti se pu	1772014
 潜火山	qian huo shan	1771541
-潜蚀	qian shi	1771068
+潜蚀	qian shi	40122
 亲铁元素	qin tie yuan su	1770595
 亲铜元素	qin tong yuan su	1770122
 区域地质构造	qu yu di zhi gou zao	1769649
@@ -540,11 +540,11 @@ columns:
 行星风系	xing xing feng xi	1752621
 岩洞教堂	yan dong jiao tang	1752148
 岩脉	yan mai	1751675
-岩漆	yan qi	1751202
+岩漆	yan qi	29250
 厌恶性行业	yan wu xing hang ye	1750729
 阳象	yang xiang	1750256
 夷平面	yi ping mian	1749783
-阴象	yin xiang	1749310
+阴象	yin xiang	284958
 应变场	ying bian chang	1748837
 应用地理学	ying yong di li xue	1748364
 鱼复	yu fu	1747891
@@ -558,7 +558,7 @@ columns:
 震源动力学	zhen yuan dong li xue	1744107
 正地貌	zheng di mao	1743634
 中层状	zhong ceng zhuang	1743161
-中碛	zhong qi	1742688
+中碛	zhong qi	93816
 中心式喷发	zhong xin shi pen fa	1742215
 筑垒村	zhu lei cun	1741742
 转换波	zhuan huan bo	1741269

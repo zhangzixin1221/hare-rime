@@ -107,6 +107,8 @@ def main():
             print("   跳过示例：", skipped[:6])
 
     print("合计写入 %d 条" % total)
+    import apply_priority
+    apply_priority.run()
     return 0
 
 

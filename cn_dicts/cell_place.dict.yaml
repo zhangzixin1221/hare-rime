@@ -14,14 +14,14 @@ columns:
   - code
   - weight
 ...
-华师	hua shi	3000000
-大學	da xue	2999511
+华师	hua shi	52416
+大學	da xue	953262
 小北	xiao bei	2999022
 米处	mi chu	2998533
 福德	fu de	2998044
 点处	dian chu	2997555
-华兴	hua xing	2997066
-锦里	jin li	2996577
+华兴	hua xing	23400
+锦里	jin li	62784
 国博	guo bo	2996088
 没处	mei chu	2995599
 下沙	xia sha	2995110
@@ -33,9 +33,9 @@ columns:
 近江	jin jiang	2992176
 尚处	shang chu	2991687
 洪河	hong he	2991198
-泰达	tai da	2990709
+泰达	tai da	350586
 北碚	bei bei	2990220
-石溪	shi xi	2989731
+石溪	shi xi	597096
 美孚	mei fu	2989242
 沙村	sha cun	2988753
 涂山	tu shan	2988264
@@ -52,9 +52,9 @@ columns:
 亮处	liang chu	2982885
 五山	wu shan	2982396
 民治	min zhi	2981907
-和义	he yi	2981418
+和义	he yi	23490
 泥岗	ni gang	2980929
-口处	kou chu	2980440
+口处	kou chu	67230
 张士	zhang shi	2979951
 史图馆	shi tu guan	2979462
 金象	jin xiang	2978973
@@ -70,25 +70,25 @@ columns:
 南村	nan cun	2974083
 背荫河	bei yin he	2973594
 可处	ke chu	2973105
-小行	xiao xing	2972616
-奧運	ao yun	2972127
+小行	xiao xing	81918
+奧運	ao yun	38970
 鹅岭	e ling	2971638
 分洪区	fen hong qu	2971149
 霞浦	xia pu	2970660
-布吉	bu ji	2970171
+布吉	bu ji	54054
 北角	bei jiao	2969682
 花溪	hua xi	2969193
-万盛	wan sheng	2968704
-光达	guang da	2968215
+万盛	wan sheng	23238
+光达	guang da	91800
 码处	ma chu	2967726
 单处	dan chu	2967237
 彭头山	peng tou shan	2966748
-機場	ji chang	2966259
+機場	ji chang	73350
 卡坦岛	ka tan dao	2965770
 高车	gao che	2965281
 金台	jin tai	2964792
 余处	yu chu	2964303
-分处	fen chu	2963814
+分处	fen chu	25092
 麓湖	lu hu	2963325
 黑处	hei chu	2962836
 文明区	wen ming qu	2962347
@@ -96,13 +96,13 @@ columns:
 杨思	yang si	2961369
 高崎	gao qi	2960880
 索纳岛	suo na dao	2960391
-极处	ji chu	2959902
+极处	ji chu	1283220
 花桥	hua qiao	2959413
 高增	gao zeng	2958924
-福永	fu yong	2958435
+福永	fu yong	82494
 三爻	san yao	2957946
 尼斯河	ni si he	2957457
-非处	fei chu	2956968
+非处	fei chu	30456
 头处	tou chu	2956479
 仍处	reng chu	2955990
 银湖	yin hu	2955501
@@ -111,14 +111,14 @@ columns:
 高淳	gao chun	2954034
 张村	zhang cun	2953545
 安河桥北	an he qiao bei	2953056
-东里	dong li	2952567
+东里	dong li	289152
 景田	jing tian	2952078
 中環	zhong huan	2951589
 达阵区	da zhen qu	2951100
 国创区	guo chuang qu	2950611
 美因河	mei yin he	2950122
 邓家湾	deng jia wan	2949633
-小园	xiao yuan	2949144
+小园	xiao yuan	90774
 王陵区	wang ling qu	2948655
 叶莫州	ye mo zhou	2948166
 省不省	sheng bu sheng	2947677
@@ -126,7 +126,7 @@ columns:
 小双桥	xiao shuang qiao	2946699
 卡迭石	ka die shi	2946210
 统万城	tong wan cheng	2945721
-贾西	jia xi	2945232
+贾西	jia xi	60948
 金沙博物馆	jin sha bo wu guan	2944743
 宝幢	bao chuang	2944254
 夏暮岛	xia mu dao	2943765
@@ -134,7 +134,7 @@ columns:
 于幽州	yu you zhou	2942787
 阿处	a chu	2942298
 静处	jing chu	2941809
-铁炉	tie lu	2941320
+铁炉	tie lu	47430
 玉洞	yu dong	2940831
 龙霄宫	long xiao gong	2940342
 通产省	tong chan sheng	2939853
@@ -170,9 +170,9 @@ columns:
 金峰	jin feng	2925183
 海游馆	hai you guan	2924694
 德涅斯特河	de nie si te he	2924205
-数处	shu chu	2923716
+数处	shu chu	381834
 折处	zhe chu	2923227
-不处	bu chu	2922738
+不处	bu chu	98424
 闲处	xian chu	2922249
 文锦	wen jin	2921760
 溃缩区	kui suo qu	2921271
@@ -184,8 +184,8 @@ columns:
 斯莫尔尼宫	si mo er ni gong	2918337
 岭北行省	ling bei xing sheng	2917848
 虽处	sui chu	2917359
-以处	yi chu	2916870
-异处	yi chu	2916381
+以处	yi chu	55494
+异处	yi chu	55494
 散处	san chu	2915892
 弱处	ruo chu	2915403
 缝处	feng chu	2914914
@@ -213,7 +213,7 @@ columns:
 伤膝河	shang xi he	2904156
 人处	ren chu	2903667
 现处	xian chu	2903178
-起处	qi chu	2902689
+起处	qi chu	58698
 浅处	qian chu	2902200
 王处	wang chu	2901711
 尖处	jian chu	2901222
@@ -221,9 +221,9 @@ columns:
 笔处	bi chu	2900244
 双合	shuang he	2899755
 巴沟	ba gou	2899266
-益田	yi tian	2898777
+益田	yi tian	629712
 园岭	yuan ling	2898288
-香港大學	xiang gang da xue	2897799
+香港大學	xiang gang da xue	14274
 玉泉区	yu quan qu	2897310
 裤挂区	ku gua qu	2896821
 塘红乡	tang hong xiang	2896332
@@ -245,7 +245,7 @@ columns:
 斑处	ban chu	2888508
 应处	ying chu	2888019
 缺处	que chu	2887530
-角处	jiao chu	2887041
+角处	jiao chu	22320
 营务处	ying wu chu	2886552
 龙华中路	long hua zhong lu	2886063
 横岗	heng gang	2885574
@@ -266,7 +266,7 @@ columns:
 赵学州	zhao xue zhou	2878239
 而处	er chu	2877750
 污处	wu chu	2877261
-生处	sheng chu	2876772
+生处	sheng chu	30852
 猫藓处	mao xian chu	2876283
 凯里尼亚	kai li ni ya	2875794
 龙泽	long ze	2875305
@@ -275,7 +275,7 @@ columns:
 建港	jian gang	2873838
 觀塘	guan tang	2873349
 浦沿	pu yan	2872860
-骑河	qi he	2872371
+骑河	qi he	36918
 泽民	ze min	2871882
 刘潭	liu tan	2871393
 萨尔区	sa er qu	2870904
@@ -299,8 +299,8 @@ columns:
 安鹤宫	an he gong	2862102
 东照宫	dong zhao gong	2861613
 根处	gen chu	2861124
-元处	yuan chu	2860635
-已处	yi chu	2860146
+元处	yuan chu	49248
+已处	yi chu	55494
 安处	an chu	2859657
 诸处	zhu chu	2859168
 李处	li chu	2858679
@@ -310,7 +310,7 @@ columns:
 面处	mian chu	2856723
 凯尔盖朗	kai er gai lang	2856234
 萨勒赫城	sa lei he cheng	2855745
-俸伯	feng bo	2855256
+俸伯	feng bo	25560
 曹路	cao lu	2854767
 燕塘	yan tang	2854278
 车陂	che bei	2853789
@@ -319,8 +319,8 @@ columns:
 三溪	san xi	2852322
 鱼珠	yu zhu	2851833
 固戍	gu shu	2851344
-三店	san dian	2850855
-华苑	hua yuan	2850366
+三店	san dian	83142
+华苑	hua yuan	43632
 下沙江滨	xia sha jiang bin	2849877
 乐桥	le qiao	2849388
 通化门	tong hua men	2848899
@@ -348,8 +348,8 @@ columns:
 豫二州	yu er zhou	2838141
 摄六宫	she liu gong	2837652
 弘义宫	hong yi gong	2837163
-指处	zhi chu	2836674
-议处	yi chu	2836185
+指处	zhi chu	222606
+议处	yi chu	55494
 背处	bei chu	2835696
 逼处	bi chu	2835207
 略处	lve chu	2834718
@@ -360,12 +360,12 @@ columns:
 沟处	gou chu	2832273
 降处	jiang chu	2831784
 峰处	feng chu	2831295
-楼处	lou chu	2830806
-开处	kai chu	2830317
+楼处	lou chu	72198
+开处	kai chu	38376
 断处	duan chu	2829828
 孔处	kong chu	2829339
 颈处	jing chu	2828850
-焦处	jiao chu	2828361
+焦处	jiao chu	22320
 片处	pian chu	2827872
 无曲处	wu qu chu	2827383
 若干处	ruo gan chu	2826894
@@ -380,16 +380,16 @@ columns:
 大涌	da yong	2822493
 猎德	lie de	2822004
 竹料	zhu liao	2821515
-中新	zhong xin	2821026
+中新	zhong xin	277002
 侨香	qiao xiang	2820537
 沙尾	sha wei	2820048
 直沽	zhi gu	2819559
 銅鑼灣	tong luo wan	2819070
-大坪	da ping	2818581
+大坪	da ping	27000
 翠云	cui yun	2818092
 黑石子	hei shi zi	2817603
 文海南路	wen hai nan lu	2817114
-湾家	wan jia	2816625
+湾家	wan jia	1333998
 开远门	kai yuan men	2816136
 新筑	xin zhu	2815647
 长淮	zhang huai	2815158
@@ -402,7 +402,7 @@ columns:
 内乳区	nei ru qu	2811735
 校总区	xiao zong qu	2811246
 石浦港	shi pu gang	2810757
-罗斯岛	luo si dao	2810268
+罗斯岛	luo si dao	6534
 广金岛	guang jin dao	2809779
 危危岛	wei wei dao	2809290
 黑月岛	hei yue dao	2808801
@@ -420,15 +420,15 @@ columns:
 茂二州	mao er zhou	2802933
 据恒州	ju heng zhou	2802444
 新不伦瑞克省	xin bu lun rui ke sheng	2801955
-燕处	yan chu	2801466
-打处	da chu	2800977
-劣处	lie chu	2800488
-常处	chang chu	2799999
+燕处	yan chu	181620
+打处	da chu	122832
+劣处	lie chu	75726
+常处	chang chu	25326
 乐处	le chu	2799510
-流处	liu chu	2799021
-寸处	cun chu	2798532
+流处	liu chu	42732
+寸处	cun chu	144216
 君处	jun chu	2798043
-接处	jie chu	2797554
+接处	jie chu	395748
 顶处	ding chu	2797065
 腰处	yao chu	2796576
 落处	luo chu	2796087
@@ -443,29 +443,29 @@ columns:
 龙归	long gui	2791686
 员村	yuan cun	2791197
 宝岗大道	bao gang da dao	2790708
-官湖	guan hu	2790219
+官湖	guan hu	34038
 朝安	chao an	2789730
 侨城东	qiao cheng dong	2789241
 湾厦	wan sha	2788752
-大芬	da fen	2788263
+大芬	da fen	56196
 上沙	shang sha	2787774
 赤尾	chi wei	2787285
 华北集团	hua bei ji tuan	2786796
 奥体东	ao ti dong	2786307
 东大九龙湖校区	dong da jiu long hu xiao qu	2785818
 紅磡	hong kan	2785329
-荔景	li jing	2784840
+荔景	li jing	42426
 黃埔	huang pu	2784351
 小什字	xiao shen zi	2783862
 曾家岩	ceng jia yan	2783373
 金竹	jin zhu	2782884
-景芳	jing fang	2782395
+景芳	jing fang	80334
 草堂北路	cao tang bei lu	2781906
 蠡墅	li shu	2781417
 东部汽车站	dong bu qi che zhan	2780928
 庄前	zhuang qian	2780439
-大岗	da gang	2779950
-石埠	shi bu	2779461
+大岗	da gang	83376
+石埠	shi bu	53586
 科研区	ke yan qu	2778972
 近场区	jin chang qu	2778483
 小白旗	xiao bai qi	2777994
@@ -519,22 +519,22 @@ columns:
 杭爱省	hang ai sheng	2754522
 来曼省	lai man sheng	2754033
 上处	shang chu	2753544
-突处	tu chu	2753055
+突处	tu chu	178200
 宽处	kuan chu	2752566
 如处	ru chu	2752077
 偏处	pian chu	2751588
-陆处	lu chu	2751099
+陆处	lu chu	72198
 总处	zong chu	2750610
 胸处	xiong chu	2750121
 痴处	chi chu	2749632
 天处	tian chu	2749143
 穴处	xue chu	2748654
 韩处	han chu	2748165
-脚处	jiao chu	2747676
+脚处	jiao chu	22320
 矮处	ai chu	2747187
 水处	shui chu	2746698
-嘴处	zui chu	2746209
-值处	zhi chu	2745720
+嘴处	zui chu	277902
+值处	zhi chu	222606
 按处	an chu	2745231
 键处	jian chu	2744742
 室处	shi chu	2744253
@@ -558,8 +558,8 @@ columns:
 市桥	shi qiao	2735451
 清塘	qing tang	2734962
 朱村	zhu cun	2734473
-赤湾	chi wan	2733984
-湖贝	hu bei	2733495
+赤湾	chi wan	66384
+湖贝	hu bei	44982
 龙胜	long sheng	2733006
 堤角	di jiao	2732517
 轻工大学	qing gong da xue	2732028
@@ -575,7 +575,7 @@ columns:
 眠山	mian shan	2727138
 浦里	pu li	2726649
 泊里	po li	2726160
-留村	liu cun	2725671
+留村	liu cun	48114
 干身区	gan shen qu	2725182
 星月旗	xing yue qi	2724693
 左半区	zuo ban qu	2724204
@@ -675,17 +675,17 @@ columns:
 即多省	ji duo sheng	2678238
 省水省	sheng shui sheng	2677749
 要处	yao chu	2677260
-玄处	xuan chu	2676771
-底处	di chu	2676282
-歪处	wai chu	2675793
+玄处	xuan chu	62856
+底处	di chu	32328
+歪处	wai chu	39078
 野处	ye chu	2675304
 红处	hong chu	2674815
 重处	zhong chu	2674326
 电处	dian chu	2673837
 酣处	han chu	2673348
-沿处	yan chu	2672859
+沿处	yan chu	181620
 虚处	xu chu	2672370
-包处	bao chu	2671881
+包处	bao chu	32634
 入处	ru chu	2671392
 轴处	zhou chu	2670903
 兴处	xing chu	2670414
@@ -695,18 +695,18 @@ columns:
 稍处	shao chu	2668458
 疼处	teng chu	2667969
 框处	kuang chu	2667480
-得处	de chu	2666991
-坐处	zuo chu	2666502
+得处	de chu	167166
+坐处	zuo chu	512118
 窗处	chuang chu	2666013
 老处	lao chu	2665524
 坡处	po chu	2665035
 字处	zi chu	2664546
-区处	qu chu	2664057
-节处	jie chu	2663568
+区处	qu chu	69840
+节处	jie chu	395748
 拟处	ni chu	2663079
 肘处	zhou chu	2662590
-响处	xiang chu	2662101
-杆处	gan chu	2661612
+响处	xiang chu	98298
+杆处	gan chu	32670
 光射处	guang she chu	2661123
 霍叔处	huo shu chu	2660634
 停车处	ting che chu	2660145
@@ -742,7 +742,7 @@ columns:
 锦城广场	jin cheng guang chang	2645475
 惠王陵	hui wang ling	2644986
 十陵	shi ling	2644497
-簇锦	cu jin	2644008
+簇锦	cu jin	153774
 蠡口	li kou	2643519
 西山公园	xi shan gong yuan	2643030
 科技路	ke ji lu	2642541
@@ -891,44 +891,44 @@ columns:
 发人省	fa ren sheng	2572614
 库斯科省	ku si ke sheng	2572125
 中处	zhong chu	2571636
-心处	xin chu	2571147
+心处	xin chu	33588
 末处	mo chu	2570658
-界处	jie chu	2570169
-漏处	lou chu	2569680
+界处	jie chu	395748
+漏处	lou chu	72198
 郭处	guo chu	2569191
 木处	mu chu	2568702
 失处	shi chu	2568213
-宜处	yi chu	2567724
+宜处	yi chu	55494
 扭处	niu chu	2567235
 帮处	bang chu	2566746
 双处	shuang chu	2566257
-蒂处	di chu	2565768
+蒂处	di chu	32328
 征处	zheng chu	2565279
-凸处	tu chu	2564790
+凸处	tu chu	178200
 残处	can chu	2564301
 病处	bing chu	2563812
 聚处	ju chu	2563323
 建处	jian chu	2562834
-易处	yi chu	2562345
-脊处	ji chu	2561856
-闪处	shan chu	2561367
+易处	yi chu	55494
+脊处	ji chu	1283220
+闪处	shan chu	136998
 寻处	xun chu	2560878
 藏处	cang chu	2560389
 度处	du chu	2559900
 少处	shao chu	2559411
 租处	zu chu	2558922
-衣处	yi chu	2558433
-乙处	yi chu	2557944
+衣处	yi chu	55494
+乙处	yi chu	55494
 整处	zheng chu	2557455
 公处	gong chu	2556966
 批处	pi chu	2556477
-保处	bao chu	2555988
+保处	bao chu	32634
 风处	feng chu	2555499
 优处	you chu	2555010
 转处	zhuan chu	2554521
 游处	you chu	2554032
-找处	zhao chu	2553543
-清处	qing chu	2553054
+找处	zhao chu	131742
+清处	qing chu	191358
 混处	hun chu	2552565
 软处	ruan chu	2552076
 万处	wan chu	2551587
@@ -965,11 +965,11 @@ columns:
 安立路	an li lu	2536428
 十三陵景区	shi san ling jing qu	2535939
 海天三路	hai tian san lu	2535450
-刘行	liu xing	2534961
-洞泾	dong jing	2534472
+刘行	liu xing	214614
+洞泾	dong jing	83664
 紫藤路	zi teng lu	2533983
 杨高北路	yang gao bei lu	2533494
-丰庄	feng zhuang	2533005
+丰庄	feng zhuang	48114
 中科路	zhong ke lu	2532516
 周浦东	zhou pu dong	2532027
 杨箕	yang ji	2531538
@@ -988,7 +988,7 @@ columns:
 大花岭	da hua ling	2525181
 谭鑫培公园	tan xin pei gong yuan	2524692
 吴侯街	wu hou jie	2524203
-中胜	zhong sheng	2523714
+中胜	zhong sheng	29016
 海洋公園	hai yang gong yuan	2523225
 油塘	you tang	2522736
 石油路	shi you lu	2522247
@@ -1014,7 +1014,7 @@ columns:
 高朋大道	gao peng da dao	2512467
 越溪	yue xi	2511978
 北部汽车站	bei bu qi che zhan	2511489
-石咀	shi ju	2511000
+石咀	shi ju	23976
 皂河	zao he	2510511
 凤栖原	feng qi yuan	2510022
 纬一街	wei yi jie	2509533
@@ -1416,24 +1416,24 @@ columns:
 毕处	bi chu	2315889
 罗处	luo chu	2315400
 勺处	shao chu	2314911
-集处	ji chu	2314422
+集处	ji chu	1283220
 经处	jing chu	2313933
 坑处	keng chu	2313444
 肩处	jian chu	2312955
-土处	tu chu	2312466
+土处	tu chu	178200
 克处	ke chu	2311977
 浓处	nong chu	2311488
-伸处	shen chu	2310999
+伸处	shen chu	66312
 寝处	qin chu	2310510
 砧处	zhen chu	2310021
 古处	gu chu	2309532
 悲处	bei chu	2309043
 动处	dong chu	2308554
-因处	yin chu	2308065
-退处	tui chu	2307576
+因处	yin chu	51084
+退处	tui chu	130680
 显处	xian chu	2307087
 环处	huan chu	2306598
-胜处	sheng chu	2306109
+胜处	sheng chu	30852
 全处	quan chu	2305620
 羞处	xiu chu	2305131
 京处	jing chu	2304642
@@ -1442,65 +1442,65 @@ columns:
 豆处	dou chu	2303175
 亲处	qin chu	2302686
 险处	xian chu	2302197
-校处	xiao chu	2301708
+校处	xiao chu	106740
 事处	shi chu	2301219
-倒处	dao chu	2300730
+倒处	dao chu	122760
 粗处	cu chu	2300241
-作处	zuo chu	2299752
-刚处	gang chu	2299263
+作处	zuo chu	512118
+刚处	gang chu	23346
 宅处	zhai chu	2298774
-张处	zhang chu	2298285
+张处	zhang chu	28530
 攸处	you chu	2297796
 命处	ming chu	2297307
 悟处	wu chu	2296818
 必处	bi chu	2296329
-疏处	shu chu	2295840
-船处	chuan chu	2295351
-拍处	pai chu	2294862
-结处	jie chu	2294373
+疏处	shu chu	381834
+船处	chuan chu	30528
+拍处	pai chu	130536
+结处	jie chu	395748
 蒋处	jiang chu	2293884
 创处	chuang chu	2293395
 商处	shang chu	2292906
 恰处	qia chu	2292417
 拐处	guai chu	2291928
 扬处	yang chu	2291439
-拂处	fu chu	2290950
-日处	ri chu	2290461
+拂处	fu chu	233712
+日处	ri chu	26568
 名处	ming chu	2289972
-眼处	yan chu	2289483
-咽处	yan chu	2288994
+眼处	yan chu	181620
+咽处	yan chu	181620
 恶处	e chu	2288505
 故处	gu chu	2288016
 脏处	zang chu	2287527
-饮处	yin chu	2287038
+饮处	yin chu	51084
 微处	wei chu	2286549
 千处	qian chu	2286060
 快处	kuai chu	2285571
 互处	hu chu	2285082
 标处	biao chu	2284593
-销处	xiao chu	2284104
+销处	xiao chu	106740
 半处	ban chu	2283615
 橘处	ju chu	2283126
 通处	tong chu	2282637
-永处	yong chu	2282148
-卤处	lu chu	2281659
+永处	yong chu	53694
+卤处	lu chu	72198
 甲处	jia chu	2281170
-山处	shan chu	2280681
+山处	shan chu	136998
 腱处	jian chu	2280192
-移处	yi chu	2279703
+移处	yi chu	55494
 睡处	shui chu	2279214
 翁处	weng chu	2278725
-旗处	qi chu	2278236
+旗处	qi chu	58698
 卷处	juan chu	2277747
 荷处	he chu	2277258
-条处	tiao chu	2276769
-医处	yi chu	2276280
+条处	tiao chu	56142
+医处	yi chu	55494
 云处	yun chu	2275791
 巧处	qiao chu	2275302
-照处	zhao chu	2274813
+照处	zhao chu	131742
 旁处	pang chu	2274324
 层处	ceng chu	2273835
-废处	fei chu	2273346
+废处	fei chu	30456
 欲处	yu chu	2272857
 奶处	nai chu	2272368
 湖处	hu chu	2271879
@@ -1509,18 +1509,18 @@ columns:
 兽处	shou chu	2270412
 旧处	jiu chu	2269923
 棱处	leng chu	2269434
-止处	zhi chu	2268945
+止处	zhi chu	222606
 边处	bian chu	2268456
 针处	zhen chu	2267967
-迹处	ji chu	2267478
+迹处	ji chu	1283220
 淡处	dan chu	2266989
 涡心处	wo xin chu	2266500
 此佳处	ci jia chu	2266011
-更青处	geng qing chu	2265522
+更青处	geng qing chu	18000
 搭铁处	da tie chu	2265033
 掌根处	zhang gen chu	2264544
 粘毛处	zhan mao chu	2264055
-之钉处	zhi ding chu	2263566
+之钉处	zhi ding chu	6570
 号门处	hao men chu	2263077
 有归处	you gui chu	2262588
 标蓝处	biao lan chu	2262099
@@ -1564,7 +1564,7 @@ columns:
 通州北关	tong zhou bei guan	2243517
 桥湾	qiao wan	2243028
 海户屯	hai hu tun	2242539
-西局	xi ju	2242050
+西局	xi ju	51156
 光熙门	guang xi men	2241561
 善各庄	shan ge zhuang	2241072
 北工大西门	bei gong da xi men	2240583
@@ -1603,7 +1603,7 @@ columns:
 市二宫	shi er gong	2224446
 海珠广场	hai zhu guang chang	2223957
 沥滘	li jiao	2223468
-石碁	shi qi	2222979
+石碁	shi qi	461664
 坦尾	tan wei	2222490
 沙河顶	sha he ding	2222001
 员岗	yuan gang	2221512
@@ -1619,12 +1619,12 @@ columns:
 田贝	tian bei	2216622
 草埔	cao pu	2216133
 洪浪北	hong lang bei	2215644
-杨美	yang mei	2215155
+杨美	yang mei	24102
 怡景	yi jing	2214666
 红岭北	hong ling bei	2214177
-梅景	mei jing	2213688
+梅景	mei jing	27090
 碧头	bi tou	2213199
-宗关	zong guan	2212710
+宗关	zong guan	44946
 汉西一路	han xi yi lu	2212221
 古田四路	gu tian si lu	2211732
 竹叶海	zhu ye hai	2211243
@@ -2043,7 +2043,7 @@ columns:
 耳和区	er he qu	2009286
 乌恰县	wu qia xian	2008797
 布雷区	bu lei qu	2008308
-于津乡	yu jin xiang	2007819
+于津乡	yu jin xiang	10062
 岩斜区	yan xie qu	2007330
 物打区	wu da qu	2006841
 曹统区	cao tong qu	2006352
@@ -2115,7 +2115,7 @@ columns:
 龙湖区	long hu qu	1974078
 大冶县	da ye xian	1973589
 郡七县	jun qi xian	1973100
-左贡县	zuo gong xian	1972611
+左贡县	zuo gong xian	11394
 市屑县	shi xie xian	1972122
 或康区	huo kang qu	1971633
 为暖区	wei nuan qu	1971144
@@ -2188,7 +2188,7 @@ columns:
 进舍区	jin she qu	1938381
 经扶县	jing fu xian	1937892
 面龙旗	mian long qi	1937403
-平论区	ping lun qu	1936914
+平论区	ping lun qu	367686
 胶南县	jiao nan xian	1936425
 刘浩乡	liu hao xiang	1935936
 东余乡	dong yu xiang	1935447
@@ -2315,7 +2315,7 @@ columns:
 珠港港	zhu gang gang	1876278
 北海港	bei hai gang	1875789
 田庭港	tian ting gang	1875300
-集疏港	ji shu gang	1874811
+集疏港	ji shu gang	10206
 停货港	ting huo gang	1874322
 进口港	jin kou gang	1873833
 黄埔港	huang pu gang	1873344
@@ -2651,7 +2651,7 @@ columns:
 那棋馆	na qi guan	1711974
 尚藏馆	shang cang guan	1711485
 切罕河	qie han he	1710996
-波悟馆	bo wu guan	1710507
+波悟馆	bo wu guan	102564
 傅物馆	fu wu guan	1710018
 广济河	guang ji he	1709529
 虚宫馆	xu gong guan	1709040
@@ -2693,7 +2693,7 @@ columns:
 察隅河	cha yu he	1691436
 汉北河	han bei he	1690947
 蓟运河	ji yun he	1690458
-搏物馆	bo wu guan	1689969
+搏物馆	bo wu guan	102564
 丁猪馆	ding zhu guan	1689480
 严究馆	yan jiu guan	1688991
 迎之馆	ying zhi guan	1688502
@@ -2728,7 +2728,7 @@ columns:
 庶常馆	shu chang guan	1674321
 小苍河	xiao cang he	1673832
 宜芸馆	yi yun guan	1673343
-大驶馆	da shi guan	1672854
+大驶馆	da shi guan	12852
 青禾馆	qing he guan	1672365
 滕头馆	teng tou guan	1671876
 为央馆	wei yang guan	1671387
@@ -2747,7 +2747,7 @@ columns:
 赤宾河	chi bin he	1665030
 河洧河	he wei he	1664541
 咨同馆	zi tong guan	1664052
-警体馆	jing ti guan	1663563
+警体馆	jing ti guan	13500
 秦在河	qin zai he	1663074
 阿母河	a mu he	1662585
 热川馆	re chuan guan	1662096
@@ -3187,7 +3187,7 @@ columns:
 兑七宫	dui qi gong	1449870
 坎一宫	kan yi gong	1449381
 明光宫	ming guang gong	1448892
-卢佛宫	lu fu gong	1448403
+卢佛宫	lu fu gong	9630
 保寿宫	bao shou gong	1447914
 关圣宫	guan sheng gong	1447425
 荣康宫	rong kang gong	1446936
@@ -3358,28 +3358,28 @@ columns:
 后处	hou chu	1366251
 还处	hai chu	1365762
 从处	cong chu	1365273
-想处	xiang chu	1364784
+想处	xiang chu	98298
 或处	huo chu	1364295
 个处	ge chu	1363806
 对处	dui chu	1363317
 前处	qian chu	1362828
-当处	dang chu	1362339
+当处	dang chu	370260
 但处	dan chu	1361850
 屏处	ping chu	1361361
 合处	he chu	1360872
 收处	shou chu	1360383
 篮处	lan chu	1359894
 海处	hai chu	1359405
-布处	bu chu	1358916
-肝处	gan chu	1358427
+布处	bu chu	98424
+肝处	gan chu	32670
 怜处	lian chu	1357938
 蔓处	man chu	1357449
-档处	dang chu	1356960
+档处	dang chu	370260
 卵处	luan chu	1356471
 仰处	yang chu	1355982
 距处	ju chu	1355493
 铣处	xi chu	1355004
-法处	fa chu	1354515
+法处	fa chu	212688
 凉处	liang chu	1354026
 热处	re chu	1353537
 表处	biao chu	1353048
@@ -3387,63 +3387,63 @@ columns:
 俗处	su chu	1352070
 药处	yao chu	1351581
 寒处	han chu	1351092
-延处	yan chu	1350603
+延处	yan chu	181620
 恒处	heng chu	1350114
-肥处	fei chu	1349625
+肥处	fei chu	30456
 北处	bei chu	1349136
-机处	ji chu	1348647
-裂处	lie chu	1348158
-稻处	dao chu	1347669
+机处	ji chu	1283220
+裂处	lie chu	75726
+稻处	dao chu	122760
 卓处	zhuo chu	1347180
 聂处	nie chu	1346691
 台处	tai chu	1346202
 趴处	pa chu	1345713
 求处	qiu chu	1345224
 兜处	dou chu	1344735
-阅处	yue chu	1344246
+阅处	yue chu	58590
 终处	zhong chu	1343757
 黄处	huang chu	1343268
 萌处	meng chu	1342779
-箱处	xiang chu	1342290
+箱处	xiang chu	98298
 友处	you chu	1341801
 粘处	zhan chu	1341312
 井处	jing chu	1340823
-盛处	sheng chu	1340334
-趣处	qu chu	1339845
+盛处	sheng chu	30852
+趣处	qu chu	69840
 世处	shi chu	1339356
-壅处	yong chu	1338867
-急处	ji chu	1338378
+壅处	yong chu	53694
+急处	ji chu	1283220
 硬处	ying chu	1337889
-部处	bu chu	1337400
+部处	bu chu	98424
 疮处	chuang chu	1336911
 活处	huo chu	1336422
 零处	ling chu	1335933
 妖处	yao chu	1335444
 吴处	wu chu	1334955
-夺处	duo chu	1334466
+夺处	duo chu	42390
 监处	jian chu	1333977
 谪处	zhe chu	1333488
-腹处	fu chu	1332999
+腹处	fu chu	233712
 洞处	dong chu	1332510
-滑处	hua chu	1332021
-己处	ji chu	1331532
+滑处	hua chu	55710
+己处	ji chu	1283220
 尊处	zun chu	1331043
 尘处	chen chu	1330554
-进处	jin chu	1330065
-丑处	chou chu	1329576
-浮处	fu chu	1329087
+进处	jin chu	22950
+丑处	chou chu	38124
+浮处	fu chu	233712
 净处	jing chu	1328598
-挑处	tiao chu	1328109
+挑处	tiao chu	56142
 妈处	ma chu	1327620
-暴处	bao chu	1327131
+暴处	bao chu	32634
 牛处	niu chu	1326642
 汇处	hui chu	1326153
 核处	he chu	1325664
 贵处	gui chu	1325175
-栖处	qi chu	1324686
+栖处	qi chu	58698
 鼻处	bi chu	1324197
 立处	li chu	1323708
-思处	si chu	1323219
+思处	si chu	53280
 振处	zhen chu	1322730
 卧处	wo chu	1322241
 战处	zhan chu	1321752
@@ -3452,15 +3452,15 @@ columns:
 耳处	er chu	1320285
 甜处	tian chu	1319796
 郑处	zheng chu	1319307
-俨处	yan chu	1318818
+俨处	yan chu	181620
 涣处	huan chu	1318329
 屯处	tun chu	1317840
 暂处	zan chu	1317351
 枕处	zhen chu	1316862
-激处	ji chu	1316373
-姐处	jie chu	1315884
+激处	ji chu	1283220
+姐处	jie chu	395748
 改处	gai chu	1315395
-信处	xin chu	1314906
+信处	xin chu	33588
 业处	ye chu	1314417
 洼处	wa chu	1313928
 闹处	nao chu	1313439
@@ -3468,7 +3468,7 @@ columns:
 歌处	ge chu	1312461
 证处	zheng chu	1311972
 秘处	mi chu	1311483
-记处	ji chu	1310994
+记处	ji chu	1283220
 缓处	huan chu	1310505
 另处	ling chu	1310016
 熊处	xiong chu	1309527
@@ -3476,19 +3476,19 @@ columns:
 称处	cheng chu	1308549
 挨处	ai chu	1308060
 理处	li chu	1307571
-髙处	gao chu	1307082
-伊处	yi chu	1306593
-叔处	shu chu	1306104
-梯处	ti chu	1305615
+髙处	gao chu	49914
+伊处	yi chu	55494
+叔处	shu chu	381834
+梯处	ti chu	501426
 未处	wei chu	1305126
 横处	heng chu	1304637
 良处	liang chu	1304148
 猴处	hou chu	1303659
-干处	gan chu	1303170
+干处	gan chu	32670
 桅处	wei chu	1302681
-支处	zhi chu	1302192
-刘处	liu chu	1301703
-甚处	shen chu	1301214
+支处	zhi chu	222606
+刘处	liu chu	42732
+甚处	shen chu	66312
 戊处	wu chu	1300725
 灰处	hui chu	1300236
 拆处	chai chu	1299747
@@ -3496,10 +3496,10 @@ columns:
 内处	nei chu	1298769
 玩处	wan chu	1298280
 亏处	kui chu	1297791
-发处	fa chu	1297302
+发处	fa chu	212688
 美处	mei chu	1296813
 回处	hui chu	1296324
-体处	ti chu	1295835
+体处	ti chu	501426
 设处	she chu	1295346
 酌处	zhuo chu	1294857
 格处	ge chu	1294368
@@ -3507,71 +3507,71 @@ columns:
 率处	lv chu	1293390
 隔处	ge chu	1292901
 拗处	ao chu	1292412
-导处	dao chu	1291923
+导处	dao chu	122760
 往处	wang chu	1291434
 厚处	hou chu	1290945
-薄处	bao chu	1290456
+薄处	bao chu	32634
 孤处	gu chu	1289967
-香处	xiang chu	1289478
+香处	xiang chu	98298
 避处	bi chu	1288989
 拳处	quan chu	1288500
 陡处	dou chu	1288011
-百处	bai chu	1287522
+百处	bai chu	29322
 杨处	yang chu	1287033
-解处	jie chu	1286544
+解处	jie chu	395748
 泉处	quan chu	1286055
 轨处	gui chu	1285566
-源处	yuan chu	1285077
-青处	qing chu	1284588
-排处	pai chu	1284099
-跳处	tiao chu	1283610
+源处	yuan chu	49248
+青处	qing chu	191358
+排处	pai chu	130536
+跳处	tiao chu	56142
 牙处	ya chu	1283121
 稀处	xi chu	1282632
 臣处	chen chu	1282143
-粉处	fen chu	1281654
-斯处	si chu	1281165
+粉处	fen chu	25092
+斯处	si chu	53280
 裸处	luo chu	1280676
-越处	yue chu	1280187
+越处	yue chu	58590
 腕处	wan chu	1279698
 若处	ruo chu	1279209
-白处	bai chu	1278720
+白处	bai chu	29322
 领处	ling chu	1278231
 具处	ju chu	1277742
 完处	wan chu	1277253
 脱处	tuo chu	1276764
 爽处	shuang chu	1276275
 尔处	er chu	1275786
-方处	fang chu	1275297
-项处	xiang chu	1274808
+方处	fang chu	61506
+项处	xiang chu	98298
 春处	chun chu	1274319
-超处	chao chu	1273830
-弟处	di chu	1273341
+超处	chao chu	88416
+弟处	di chu	32328
 局处	ju chu	1272852
 沦处	lun chu	1272363
 润处	run chu	1271874
 目处	mu chu	1271385
 组处	zu chu	1270896
 眉处	mei chu	1270407
-郊处	jiao chu	1269918
-启处	qi chu	1269429
-印处	yin chu	1268940
-写处	xie chu	1268451
+郊处	jiao chu	22320
+启处	qi chu	58698
+印处	yin chu	51084
+写处	xie chu	160074
 装处	zhuang chu	1267962
-说处	shuo chu	1267473
+说处	shuo chu	160740
 飘处	piao chu	1266984
-丝处	si chu	1266495
+丝处	si chu	53280
 兄处	xiong chu	1266006
-企处	qi chu	1265517
+企处	qi chu	58698
 税处	shui chu	1265028
 遁处	dun chu	1264539
 穷处	qiong chu	1264050
 禹处	yu chu	1263561
-猫处	mao chu	1263072
+猫处	mao chu	24732
 髋处	kuan chu	1262583
 崔处	cui chu	1262094
-截处	jie chu	1261605
-奇处	qi chu	1261116
-监察处	jian cha chu	1260627
+截处	jie chu	395748
+奇处	qi chu	58698
+监察处	jian cha chu	7074
 赠香处	zeng xiang chu	1260138
 挂犁处	gua li chu	1259649
 赖德处	lai de chu	1259160
@@ -3662,7 +3662,7 @@ columns:
 瓣静处	ban jing chu	1217595
 隐息处	yin xi chu	1217106
 左腋处	zuo ye chu	1216617
-交介处	jiao jie chu	1216128
+交介处	jiao jie chu	10422
 胡根处	hu gen chu	1215639
 看蒂处	kan di chu	1215150
 之根处	zhi gen chu	1214661
@@ -3712,7 +3712,7 @@ columns:
 脑仁处	nao ren chu	1193145
 品兰处	pin lan chu	1192656
 林茵处	lin yin chu	1192167
-徒限处	tu xian chu	1191678
+徒限处	tu xian chu	6804
 汉战处	han zhan chu	1191189
 赤鬼处	chi gui chu	1190700
 窦打处	dou da chu	1190211
@@ -3752,7 +3752,7 @@ columns:
 善宇处	shan yu chu	1173585
 张耳处	zhang er chu	1173096
 车帘处	che lian chu	1172607
-街尾处	jie wei chu	1172118
+街尾处	jie wei chu	12060
 田虎处	tian hu chu	1171629
 受钉处	shou ding chu	1171140
 开榫处	kai sun chu	1170651

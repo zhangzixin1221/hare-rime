@@ -18,13 +18,13 @@ columns:
 含糊其辞	han hu qi ci	3999871
 嫉恶如仇	ji e ru chou	3999742
 洋洋自得	yang yang zi de	3999613
-忿忿不平	fen fen bu ping	3999484
+忿忿不平	fen fen bu ping	6012
 义正辞严	yi zheng ci yan	3999355
-小题大作	xiao ti da zuo	3999226
+小题大作	xiao ti da zuo	5346
 栋梁之才	dong liang zhi cai	3999097
 器宇轩昂	qi yu xuan ang	3998968
-归根结蒂	gui gen jie di	3998839
-嘻皮笑脸	xi pi xiao lian	3998710
+归根结蒂	gui gen jie di	58860
+嘻皮笑脸	xi pi xiao lian	5040
 时运不齐	shi yun bu qi	3998581
 振振有辞	zhen zhen you ci	3998452
 戮力同心	lu li tong xin	3998323
@@ -216,7 +216,7 @@ columns:
 宽洪大度	kuan hong da du	3974329
 乐山乐水	le shan le shui	3974200
 另有洞天	ling you dong tian	3974071
-流言飞语	liu yan fei yu	3973942
+流言飞语	liu yan fei yu	5652
 路远迢迢	lu yuan tiao tiao	3973813
 蛮烟瘴雾	man yan zhang wu	3973684
 貌离神合	mao li shen he	3973555
@@ -918,7 +918,7 @@ columns:
 倩女离魂	qian nv li hun	3883771
 搴旗斩将	qian qi zhan jiang	3883642
 千生万死	qian sheng wan si	3883513
-千思万虑	qian si wan lv	3883384
+千思万虑	qian si wan lv	5364
 千载一遇	qian zai yi yu	3883255
 将伯之呼	qiang bo zhi hu	3883126
 强作解人	qiang zuo jie ren	3882997
@@ -1118,7 +1118,7 @@ columns:
 诬良为盗	wu liang wei dao	3857971
 五内如焚	wu nei ru fen	3857842
 舞弄文墨	wu nong wen mo	3857713
-无施不可	wu shi bu ke	3857584
+无施不可	wu shi bu ke	3852
 吴市吹箫	wu shi chui xiao	3857455
 无事生事	wu shi sheng shi	3857326
 无所顾惮	wu suo gu dan	3857197
@@ -4438,7 +4438,7 @@ columns:
 分三别两	fen san bie liang	3429691
 粉身灰骨	fen shen hui gu	3429562
 分身减口	fen shen jian kou	3429433
-忿世嫉俗	fen shi ji su	3429304
+忿世嫉俗	fen shi ji su	5688
 分守要津	fen shou yao jin	3429175
 分丝析缕	fen si xi lv	3429046
 焚薮而田	fen sou er tian	3428917
@@ -9811,7 +9811,7 @@ columns:
 犬兔俱毙	quan tu ju bi	2736574
 犬牙相制	quan ya xiang zhi	2736445
 权移马鹿	quan yi ma lu	2736316
-全智全能	quan zhi quan neng	2736187
+全智全能	quan zhi quan neng	6246
 拳中掿沙	quan zhong nuo sha	2736058
 权重秩卑	quan zhong zhi bei	2735929
 鹊巢鸠踞	que chao jiu ju	2735800
@@ -13411,7 +13411,7 @@ columns:
 一点灵犀	yi dian ling xi	2272174
 一雕双兔	yi diao shuang tu	2272045
 一跌不振	yi die bu zhen	2271916
-一丁不识	yi ding bu shi	2271787
+一丁不识	yi ding bu shi	15588
 一定不易	yi ding bu yi	2271658
 一定不移	yi ding bu yi	2271529
 移东补西	yi dong bu xi	2271400
@@ -14140,7 +14140,7 @@ columns:
 忧盛危明	you sheng wei ming	2178133
 有声无气	you sheng wu qi	2178004
 有声无实	you sheng wu shi	2177875
-有恃毋恐	you shi wu kong	2177746
+有恃毋恐	you shi wu kong	5292
 有始有卒	you shi you zu	2177617
 游手偷闲	you shou tou xian	2177488
 游思妄想	you si wang xiang	2177359
@@ -14884,7 +14884,7 @@ columns:
 整衣敛容	zheng yi lian rong	2082157
 铮铮佼佼	zheng zheng jiao jiao	2082028
 整整截截	zheng zheng jie jie	2081899
-正正气气	zheng zheng qi qi	2081770
+正正气气	zheng zheng qi qi	10674
 正中己怀	zheng zhong ji huai	2081641
 郑重其辞	zheng zhong qi ci	2081512
 芝艾俱焚	zhi ai ju fen	2081383

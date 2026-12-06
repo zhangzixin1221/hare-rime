@@ -11,47 +11,47 @@ columns:
   - code
   - weight
 ...
-香乐乡	xiang le xiang	4000000
-后龙	hou long	3999772
-漳县	zhang xian	3999544
-华阳	hua yang	3999316
-钟山	zhong shan	3999088
-濂溪区	lian xi qu	3998860
-将乐	jiang le	3998632
+香乐乡	xiang le xiang	47952
+后龙	hou long	35568
+漳县	zhang xian	32526
+华阳	hua yang	27558
+钟山	zhong shan	24210
+濂溪区	lian xi qu	19386
+将乐	jiang le	140112
 色乡	se xiang	3998404
-一心乡	yi xin xiang	3998176
-在湘乡	zai xiang xiang	3997948
-大步头	da bu tou	3997720
+一心乡	yi xin xiang	13752
+在湘乡	zai xiang xiang	13590
+大步头	da bu tou	10746
 满州	man zhou	3997492
-蔡市镇	cai shi zhen	3997264
-峰峪乡	feng yu xiang	3997036
+蔡市镇	cai shi zhen	9594
+峰峪乡	feng yu xiang	9432
 九市镇	jiu shi zhen	3996808
 江达	jiang da	3996580
 柯能堡	ke neng bao	3996352
 钟村	zhong cun	3996124
 阎良	yan liang	3995896
 冬山	dong shan	3995668
-天府镇	tian fu zhen	3995440
-天福镇	tian fu zhen	3995212
+天府镇	tian fu zhen	8046
+天福镇	tian fu zhen	8046
 会理市	hui li shi	3994984
 塔门镇	ta men zhen	3994756
 霍城	huo cheng	3994528
 余淮	yu huai	3994300
 绛县	jiang xian	3994072
-区市县	qu shi xian	3993844
+区市县	qu shi xian	6876
 塔石镇	ta shi zhen	3993616
-拉吉乡	la ji xiang	3993388
+拉吉乡	la ji xiang	6912
 旅游县	lv you xian	3993160
-威中县	wei zhong xian	3992932
+威中县	wei zhong xian	6912
 姚村	yao cun	3992704
 韩国国	han guo guo	3992476
-野市乡	ye shi xiang	3992248
+野市乡	ye shi xiang	6822
 马陵	ma ling	3992020
-大新	da xin	3991792
+大新	da xin	23418
 江堰	jiang yan	3991564
 华州	hua zhou	3991336
 多伦	duo lun	3991108
-江镇	jiang zhen	3990880
+江镇	jiang zhen	48798
 你们县	ni men xian	3990652
 巴士总站	ba shi zong zhan	3990424
 夏朗德	xia lang de	3990196
@@ -80,7 +80,7 @@ columns:
 吴语区	wu yu qu	3984952
 华景	hua jing	3984724
 江干	jiang gan	3984496
-江华	jiang hua	3984268
+江华	jiang hua	69390
 华林	hua lin	3984040
 板市乡	ban shi xiang	3983812
 林东	lin dong	3983584
@@ -91,8 +91,8 @@ columns:
 李坊乡	li fang xiang	3982444
 新习镇	xin xi zhen	3982216
 江田	jiang tian	3981988
-沈河	shen he	3981760
-成县	cheng xian	3981532
+沈河	shen he	119484
+成县	cheng xian	274482
 江阳	jiang yang	3981304
 上义镇	shang yi zhen	3981076
 治渠乡	zhi qu xiang	3980848
@@ -122,7 +122,7 @@ columns:
 王村	wang cun	3975376
 宇宙站	yu zhou zhan	3975148
 法镇	fa zhen	3974920
-霍山	huo shan	3974692
+霍山	huo shan	31806
 紫溪乡	zi xi xiang	3974464
 公主堡	gong zhu bao	3974236
 江城市	jiang cheng shi	3974008
@@ -139,7 +139,7 @@ columns:
 泥凼镇	ni dang zhen	3971500
 边城镇	bian cheng zhen	3971272
 马村	ma cun	3971044
-联乡	lian xiang	3970816
+联乡	lian xiang	112158
 北景乡	bei jing xiang	3970588
 邢庄乡	xing zhuang xiang	3970360
 娄山	lou shan	3970132
@@ -198,7 +198,7 @@ columns:
 石场乡	shi chang xiang	3958048
 城市社区	cheng shi she qu	3957820
 新坊乡	xin fang xiang	3957592
-渌口	lu kou	3957364
+渌口	lu kou	29322
 马口	ma kou	3957136
 护士站	hu shi zhan	3956908
 中央站	zhong yang zhan	3956680
@@ -216,8 +216,8 @@ columns:
 桃源区	tao yuan qu	3953944
 姜山	jiang shan	3953716
 临镇	lin zhen	3953488
-许州	xu zhou	3953260
-叶集	ye ji	3953032
+许州	xu zhou	24066
+叶集	ye ji	209862
 丁尼亚	ding ni ya	3952804
 红磡站	hong kan zhan	3952576
 景泰站	jing tai zhan	3952348
@@ -228,11 +228,11 @@ columns:
 镰仓市	lian cang shi	3951208
 服务社区	fu wu she qu	3950980
 石市镇	shi shi zhen	3950752
-梦想城镇	meng xiang cheng zhen	3950524
+梦想城镇	meng xiang cheng zhen	4302
 上野站	shang ye zhan	3950296
 名古屋站	ming gu wu zhan	3950068
 江达乡	jiang da xiang	3949840
-齐河	qi he	3949612
+齐河	qi he	36918
 高架站	gao jia zhan	3949384
 韩国东	han guo dong	3949156
 虹桥站	hong qiao zhan	3948928
@@ -242,8 +242,8 @@ columns:
 周山	zhou shan	3948016
 松山市	song shan shi	3947788
 无人站	wu ren zhan	3947560
-泸县	lu xian	3947332
-新立乡	xin li xiang	3947104
+泸县	lu xian	270036
+新立乡	xin li xiang	6768
 丁村	ding cun	3946876
 郑州西	zheng zhou xi	3946648
 西九龙站	xi jiu long zhan	3946420
@@ -292,7 +292,7 @@ columns:
 郑州南	zheng zhou nan	3936616
 大里区	da li qu	3936388
 大园区	da yuan qu	3936160
-益智乡	yi zhi xiang	3935932
+益智乡	yi zhi xiang	21960
 赵村	zhao cun	3935704
 涩谷站	se gu zhan	3935476
 旭川市	xu chuan shi	3935248
@@ -303,7 +303,7 @@ columns:
 玉环市	yu huan shi	3934108
 临江县	lin jiang xian	3933880
 陈塘	chen tang	3933652
-茄萣	jia ding	3933424
+茄萣	jia ding	45666
 马拉	ma la	3933196
 马乡	ma xiang	3932968
 路总站	lu zong zhan	3932740
@@ -380,7 +380,7 @@ columns:
 神宫寺	shen gong si	3916552
 荃湾西站	quan wan xi zhan	3916324
 黄营	huang ying	3916096
-温县	wen xian	3915868
+温县	wen xian	188820
 冈山区	gang shan qu	3915640
 太乙镇	tai yi zhen	3915412
 安徽安庆	an hui an qing	3915184
@@ -458,7 +458,7 @@ columns:
 罗湖站	luo hu zhan	3898768
 五日市	wu ri shi	3898540
 中环站	zhong huan zhan	3898312
-文县	wen xian	3898084
+文县	wen xian	188820
 柳枝镇	liu zhi zhen	3897856
 山南市	shan nan shi	3897628
 新民堡	xin min bao	3897400
@@ -475,7 +475,7 @@ columns:
 蒙自市	meng zi shi	3894892
 木梓乡	mu zi xiang	3894664
 小界乡	xiao jie xiang	3894436
-华川	hua chuan	3894208
+华川	hua chuan	22662
 长冈市	chang gang shi	3893980
 金泽站	jin ze zhan	3893752
 鸟取市	niao qu shi	3893524
@@ -570,7 +570,7 @@ columns:
 郑州南站	zheng zhou nan zhan	3873232
 高县	gao xian	3873004
 巴仁乡	ba ren xiang	3872776
-第一县	di yi xian	3872548
+第一县	di yi xian	9450
 将军区	jiang jun qu	3872320
 企石镇	qi shi zhen	3872092
 上圯乡	shang yi xiang	3871864
@@ -617,7 +617,7 @@ columns:
 头份市	tou fen shi	3862516
 历市镇	li shi zhen	3862288
 友谊镇	you yi zhen	3862060
-坊镇	fang zhen	3861832
+坊镇	fang zhen	32814
 本町站	ben ting zhan	3861604
 贵阳站	gui yang zhan	3861376
 江海关	jiang hai guan	3861148
@@ -625,7 +625,7 @@ columns:
 桃园站	tao yuan zhan	3860692
 无锡站	wu xi zhan	3860464
 新化区	xin hua qu	3860236
-叶县的	ye xian de	3860008
+叶县的	ye xian de	10008
 站前站	zhan qian zhan	3859780
 庄村西	zhuang cun xi	3859552
 创业社区	chuang ye she qu	3859324
@@ -767,7 +767,7 @@ columns:
 妙心寺	miao xin si	3828316
 乔克托	qiao ke tuo	3828088
 山形市	shan xing shi	3827860
-西虹市	xi hong shi	3827632
+西虹市	xi hong shi	24678
 新山市	xin shan shi	3827404
 银川站	yin chuan zhan	3827176
 建设社区	jian she she qu	3826948
@@ -1080,7 +1080,7 @@ columns:
 钱塘湖	qian tang hu	3756952
 嵩岳寺	song yue si	3756724
 泰山站	tai shan zhan	3756496
-余家店	yu jia dian	3756268
+余家店	yu jia dian	7794
 大连北站	da lian bei zhan	3756040
 黄大仙站	huang da xian zhan	3755812
 锡惠公园	xi hui gong yuan	3755584
@@ -1268,7 +1268,7 @@ columns:
 新营乡	xin ying xiang	3714088
 一名村	yi ming cun	3713860
 赵堌堆乡	zhao gu dui xiang	3713632
-江背	jiang bei	3713404
+江背	jiang bei	24642
 八王寺	ba wang si	3713176
 凤山站	feng shan zhan	3712948
 挂川市	gua chuan shi	3712720
@@ -1835,11 +1835,11 @@ columns:
 龙山公园	long shan gong yuan	3584812
 大朗镇	da lang zhen	3584584
 境港市	jing gang shi	3584356
-沈园	shen yuan	3584128
+沈园	shen yuan	39672
 吴垟村	wu yang cun	3583900
 河北玉田	he bei yu tian	3583672
 林堡	lin bao	3583444
-贝冢市	bei zhong shi	3583216
+贝冢市	bei zhong shi	6210
 昌岗站	chang gang zhan	3582988
 邓州站	deng zhou zhan	3582760
 笛吹市	di chui shi	3582532
@@ -1961,7 +1961,7 @@ columns:
 古城镇	gu cheng zhen	3556084
 古腾堡	gu teng bao	3555856
 卡若	ka ruo	3555628
-柳乡	liu xiang	3555400
+柳乡	liu xiang	60732
 大德寺	da de si	3555172
 米汉堡	mi han bao	3554944
 佐贺市	zuo he shi	3554716
@@ -2010,7 +2010,7 @@ columns:
 野野市	ye ye shi	3544912
 中津市	zhong jin shi	3544684
 万家社区	wan jia she qu	3544456
-温河	wen he	3544228
+温河	wen he	93114
 安徽站	an hui zhan	3544000
 滨江站	bin jiang zhan	3543772
 楚格峰	chu ge feng	3543544
@@ -2303,7 +2303,7 @@ columns:
 围底镇	wei di zhen	3478108
 西邑乡	xi yi xiang	3477880
 祈福新村	qi fu xin cun	3477652
-吴中	wu zhong	3477424
+吴中	wu zhong	91746
 半田市	ban tian shi	3477196
 碧南市	bi nan shi	3476968
 河口镇	he kou zhen	3476740
@@ -2504,7 +2504,7 @@ columns:
 王庄镇	wang zhuang zhen	3432280
 永和镇	yong he zhen	3432052
 仔脚庄	zai jiao zhuang	3431824
-娄东	lou dong	3431596
+娄东	lou dong	93546
 坂井市	ban jing shi	3431368
 仓吉站	cang ji zhan	3431140
 赤峰站	chi feng zhan	3430912
@@ -2578,7 +2578,7 @@ columns:
 王家湾站	wang jia wan zhan	3415408
 杏花公园	xing hua gong yuan	3415180
 医学院站	yi xue yuan zhan	3414952
-翟镇	di zhen	3414724
+翟镇	di zhen	45540
 劳恩堡	lao en bao	3414496
 李瑞镇	li rui zhen	3414268
 旅大市	lv da shi	3414040
@@ -2596,7 +2596,7 @@ columns:
 裕溪乡	yu xi xiang	3411304
 安徽阜南	an hui fu nan	3411076
 王村镇	wang cun zhen	3410848
-林西	lin xi	3410620
+林西	lin xi	39294
 平桂	ping gui	3410392
 半山寺	ban shan si	3410164
 宝泉寺	bao quan si	3409936
@@ -2638,7 +2638,7 @@ columns:
 三元里站	san yuan li zhan	3401728
 绍兴北站	shao xing bei zhan	3401500
 友好社区	you hao she qu	3401272
-江乡	jiang xiang	3401044
+江乡	jiang xiang	83178
 白石市	bai shi shi	3400816
 大寨村	da zhai cun	3400588
 韩家岭	han jia ling	3400360
@@ -2800,7 +2800,7 @@ columns:
 金河镇	jin he zhen	3364792
 南浔镇	nan xun zhen	3364564
 绍姆堡	shao mu bao	3364336
-吴县	wu xian	3364108
+吴县	wu xian	150408
 白马镇	bai ma zhen	3363880
 大洋县	da yang xian	3363652
 画家村	hua jia cun	3363424
@@ -3455,7 +3455,7 @@ columns:
 宋家岗	song jia gang	3215452
 无为市	wu wei shi	3215224
 赵庄村	zhao zhuang cun	3214996
-大埤	da pi	3214768
+大埤	da pi	58104
 八日市	ba ri shi	3214540
 法性寺	fa xing si	3214312
 工业站	gong ye zhan	3214084
@@ -4104,7 +4104,7 @@ columns:
 金城公园	jin cheng gong yuan	3067480
 金地社区	jin di she qu	3067252
 金沙滩站	jin sha tan zhan	3067024
-开元社区	kai yuan she qu	3066796
+开元社区	kai yuan she qu	6714
 柳侯公园	liu hou gong yuan	3066568
 魔方小站	mo fang xiao zhan	3066340
 南加油站	nan jia you zhan	3066112
@@ -4602,7 +4602,7 @@ columns:
 鸟取县	niao qu xian	2953936
 沙连堡	sha lian bao	2953708
 土岐市	tu qi shi	2953480
-刘村	liu cun	2953252
+刘村	liu cun	48114
 望安	wang an	2953024
 报本寺	bao ben si	2952796
 宝成寺	bao cheng si	2952568
@@ -5246,7 +5246,7 @@ columns:
 朱家洼	zhu jia wa	2807104
 馨园社区	xin yuan she qu	2806876
 许庄	xu zhuang	2806648
-中埔	zhong bu	2806420
+中埔	zhong bu	30708
 高升乡	gao sheng xiang	2806192
 根斯堡	gen si bao	2805964
 金轮镇	jin lun zhen	2805736
@@ -5374,7 +5374,7 @@ columns:
 赵苑公园	zhao yuan gong yuan	2777920
 中南社区	zhong nan she qu	2777692
 紫薇社区	zi wei she qu	2777464
-吴淞	wu song	2777236
+吴淞	wu song	29412
 白竹村	bai zhu cun	2777008
 陈家坡	chen jia po	2776780
 段店镇	duan dian zhen	2776552
@@ -5477,7 +5477,7 @@ columns:
 萧山站	xiao shan zhan	2754436
 杨陵镇	yang ling zhen	2754208
 张楼镇	zhang lou zhen	2753980
-濂溪	lian xi	2753752
+濂溪	lian xi	850392
 安德站	an de zhan	2753524
 暗亭寺	an ting si	2753296
 北冶乡	bei ye xiang	2753068
@@ -5609,7 +5609,7 @@ columns:
 紫阳站	zi yang zhan	2724340
 锦城公园	jin cheng gong yuan	2724112
 台山公园	tai shan gong yuan	2723884
-蒋湖	jiang hu	2723656
+蒋湖	jiang hu	78444
 白浪村	bai lang cun	2723428
 杜市镇	du shi zhen	2723200
 华城镇	hua cheng zhen	2722972
@@ -5982,7 +5982,7 @@ columns:
 静海区	jing hai qu	2639296
 钱塘县	qian tang xian	2639068
 上海县	shang hai xian	2638840
-珙县	gong xian	2638612
+珙县	gong xian	219168
 湖西市	hu xi shi	2638384
 陵城区	ling cheng qu	2638156
 彭山区	peng shan qu	2637928
@@ -6029,7 +6029,7 @@ columns:
 龙溪县	long xi xian	2628580
 每个县	mei ge xian	2628352
 学苑社区	xue yuan she qu	2628124
-凤县	feng xian	2627896
+凤县	feng xian	770958
 田原市	tian yuan shi	2627668
 栾城区	luan cheng qu	2627440
 相生市	xiang sheng shi	2627212
@@ -6070,7 +6070,7 @@ columns:
 竹苑社区	zhu yuan she qu	2619232
 洞头区	dong tou qu	2619004
 巨济市	ju ji shi	2618776
-江界市	jiang jie shi	2618548
+江界市	jiang jie shi	40842
 金坛区	jin tan qu	2618320
 韦恩县	wei en xian	2618092
 大丰区	da feng qu	2617864
@@ -6269,7 +6269,7 @@ columns:
 平坝区	ping ba qu	2573860
 耶尔县	ye er xian	2573632
 范县	fan xian	2573404
-攸县	you xian	2573176
+攸县	you xian	175428
 沾益区	zhan yi qu	2572948
 产茶县	chan cha xian	2572720
 石川市	shi chuan shi	2572492
@@ -6279,7 +6279,7 @@ columns:
 垦利区	ken li qu	2571580
 马雷县	ma lei xian	2571352
 武隆区	wu long qu	2571124
-涉县	she xian	2570896
+涉县	she xian	22950
 海门区	hai men qu	2570668
 浅口市	qian kou shi	2570440
 寿春县	shou chun xian	2570212
@@ -6291,7 +6291,7 @@ columns:
 波普县	bo pu xian	2568844
 昌化县	chang hua xian	2568616
 海棠区	hai tang qu	2568388
-和县	he xian	2568160
+和县	he xian	155826
 尤马县	you ma xian	2567932
 淄川县	zi chuan xian	2567704
 江川区	jiang chuan qu	2567476
@@ -6396,7 +6396,7 @@ columns:
 东甲县	dong jia xian	2544904
 考城县	kao cheng xian	2544676
 云州区	yun zhou qu	2544448
-防府市	fang fu shi	2544220
+防府市	fang fu shi	22950
 林鼎市	lin ding shi	2543992
 渌口区	lu kou qu	2543764
 伊东市	yi dong shi	2543536
@@ -6808,7 +6808,7 @@ columns:
 西安市高陵县	xi an shi gao ling xian	2450968
 多聚县	duo ju xian	2450740
 省理县	sheng li xian	2450512
-吉县	ji xian	2450284
+吉县	ji xian	143316
 甘高县	gan gao xian	2450056
 孟萨县	meng sa xian	2449828
 敏建县	min jian xian	2449600
@@ -11936,7 +11936,7 @@ columns:
 三门峡市义马市	san men xia shi yi ma shi	1281784
 山南市浪卡子县	shan nan shi lang ka zi xian	1281556
 山亭经济开发区	shan ting jing ji kai fa qu	1281328
-上海市浦东新区	shang hai shi pu dong xin qu	1281100
+上海市浦东新区	shang hai shi pu dong xin qu	738
 商河经济开发区	shang he jing ji kai fa qu	1280872
 歙县经济开发区	she xian jing ji kai fa qu	1280644
 沈阳市沈北新区	shen yang shi shen bei xin qu	1280416

@@ -16,19 +16,19 @@ columns:
 ...
 切刀	qie dao	4000000
 地柜	di gui	3998697
-蛭石	zhi shi	3997394
-筒灯	tong deng	3996091
+蛭石	zhi shi	2563308
+筒灯	tong deng	52524
 中框	zhong kuang	3994788
 醛类	quan lei	3993485
 抓钩	zhua gou	3992182
 养肾	yang shen	3990879
 风叶	feng ye	3989576
-酚类	fen lei	3988273
+酚类	fen lei	356706
 护头	hu tou	3986970
-童靴	tong xue	3985667
+童靴	tong xue	1798218
 护踝	hu huai	3984364
 杯架	bei jia	3983061
-角阀	jiao fa	3981758
+角阀	jiao fa	25452
 快开	kuai kai	3980455
 铜氧化物	tong yang hua wu	3979152
 天丝	tian si	3977849
@@ -40,7 +40,7 @@ columns:
 瓶体	ping ti	3970031
 除毛	chu mao	3968728
 麦类	mai lei	3967425
-板岩	ban yan	3966122
+板岩	ban yan	90090
 门夹	men jia	3964819
 阀芯	fa xin	3963516
 苯醌	ben kun	3962213
@@ -54,7 +54,7 @@ columns:
 蟹类	xie lei	3951789
 锅刷	guo shua	3950486
 氪气	ke qi	3949183
-页片	ye pian	3947880
+页片	ye pian	29790
 角灯	jiao deng	3946577
 阀片	fa pian	3945274
 刀杆	dao gan	3943971
@@ -65,29 +65,29 @@ columns:
 钢锉	gang cuo	3937456
 弹拨类乐器	tan bo lei yue qi	3936153
 绒帽	rong mao	3934850
-手饰	shou shi	3933547
-废铝	fei lv	3932244
+手饰	shou shi	53838
+废铝	fei lv	43740
 长统袜	chang tong wa	3930941
-鞋撑	xie cheng	3929638
+鞋撑	xie cheng	83646
 排针	pai zhen	3928335
 焊台	han tai	3927032
 板坯	ban pi	3925729
 砂带	sha dai	3924426
 蓝晶石	lan jing shi	3923123
-废布	fei bu	3921820
+废布	fei bu	31014
 法兰盘	fa lan pan	3920517
 羊眼	yang yan	3919214
 地巾	di jin	3917911
 台钻	tai zuan	3916608
 塑料打火机	su liao da huo ji	3915305
-版材	ban cai	3914002
+版材	ban cai	38556
 鳖类	bie lei	3912699
 豆荚类	dou jia lei	3911396
 测厚仪	ce hou yi	3910093
 营业房	ying ye fang	3908790
 赛车手套	sai che shou tao	3907487
 护角	hu jiao	3906184
-拉刀	la dao	3904881
+拉刀	la dao	67014
 卫浴用具	wei yu yong ju	3903578
 标胶	biao jiao	3902275
 速溶茶	su rong cha	3900972
@@ -102,18 +102,18 @@ columns:
 板纸	ban zhi	3889245
 绝缘纸	jue yuan zhi	3887942
 纸袋纸	zhi dai zhi	3886639
-锯锉	ju cuo	3885336
-磨块	mo kuai	3884033
+锯锉	ju cuo	23706
+磨块	mo kuai	185184
 压力开关	ya li kai guan	3882730
-童椅	tong yi	3881427
+童椅	tong yi	285210
 鞋套机	xie tao ji	3880124
 放音设备	fang yin she bei	3878821
 非线性编辑系统	fei xian xing bian ji xi tong	3877518
 底阀	di fa	3876215
 砜类	feng lei	3874912
-酰卤	xian lu	3873609
+酰卤	xian lu	89982
 硬币清分机	ying bi qing fen ji	3872306
-方坯	fang pi	3871003
+方坯	fang pi	25506
 地震仪器	di zhen yi qi	3869700
 打击类乐器	da ji lei yue qi	3868397
 射箭用品	she jian yong pin	3867094
@@ -121,7 +121,7 @@ columns:
 美废	mei fei	3864488
 挂镜线	gua jing xian	3863185
 污物桶	wu wu tong	3861882
-油灰刀	you hui dao	3860579
+油灰刀	you hui dao	17442
 电子脉冲治疗仪	dian zi mai chong zhi liao yi	3859276
 矫正设备	jiao zheng she bei	3857973
 触片	chu pian	3856670
@@ -139,7 +139,7 @@ columns:
 锚绳	mao sheng	3841034
 厨用刀	chu yong dao	3839731
 电工钳	dian gong qian	3838428
-焊炬	han ju	3837125
+焊炬	han ju	22986
 鸭嘴钳	ya zui qian	3835822
 起动器	qi dong qi	3834519
 办公沙发	ban gong sha fa	3833216
@@ -192,7 +192,7 @@ columns:
 鱼皮革	yu pi ge	3771975
 生榛子	sheng zhen zi	3770672
 窗磁	chuang ci	3769369
-球罩	qiu zhao	3768066
+球罩	qiu zhao	55782
 甲壳素纤维	jia ke su xian wei	3766763
 锦类	jin lei	3765460
 丽新布	li xin bu	3764157
@@ -208,7 +208,7 @@ columns:
 闸把	zha ba	3751127
 杯纸	bei zhi	3749824
 纸品加工	zhi pin jia gong	3748521
-布轮	bu lun	3747218
+布轮	bu lun	158778
 斗齿	dou chi	3745915
 划线器	hua xian qi	3744612
 机床附件	ji chuang fu jian	3743309

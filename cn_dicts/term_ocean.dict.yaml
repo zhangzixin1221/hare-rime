@@ -15,8 +15,8 @@ columns:
 主动声呐	zhu dong sheng na	4999970
 仿生推进	fang sheng tui jin	4999955
 侧扫声呐	ce sao sheng na	4999940
-信号处理	xin hao chu li	4999925
-信噪比	xin zao bi	4999910
+信号处理	xin hao chu li	11430
+信噪比	xin zao bi	9090
 内波	nei bo	4999895
 冰载荷	bing zai he	4999880
 冲刷	chong shua	4999865
@@ -26,22 +26,22 @@ columns:
 单桩基础	dan zhuang ji chu	4999805
 单点系泊	dan dian ji bo	4999790
 单立柱平台	dan li zhu ping tai	4999775
-卫星通信	wei xing tong xin	4999760
+卫星通信	wei xing tong xin	3708
 可燃冰	ke ran bing	4999745
-吸声	xi sheng	4999730
-周期	zhou qi	4999715
+吸声	xi sheng	155952
+周期	zhou qi	239904
 喷水推进	pen shui tui jin	4999700
-回收	hui shou	4999685
+回收	hui shou	85032
 固定式平台	gu ding shi ping tai	4999670
 地质勘察	di zhi kan cha	4999655
 地震载荷	di zhen zai he	4999640
-基阵	ji zhen	4999625
+基阵	ji zhen	25236
 声传播	sheng chuan bo	4999610
 声吸收	sheng xi shou	4999595
 声呐	sheng na	4999580
 声学定位	sheng xue ding wei	4999565
 声散射	sheng san she	4999550
-声线	sheng xian	4999535
+声线	sheng xian	25938
 声速剖面	sheng su pou mian	4999520
 声隐身	sheng yin shen	4999505
 多普勒测速	duo pu lei ce su	4999490
@@ -60,7 +60,7 @@ columns:
 扑翼	pu yi	4999295
 拖曳试验	tuo ye shi yan	4999280
 换能器	huan neng qi	4999265
-推进器	tui jin qi	4999250
+推进器	tui jin qi	7362
 操纵面	cao zong mian	4999235
 无人潜航器	wu ren qian hang qi	4999220
 时频分析	shi pin fen xi	4999205
@@ -119,16 +119,16 @@ columns:
 深海采矿	shen hai cai kuang	4998410
 混响	hun xiang	4998395
 滑翔机	hua xiang ji	4998380
-滤波器	lv bo qi	4998365
-潜器	qian qi	4998350
+滤波器	lv bo qi	11538
+潜器	qian qi	396540
 潜标	qian biao	4998335
-潜深	qian shen	4998320
+潜深	qian shen	48078
 潮位	chao wei	4998305
-潮汐	chao xi	4998290
+潮汐	chao xi	201600
 潮汐能	chao xi neng	4998275
-潮流	chao liu	4998260
+潮流	chao liu	59310
 热动力	re dong li	4998245
-燃料电池	ran liao dian chi	4998230
+燃料电池	ran liao dian chi	6048
 盐度	yan du	4998215
 目标强度	mu biao qiang du	4998200
 目标识别	mu biao shi bie	4998185
@@ -137,7 +137,7 @@ columns:
 系泊系统	ji bo xi tong	4998140
 组合导航	zu he dao hang	4998125
 续航力	xu hang li	4998110
-网箱	wang xiang	4998095
+网箱	wang xiang	26964
 耐压壳	nai ya ke	4998080
 耐压结构	nai ya jie gou	4998065
 能源系统	neng yuan xi tong	4998050
@@ -153,17 +153,17 @@ columns:
 超深水	chao shen shui	4997900
 载人潜水器	zai ren qian shui qi	4997885
 边际油田	bian ji you tian	4997870
-通信	tong xin	4997855
+通信	tong xin	102762
 遥控水下机器人	yao kong shui xia ji qi ren	4997840
 重力式平台	zhong li shi ping tai	4997825
 铺管船	pu guan chuan	4997810
 锚泊	mao bo	4997795
 锚链	mao lian	4997780
-隔声	ge sheng	4997765
+隔声	ge sheng	28764
 隔水管	ge shui guan	4997750
 频谱分析	pin pu fen xi	4997735
 风暴潮	feng bao chao	4997720
 风机基础	feng ji ji chu	4997705
 风浪	feng lang	4997690
 风载荷	feng zai he	4997675
-鱼雷	yu lei	4997660
+鱼雷	yu lei	31950

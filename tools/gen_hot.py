@@ -324,6 +324,8 @@ def main():
     write_dict(OUT, rows, today)
     write_state(STATE, kept)
     print("写入", OUT)
+    import apply_priority
+    apply_priority.run()
     return 0
 
 

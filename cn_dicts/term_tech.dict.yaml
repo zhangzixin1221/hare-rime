@@ -10,183 +10,183 @@ columns:
   - code
   - weight
 ...
-一致性	yi zhi xing	5000000
+一致性	yi zhi xing	47988
 上行	shang hang	4999985
-下行	xia xing	4999970
+下行	xia xing	30924
 丢包	diu bao	4999955
-中间件	zhong jian jian	4999940
-主题	zhu ti	4999925
-事务	shi wu	4999910
-二叉树	er cha shu	4999895
-云服务器	yun fu wu qi	4999880
+中间件	zhong jian jian	14238
+主题	zhu ti	411228
+事务	shi wu	426906
+二叉树	er cha shu	11214
+云服务器	yun fu wu qi	10440
 互斥锁	hu chi suo	4999865
-代理	dai li	4999850
+代理	dai li	138078
 代码审查	dai ma shen cha	4999835
 代码片段	dai ma pian duan	4999820
-任务管理器	ren wu guan li qi	4999805
-作用域	zuo yong yu	4999790
-依赖	yi lai	4999775
+任务管理器	ren wu guan li qi	2142
+作用域	zuo yong yu	21186
+依赖	yi lai	193428
 依赖安装	yi lai an zhuang	4999760
 便携版	bian xie ban	4999745
-内存占用	nei cun zhan yong	4999730
+内存占用	nei cun zhan yong	5454
 内存泄漏	nei cun xie lou	4999715
 内存溢出	nei cun yi chu	4999700
 内容分发网络	nei rong fen fa wang luo	4999685
-内核	nei he	4999670
-内网穿透	nei wang chuan tou	4999655
+内核	nei he	109782
+内网穿透	nei wang chuan tou	3510
 函数式	han shu shi	4999640
-分区	fen qu	4999625
-分布式	fen bu shi	4999610
-分支	fen zhi	4999595
-分流	fen liu	4999580
+分区	fen qu	55260
+分布式	fen bu shi	38952
+分支	fen zhi	94302
+分流	fen liu	30870
 刷机	shua ji	4999565
 剪贴板	jian tie ban	4999550
-加密	jia mi	4999535
+加密	jia mi	57168
 包管理器	bao guan li qi	4999520
-协程	xie cheng	4999505
-协议	xie yi	4999490
-单元测试	dan yuan ce shi	4999475
-压力测试	ya li ce shi	4999460
-压缩包	ya suo bao	4999445
-参数	can shu	4999430
+协程	xie cheng	83646
+协议	xie yi	205056
+单元测试	dan yuan ce shi	8262
+压力测试	ya li ce shi	6840
+压缩包	ya suo bao	7560
+参数	can shu	251388
 反向代理	fan xiang dai li	4999415
 反序列化	fan xu lie hua	4999400
-变量	bian liang	4999385
+变量	bian liang	114102
 合并冲突	he bing chong tu	4999370
 告警	gao jing	4999355
 命令行	ming ling xing	4999340
 哈希表	ha xi biao	4999325
 回滚	hui gun	4999310
-回调	hui diao	4999295
+回调	hui diao	32832
 固件	gu jian	4999280
-垃圾回收	la ji hui shou	4999265
+垃圾回收	la ji hui shou	3816
 域名解析	yu ming jie xi	4999250
-备份	bei fen	4999235
+备份	bei fen	54162
 多态	duo tai	4999220
-字符串	zi fu chuan	4999205
+字符串	zi fu chuan	31518
 守护进程	shou hu jin cheng	4999190
-安装包	an zhuang bao	4999175
+安装包	an zhuang bao	15300
 定时任务	ding shi ren wu	4999160
-容器	rong qi	4999145
+容器	rong qi	70758
 容器化	rong qi hua	4999130
-对象存储	dui xiang cun chu	4999115
-封装	feng zhuang	4999100
-带宽	dai kuan	4999085
+对象存储	dui xiang cun chu	3456
+封装	feng zhuang	48114
+带宽	dai kuan	199620
 常量	chang liang	4999070
 幂等	mi deng	4999055
-并发	bing fa	4999040
-序列化	xu lie hua	4999025
-延迟	yan chi	4999010
+并发	bing fa	25668
+序列化	xu lie hua	7200
+延迟	yan chi	87498
 开机启动	kai ji qi dong	4998995
-异步	yi bu	4998980
+异步	yi bu	86616
 录屏	lu ping	4998965
-微服务	wei fu wu	4998950
-心跳	xin tiao	4998935
-快捷键	kuai jie jian	4998920
+微服务	wei fu wu	14868
+心跳	xin tiao	34074
+快捷键	kuai jie jian	35190
 快照	kuai zhao	4998905
-性能优化	xing neng you hua	4998890
-截图	jie tu	4998875
-扩展	kuo zhan	4998860
+性能优化	xing neng you hua	8064
+截图	jie tu	234396
+扩展	kuo zhan	158904
 报错	bao cuo	4998845
 拉取	la qu	4998830
-挂载	gua zai	4998815
-指针	zhi zhen	4998800
-排序	pai xu	4998785
-接口	jie kou	4998770
-推送	tui song	4998755
-提交	ti jiao	4998740
-插件	cha jian	4998725
+挂载	gua zai	52038
+指针	zhi zhen	35694
+排序	pai xu	108720
+接口	jie kou	169398
+推送	tui song	111474
+提交	ti jiao	158922
+插件	cha jian	170892
 插件市场	cha jian shi chang	4998710
-操作系统	cao zuo xi tong	4998695
-数据结构	shu ju jie gou	4998680
-数组	shu zu	4998665
-文件系统	wen jian xi tong	4998650
+操作系统	cao zuo xi tong	131616
+数据结构	shu ju jie gou	82620
+数组	shu zu	44010
+文件系统	wen jian xi tong	15948
 文档注释	wen dang zhu shi	4998635
 断点	duan dian	4998620
 断点调试	duan dian tiao shi	4998605
-日志	ri zhi	4998590
+日志	ri zhi	48258
 日志轮转	ri zhi lun zhuan	4998575
-时间复杂度	shi jian fu za du	4998560
+时间复杂度	shi jian fu za du	15678
 更新日志	geng xin ri zhi	4998545
-服务	fu wu	4998530
-权限	quan xian	4998515
+服务	fu wu	891432
+权限	quan xian	83664
 权限位	quan xian wei	4998500
-查找	cha zhao	4998485
-查询	cha xun	4998470
+查找	cha zhao	86634
+查询	cha xun	228654
 校验	jiao yan	4998455
-格式化	ge shi hua	4998440
-模块	mo kuai	4998425
-正则表达式	zheng ze biao da shi	4998410
-死锁	si suo	4998395
-泛型	fan xing	4998380
+格式化	ge shi hua	10422
+模块	mo kuai	185184
+正则表达式	zheng ze biao da shi	9162
+死锁	si suo	27450
+泛型	fan xing	22446
 注册表	zhu ce biao	4998365
-消息队列	xiao xi dui lie	4998350
-激活	ji huo	4998335
+消息队列	xiao xi dui lie	6498
+激活	ji huo	84186
 灰度发布	hui du fa bu	4998320
 熔断	rong duan	4998305
-版本号	ban ben hao	4998290
-版本控制	ban ben kong zhi	4998275
-环境变量	huan jing bian liang	4998260
+版本号	ban ben hao	9450
+版本控制	ban ben kong zhi	4086
+环境变量	huan jing bian liang	3960
 环境配置	huan jing pei zhi	4998245
-监控	jian kong	4998230
-破解	po jie	4998215
+监控	jian kong	96750
+破解	po jie	73656
 磁盘空间	ci pan kong jian	4998200
 空指针	kong zhi zhen	4998185
-空间复杂度	kong jian fu za du	4998170
-端口	duan kou	4998155
+空间复杂度	kong jian fu za du	3834
+端口	duan kou	36666
 端口映射	duan kou ying she	4998140
-算法	suan fa	4998125
+算法	suan fa	547578
 类型转换	lei xing zhuan huan	4998110
-索引	suo yin	4998095
+索引	suo yin	87300
 红黑树	hong hei shu	4998080
-线程	xian cheng	4998065
-终端	zhong duan	4998050
-继承	ji cheng	4998035
+线程	xian cheng	57888
+终端	zhong duan	53334
+继承	ji cheng	107118
 绿色版	lv se ban	4998020
-缓存	huan cun	4998005
-编排	bian pai	4997990
-编码	bian ma	4997975
-编译	bian yi	4997960
+缓存	huan cun	67662
+编排	bian pai	46404
+编码	bian ma	79974
+编译	bian yi	52524
 编译错误	bian yi cuo wu	4997945
-节点	jie dian	4997930
-虚拟机	xu ni ji	4997915
+节点	jie dian	136980
+虚拟机	xu ni ji	32670
 虚拟环境	xu ni huan jing	4997900
 规则集	gui ze ji	4997885
 解压	jie ya	4997870
-解密	jie mi	4997855
+解密	jie mi	42390
 解码	jie ma	4997840
-解释	jie shi	4997825
-订阅	ding yue	4997810
+解释	jie shi	677700
+订阅	ding yue	64692
 订阅制	ding yue zhi	4997795
-许可证	xu ke zheng	4997780
-证书	zheng shu	4997765
+许可证	xu ke zheng	14058
+证书	zheng shu	282186
 调试器	tiao shi qi	4997750
-负载均衡	fu zai jun heng	4997735
-超时	chao shi	4997720
+负载均衡	fu zai jun heng	8028
+超时	chao shi	125316
 轮询	lun xun	4997705
 软链接	ruan lian jie	4997690
-迁移	qian yi	4997675
-运行时	yun xing shi	4997660
-进程	jin cheng	4997645
+迁移	qian yi	48402
+运行时	yun xing shi	15552
+进程	jin cheng	98928
 远程登录	yuan cheng deng lu	4997630
-迭代	die dai	4997615
+迭代	die dai	97578
 递归	di gui	4997600
-遍历	bian li	4997585
-部署	bu shu	4997570
-配置文件	pei zhi wen jian	4997555
+遍历	bian li	66924
+部署	bu shu	70398
+配置文件	pei zhi wen jian	14022
 重构	zhong gou	4997540
-重试	zhong shi	4997525
+重试	zhong shi	174096
 链表	lian biao	4997510
-镜像	jing xiang	4997495
+镜像	jing xiang	51570
 镜像源	jing xiang yuan	4997480
 闭包	bi bao	4997465
-队列	dui lie	4997450
-防火墙	fang huo qiang	4997435
+队列	dui lie	25092
+防火墙	fang huo qiang	10314
 限流	xian liu	4997420
-隧道	sui dao	4997405
-集成测试	ji cheng ce shi	4997390
-集群	ji qun	4997375
-面向对象	mian xiang dui xiang	4997360
-驱动	qu dong	4997345
-驱动程序	qu dong cheng xu	4997330
+隧道	sui dao	33462
+集成测试	ji cheng ce shi	3564
+集群	ji qun	32130
+面向对象	mian xiang dui xiang	17370
+驱动	qu dong	125838
+驱动程序	qu dong cheng xu	3510
 默认值	mo ren zhi	4997315

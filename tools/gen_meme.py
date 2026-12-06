@@ -62,6 +62,8 @@ def main():
             f.write("%s\t%s\t%d\n" % (word, code, weight))
 
     print("写入 %s：%d 条；跳过 %d 条 %s" % (OUT, len(rows), len(skipped), skipped[:10]))
+    import apply_priority
+    apply_priority.run()
     return 0
 
 

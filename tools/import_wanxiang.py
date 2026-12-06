@@ -216,6 +216,8 @@ def main():
                    "3–4 字补充词（只收主库没有的，不改已有排序）")
     else:
         print("缺少 jichu，跳过词频校准")
+    import apply_priority
+    apply_priority.run()
     return 0
 
 

@@ -11,15 +11,15 @@ columns:
   - weight
 ...
 三体船	san ti chuan	5000000
-上层建筑	shang ceng jian zhu	4999985
+上层建筑	shang ceng jian zhu	7056
 上浪	shang lang	4999970
-下水	xia shui	4999955
+下水	xia shui	27450
 中和轴	zhong he zhou	4999940
 中横剖面系数	zhong heng pou mian xi shu	4999925
 中速机	zhong su ji	4999910
 中间轴	zhong jian zhou	4999895
 主尺度	zhu chi du	4999880
-主机	zhu ji	4999865
+主机	zhu ji	157500
 主机选型	zhu ji xuan xing	4999850
 交船	jiao chuan	4999835
 伴流	ban liu	4999820
@@ -37,7 +37,7 @@ columns:
 分段吊装	fen duan diao zhuang	4999640
 分段建造	fen duan jian zao	4999625
 分舱	fen cang	4999610
-切割	qie ge	4999595
+切割	qie ge	50490
 初稳性	chu wen xing	4999580
 剖面模数	pou mian mo shu	4999565
 剪力图	jian li tu	4999550
@@ -46,7 +46,7 @@ columns:
 动力装置	dong li zhuang zhi	4999505
 化学品船	hua xue pin chuan	4999490
 半潜船	ban qian chuan	4999475
-压缩机	ya suo ji	4999460
+压缩机	ya suo ji	7722
 压载水管理公约	ya zai shui guan li gong yue	4999445
 压载水系统	ya zai shui xi tong	4999430
 双体船	shuang ti chuan	4999415
@@ -65,16 +65,16 @@ columns:
 复原力矩	fu yuan li ju	4999220
 外板	wai ban	4999205
 大倾角稳性	da qing jiao wen xing	4999190
-失速	shi su	4999175
+失速	shi su	39780
 客滚船	ke gun chuan	4999160
 密封装置	mi feng zhuang zhi	4999145
 密性试验	mi xing shi yan	4999130
 射线检测	she xian jian ce	4999115
 小水线面双体船	xiao shui xian mian shuang ti chuan	4999100
-尾柱	wei zhu	4999085
+尾柱	wei zhu	526356
 尾轴	wei zhou	4999070
 局部强度	ju bu qiang du	4999055
-屈曲	qu qu	4999040
+屈曲	qu qu	27810
 屈服强度	qu fu qiang du	4999025
 工程船	gong cheng chuan	4999010
 布置图	bu zhi tu	4998995
@@ -92,7 +92,7 @@ columns:
 总段建造	zong duan jian zao	4998815
 总纵强度	zong zong qiang du	4998800
 惯性矩	guan xing ju	4998785
-成型	cheng xing	4998770
+成型	cheng xing	45144
 扶正力矩	fu zheng li ju	4998755
 抗沉性	kang chen xing	4998740
 拆船	chai chuan	4998725
@@ -126,12 +126,12 @@ columns:
 核动力	he dong li	4998305
 桨叶	jiang ye	4998290
 桨毂	jiang gu	4998275
-检验	jian yan	4998260
+检验	jian yan	117288
 棱形系数	leng xing xi shu	4998245
 横倾	heng qing	4998230
 横向强度	heng xiang qiang du	4998215
 横摇	heng yao	4998200
-横梁	heng liang	4998185
+横梁	heng liang	109620
 横荡	heng dang	4998170
 残余应力	can yu ying li	4998155
 母型船	mu xing chuan	4998140
@@ -144,10 +144,10 @@ columns:
 法定检验	fa ding jian yan	4998035
 波浪增阻	bo lang zeng zu	4998020
 波浪弯矩	bo lang wan ju	4998005
-浮性	fu xing	4997990
+浮性	fu xing	35460
 浮船坞	fu chuan wu	4997975
 海上人命安全公约	hai shang ren ming an quan gong yue	4997960
-涂层	tu ceng	4997945
+涂层	tu ceng	47556
 涂装	tu zhuang	4997930
 消防设备	xiao fang she bei	4997915
 液化天然气船	ye hua tian ran qi chuan	4997900
@@ -166,18 +166,18 @@ columns:
 燃气轮机	ran qi lun ji	4997705
 燃油系统	ran you xi tong	4997690
 班轮	ban lun	4997675
-甲板	jia ban	4997660
+甲板	jia ban	222192
 甲板室	jia ban shi	4997645
 电力推进	dian li tui jin	4997630
 电缆	dian lan	4997615
-疲劳	pi lao	4997600
+疲劳	pi lao	47430
 疲劳寿命	pi lao shou ming	4997585
 疲劳裂纹	pi lao lie wen	4997570
 盘面比	pan mian bi	4997555
-砰击	peng ji	4997540
+砰击	peng ji	36918
 破冰船	po bing chuan	4997525
 破舱稳性	po cang wen xing	4997510
-离合器	li he qi	4997495
+离合器	li he qi	19458
 科考船	ke kao chuan	4997480
 稳性	wen xing	4997465
 稳性校核	wen xing jiao he	4997450
@@ -187,12 +187,12 @@ columns:
 空泡水筒	kong pao shui tong	4997390
 空蚀	kong shi	4997375
 空调系统	kong tiao xi tong	4997360
-管系	guan xi	4997345
+管系	guan xi	907434
 精度控制	jing du kong zhi	4997330
 系泊设备	ji bo she bei	4997315
 系泊试验	ji bo shi yan	4997300
 纵倾	zong qing	4997285
-纵摇	zong yao	4997270
+纵摇	zong yao	51948
 纵荡	zong dang	4997255
 纵骨	zong gu	4997240
 结构优化	jie gou you hua	4997225
@@ -203,7 +203,7 @@ columns:
 肋板	lei ban	4997150
 肋骨	lei gu	4997135
 胎架	tai jia	4997120
-腐蚀	fu shi	4997105
+腐蚀	fu shi	203886
 腐蚀防护	fu shi fang hu	4997090
 航向稳定性	hang xiang wen ding xing	4997075
 航行试验	hang xing shi yan	4997060
@@ -222,16 +222,16 @@ columns:
 船体结构	chuan ti jie gou	4996865
 船厂	chuan chang	4996850
 船台	chuan tai	4996835
-船坞	chuan wu	4996820
+船坞	chuan wu	27468
 船型	chuan xing	4996805
 船旗国	chuan qi guo	4996790
 船模试验	chuan mo shi yan	4996775
 船级社	chuan ji she	4996760
 船级社规范	chuan ji she gui fan	4996745
 船舶设计	chuan bo she ji	4996730
-舾装	xi zhuang	4996715
+舾装	xi zhuang	27864
 营运船	ying yun chuan	4996700
-螺旋桨	luo xuan jiang	4996685
+螺旋桨	luo xuan jiang	15174
 螺旋桨设计	luo xuan jiang she ji	4996670
 螺旋桨轴	luo xuan jiang zhou	4996655
 螺距	luo ju	4996640
@@ -247,10 +247,10 @@ columns:
 轴系	zhou xi	4996490
 轴系设计	zhou xi she ji	4996475
 载重量	zai zhong liang	4996460
-辅机	fu ji	4996445
+辅机	fu ji	47286
 逃生通道	tao sheng tong dao	4996430
 通风系统	tong feng xi tong	4996415
-邮轮	you lun	4996400
+邮轮	you lun	35514
 重量重心	zhong liang zhong xin	4996385
 铆接	mao jie	4996370
 锅炉	guo lu	4996355
@@ -263,7 +263,7 @@ columns:
 集装箱船	ji zhuang xiang chuan	4996250
 静水弯矩	jing shui wan ju	4996235
 风机	feng ji	4996220
-首摇	shou yao	4996205
+首摇	shou yao	40842
 首柱	shou zhu	4996190
 驳船	bo chuan	4996175
 骨材	gu cai	4996160

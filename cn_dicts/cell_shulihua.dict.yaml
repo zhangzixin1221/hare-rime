@@ -15,38 +15,38 @@ columns:
   - weight
 ...
 粘性	nian xing	4500000
-张量	zhang liang	4499948
-粘度	nian du	4499896
+张量	zhang liang	32796
+粘度	nian du	97020
 赛罗	sai luo	4499844
-连结	lian jie	4499792
+连结	lian jie	620694
 泛函	fan han	4499740
 硫磺	liu huang	4499688
 到底有多大	dao di you duo da	4499636
-流形	liu xing	4499584
+流形	liu xing	214614
 残差	can cha	4499532
 本征态	ben zheng tai	4499480
 瑞特	rui te	4499428
-科里	ke li	4499376
+科里	ke li	55692
 粘合剂	nian he ji	4499324
 变分	bian fen	4499272
 类群	lei qun	4499220
 在自然界中	zai zi ran jie zhong	4499168
 李群	li qun	4499116
-西拉	xi la	4499064
+西拉	xi la	81198
 路径积分	lu jing ji fen	4499012
-微扰	wei rao	4498960
+微扰	wei rao	146466
 因子模型	yin zi mo xing	4498908
 球差	qiu cha	4498856
 将其称为	jiang qi cheng wei	4498804
 向量场	xiang liang chang	4498752
-图象	tu xiang	4498700
+图象	tu xiang	175680
 协变	xie bian	4498648
 减除	jian chu	4498596
 泰勒展开	tai le zhan kai	4498544
 虚位移	xu wei yi	4498492
 价带	jia dai	4498440
 化学势	hua xue shi	4498388
-胶子	jiao zi	4498336
+胶子	jiao zi	30042
 迎角	ying jiao	4498284
 拉格朗日函数	la ge lang ri han shu	4498232
 希尔伯特空间	xi er bo te kong jian	4498180
@@ -60,7 +60,7 @@ columns:
 二恶英	er e ying	4497764
 标量场	biao liang chang	4497712
 时变	shi bian	4497660
-圆图	yuan tu	4497608
+圆图	yuan tu	36378
 配合物	pei he wu	4497556
 离散时间	li san shi jian	4497504
 尾段	wei duan	4497452
@@ -79,23 +79,23 @@ columns:
 无可避免地	wu ke bi mian di	4496776
 上链	shang lian	4496724
 玻恩	bo en	4496672
-柯西	ke xi	4496620
+柯西	ke xi	292680
 主族	zhu zu	4496568
 相消	xiang xiao	4496516
 磁畴	ci chou	4496464
-基弧	ji hu	4496412
+基弧	ji hu	856458
 自由场	zi you chang	4496360
 镁粉	mei fen	4496308
 标碳烷	biao tan wan	4496256
 标键烷	biao jian wan	4496204
-快子	kuai zi	4496152
+快子	kuai zi	32310
 构形	gou xing	4496100
-可积	ke ji	4496048
+可积	ke ji	336114
 微分形式	wei fen xing shi	4495996
 基向量	ji xiang liang	4495944
 无穷维	wu qiong wei	4495892
 卟啉	bu lin	4495840
-基亚	ji ya	4495788
+基亚	ji ya	53748
 位矢	wei shi	4495736
 重整化群	chong zheng hua qun	4495684
 先验分布	xian yan fen bu	4495632
@@ -103,7 +103,7 @@ columns:
 对易	dui yi	4495528
 同位旋	tong wei xuan	4495476
 暂态	zan tai	4495424
-二苯	er ben	4495372
+二苯	er ben	64170
 正则项	zheng ze xiang	4495320
 哈密顿原理	ha mi dun yuan li	4495268
 库恩	ku en	4495216
@@ -113,14 +113,14 @@ columns:
 定态	ding tai	4495008
 对角化	dui jiao hua	4494956
 欧拉角	ou la jiao	4494904
-移项	yi xiang	4494852
+移项	yi xiang	195174
 共轭效应	gong e xiao ying	4494800
 保守力	bao shou li	4494748
 二次量子化	er ci liang zi hua	4494696
 内禀	nei bing	4494644
 出射	chu she	4494592
-时滞	shi zhi	4494540
-初态	chu tai	4494488
+时滞	shi zhi	370746
+初态	chu tai	39168
 焰色反应	yan se fan ying	4494436
 油分	you fen	4494384
 密度矩阵	mi du ju zhen	4494332
@@ -139,11 +139,11 @@ columns:
 梯度方向	ti du fang xiang	4493656
 有界	you jie	4493604
 爱因斯坦场方程	ai yin si tan chang fang cheng	4493552
-凸性	tu xing	4493500
+凸性	tu xing	99576
 场曲	chang qu	4493448
 爱因斯坦方程	ai yin si tan fang cheng	4493396
 连续变量	lian xu bian liang	4493344
-长石	chang shi	4493292
+长石	chang shi	436482
 松油	song you	4493240
 最优化问题	zui you hua wen ti	4493188
 狄拉克方程	di la ke fang cheng	4493136
@@ -152,11 +152,11 @@ columns:
 概率测度	gai lv ce du	4492980
 费曼图	fei man tu	4492928
 多元微积分	duo yuan wei ji fen	4492876
-三角架	san jiao jia	4492824
+三角架	san jiao jia	23166
 对易关系	dui yi guan xi	4492772
 鞍点	an dian	4492720
 独立样本	du li yang ben	4492668
-主部	zhu bu	4492616
+主部	zhu bu	127512
 群青	qun qing	4492564
 手征	shou zheng	4492512
 铝片	lv pian	4492460
@@ -180,13 +180,13 @@ columns:
 延拓	yan tuo	4491524
 湮灭算符	yan mie suan fu	4491472
 联合分布	lian he fen bu	4491420
-伽玛射线	ga ma she xian	4491368
+伽玛射线	ga ma she xian	4590
 峰度	feng du	4491316
-阶矩	jie ju	4491264
+阶矩	jie ju	300960
 能面	neng mian	4491212
 张量积	zhang liang ji	4491160
 磁量子数	ci liang zi shu	4491108
-制碱	zhi jian	4491056
+制碱	zhi jian	1608372
 正则量子化	zheng ze liang zi hua	4491004
 铜柱	tong zhu	4490952
 概率幅	gai lv fu	4490900
@@ -195,11 +195,11 @@ columns:
 甲醇钾	jia chun jia	4490744
 解空间	jie kong jian	4490692
 统计热力学	tong ji re li xue	4490640
-直积	zhi ji	4490588
+直积	zhi ji	60894
 全氟	quan fu	4490536
 高能光子	gao neng guang zi	4490484
 钯碳	ba tan	4490432
-场源	chang yuan	4490380
+场源	chang yuan	29106
 多体问题	duo ti wen ti	4490328
 嘉当	jia dang	4490276
 逆元	ni yuan	4490224
@@ -210,27 +210,27 @@ columns:
 聚醚	ju mi	4489964
 钨棒	wu bang	4489912
 玻尔兹曼常数	bo er zi man chang shu	4489860
-半格	ban ge	4489808
+半格	ban ge	69804
 对称群	dui chen qun	4489756
 托姆	tuo mu	4489704
 正交分解	zheng jiao fen jie	4489652
 磁化强度	ci hua qiang du	4489600
 亲核试剂	qin he shi ji	4489548
 卡茨	ka ci	4489496
-遍历性	bian li xing	4489444
-傅立叶级数	fu li ye ji shu	4489392
+遍历性	bian li xing	11772
+傅立叶级数	fu li ye ji shu	2556
 连续信号	lian xu xin hao	4489340
 随机微分方程	sui ji wei fen fang cheng	4489288
 张量分析	zhang liang fen xi	4489236
-直纹	zhi wen	4489184
+直纹	zhi wen	35298
 最速降线问题	zui su jiang xian wen ti	4489132
 定态薛定谔方程	ding tai xue ding e fang cheng	4489080
 竞争均衡	jing zheng jun heng	4489028
 弹性散射	tan xing san she	4488976
 外积	wai ji	4488924
 主光线	zhu guang xian	4488872
-镁条	mei tiao	4488820
-单格	dan ge	4488768
+镁条	mei tiao	22392
+单格	dan ge	96444
 交图	jiao tu	4488716
 连续谱	lian xu pu	4488664
 平衡方程	ping heng fang cheng	4488612
@@ -250,7 +250,7 @@ columns:
 高斯光束	gao si guang shu	4487884
 叔丁基锂	shu ding ji li	4487832
 闭链	bi lian	4487780
-解集	jie ji	4487728
+解集	jie ji	77526
 效用理论	xiao yong li lun	4487676
 因子组合	yin zi zu he	4487624
 丙二烯	bing er xi	4487572
@@ -273,7 +273,7 @@ columns:
 爱因斯坦凝聚	ai yin si tan ning ju	4486688
 闵可夫斯基空间	min ke fu si ji kong jian	4486636
 幻数	huan shu	4486584
-金粒	jin li	4486532
+金粒	jin li	62784
 外焰	wai yan	4486480
 冲激响应	chong ji xiang ying	4486428
 对数正态分布	dui shu zheng tai fen bu	4486376
@@ -282,12 +282,12 @@ columns:
 实数域	shi shu yu	4486220
 醚菊酯	mi ju zhi	4486168
 酸盐	suan yan	4486116
-分比	fen bi	4486064
+分比	fen bi	23202
 分离变量法	fen li bian liang fa	4486012
-降阶	jiang jie	4485960
+降阶	jiang jie	219042
 拉格朗日中值定理	la ge lang ri zhong zhi ding li	4485908
 频域分析	pin yu fen xi	4485856
-取余	qu yu	4485804
+取余	qu yu	428904
 正态性检验	zheng tai xing jian yan	4485752
 电子能级	dian zi neng ji	4485700
 聚乙炔	ju yi que	4485648
@@ -299,7 +299,7 @@ columns:
 主丛	zhu cong	4485336
 艾拉莫德	ai la mo de	4485284
 单样本	dan yang ben	4485232
-极线	ji xian	4485180
+极线	ji xian	143316
 鸟苷酸	niao gan suan	4485128
 散射截面	san she jie mian	4485076
 盐酸特比萘芬	yan suan te bi nai fen	4485024
@@ -315,7 +315,7 @@ columns:
 标架	biao jia	4484504
 非线性规划	fei xian xing gui hua	4484452
 互补原理	hu bu yuan li	4484400
-开集	kai ji	4484348
+开集	kai ji	31032
 拉格朗日乘子法	la ge lang ri cheng zi fa	4484296
 平移对称	ping yi dui chen	4484244
 特征矩阵	te zheng ju zhen	4484192
@@ -333,7 +333,7 @@ columns:
 三重积分	san chong ji fen	4483568
 随机向量	sui ji xiang liang	4483516
 条件期望	tiao jian qi wang	4483464
-凸集	tu ji	4483412
+凸集	tu ji	36450
 线积分	xian ji fen	4483360
 振动方程	zhen dong fang cheng	4483308
 转移概率	zhuan yi gai lv	4483256
@@ -358,7 +358,7 @@ columns:
 自由变量	zi you bian liang	4482268
 足球烯	zu qiu xi	4482216
 波节	bo jie	4482164
-充磁	chong ci	4482112
+充磁	chong ci	74988
 造成巨大伤害	zao cheng ju da shang hai	4482060
 出度	chu du	4482008
 单值	dan zhi	4481956
@@ -370,7 +370,7 @@ columns:
 稳定轨道	wen ding gui dao	4481644
 陷门	xian men	4481592
 相对熵	xiang dui shang	4481540
-泄放	xie fang	4481488
+泄放	xie fang	22968
 修正项	xiu zheng xiang	4481436
 幺正变换	yao zheng bian huan	4481384
 相对介电常数	xiang dui jie dian chang shu	4481332
@@ -379,7 +379,7 @@ columns:
 高阶项	gao jie xiang	4481176
 拉格朗日乘数	la ge lang ri cheng shu	4481124
 切丛	qie cong	4481072
-数域	shu yu	4481020
+数域	shu yu	1164420
 随机控制	sui ji kong zhi	4480968
 停时	ting shi	4480916
 外微分	wai wei fen	4480864
@@ -387,11 +387,11 @@ columns:
 正二十面体	zheng er shi mian ti	4480760
 经典热力学	jing dian re li xue	4480708
 样本偏差	yang ben pian cha	4480656
-甾体	zai ti	4480604
+甾体	zai ti	61038
 氖泡	nai pao	4480552
 抗磁	kang ci	4480500
 绘景	hui jing	4480448
-差商	cha shang	4480396
+差商	cha shang	22626
 哈密顿方程	ha mi dun fang cheng	4480344
 零空间	ling kong jian	4480292
 求导法则	qiu dao fa ze	4480240
@@ -417,7 +417,7 @@ columns:
 自同构	zi tong gou	4479200
 斐林试剂	fei lin shi ji	4479148
 过氧化脲	guo yang hua niao	4479096
-依数性	yi shu xing	4479044
+依数性	yi shu xing	26298
 磁偶极子	ci ou ji zi	4478992
 圈图	quan tu	4478940
 生育酚乙酸酯	sheng yu fen yi suan zhi	4478888
@@ -425,7 +425,7 @@ columns:
 多重共线性	duo chong gong xian xing	4478784
 二部图	er bu tu	4478732
 椭圆运动	tuo yuan yun dong	4478680
-小集	xiao ji	4478628
+小集	xiao ji	29880
 亲电取代	qin dian qu dai	4478576
 萜类	tie lei	4478524
 微正则系综	wei zheng ze xi zong	4478472
@@ -435,7 +435,7 @@ columns:
 可重整	ke chong zheng	4478264
 瞬子	shun zi	4478212
 蒂索	di suo	4478160
-点场	dian chang	4478108
+点场	dian chang	39114
 法图集	fa tu ji	4478056
 方差齐性	fang cha qi xing	4478004
 仿射	fang she	4477952
@@ -447,7 +447,7 @@ columns:
 理想约束	li xiang yue shu	4477640
 马尔可夫过程	ma er ke fu guo cheng	4477588
 全形	quan xing	4477536
-数集	shu ji	4477484
+数集	shu ji	373824
 投影算符	tou ying suan fu	4477432
 无限远点	wu xian yuan dian	4477380
 演化算符	yan hua suan fu	4477328
@@ -460,10 +460,10 @@ columns:
 甲基氯	jia ji lv	4476964
 羟醛缩合	qiang quan suo he	4476912
 鲸油	jing you	4476860
-铂丝	bo si	4476808
+铂丝	bo si	26154
 价值可言	jia zhi ke yan	4476756
 轻核聚变	qing he ju bian	4476704
-酚红	fen hong	4476652
+酚红	fen hong	63216
 方差齐性检验	fang cha qi xing jian yan	4476600
 根域	gen yu	4476548
 估计误差	gu ji wu cha	4476496
@@ -474,7 +474,7 @@ columns:
 连续统	lian xu tong	4476236
 密度涨落	mi du zhang luo	4476184
 谱函数	pu han shu	4476132
-强解	qiang jie	4476080
+强解	qiang jie	35406
 全序	quan xu	4476028
 权重分布	quan zhong fen bu	4475976
 任意元素	ren yi yuan su	4475924
@@ -523,7 +523,7 @@ columns:
 二体问题	er ti wen ti	4473688
 广义函数	guang yi han shu	4473636
 极小化	ji xiao hua	4473584
-己知	ji zhi	4473532
+己知	ji zhi	308988
 开环系统	kai huan xi tong	4473480
 勒贝格积分	le bei ge ji fen	4473428
 黎曼积分	li man ji fen	4473376
@@ -535,7 +535,7 @@ columns:
 随机接入	sui ji jie ru	4473064
 维纳过程	wei na guo cheng	4473012
 线性近似	xian xing jin si	4472960
-相界	xiang jie	4472908
+相界	xiang jie	26352
 正则性	zheng ze xing	4472856
 周环	zhou huan	4472804
 自相关函数	zi xiang guan han shu	4472752
@@ -562,7 +562,7 @@ columns:
 线性运算	xian xing yun suan	4471660
 向量计算	xiang liang ji suan	4471608
 响应曲线	xiang ying qu xian	4471556
-子模	zi mu	4471504
+子模	zi mu	114480
 自旋轨道耦合	zi xuan gui dao ou he	4471452
 挥发性酸	hui fa xing suan	4471400
 基尔霍夫定律	ji er huo fu ding lv	4471348
@@ -582,7 +582,7 @@ columns:
 高斯积分	gao si ji fen	4470620
 哈密顿函数	ha mi dun han shu	4470568
 积分符号	ji fen fu hao	4470516
-极距	ji ju	4470464
+极距	ji ju	104256
 进法	jin fa	4470412
 近似公式	jin si gong shi	4470360
 径矢	jing shi	4470308
@@ -594,7 +594,7 @@ columns:
 树算法	shu suan fa	4469996
 样本大小	yang ben da xiao	4469944
 鞅测度	yang ce du	4469892
-终态	zhong tai	4469840
+终态	zhong tai	23508
 惰性电极	duo xing dian ji	4469788
 反应截面	fan ying jie mian	4469736
 间位	jian wei	4469684
@@ -618,7 +618,7 @@ columns:
 轨道计算	gui dao ji suan	4468748
 互谱	hu pu	4468696
 回归函数	hui gui han shu	4468644
-加细	jia xi	4468592
+加细	jia xi	60948
 尖锥	jian zhui	4468540
 矩阵求逆	ju zhen qiu ni	4468488
 扩域	kuo yu	4468436
@@ -770,7 +770,7 @@ columns:
 科顿	ke dun	4460844
 积雪草苷	ji xue cao gan	4460792
 壳聚糖季铵盐	ke ju tang ji an yan	4460740
-棉酚	mian fen	4460688
+棉酚	mian fen	37818
 碱式滴定管	jian shi di ding guan	4460636
 酸式滴定管	suan shi di ding guan	4460584
 变分问题	bian fen wen ti	4460532
@@ -783,7 +783,7 @@ columns:
 非参数统计	fei can shu tong ji	4460168
 复流形	fu liu xing	4460116
 含时薛定谔方程	han shi xue ding e fang cheng	4460064
-角距	jiao ju	4460012
+角距	jiao ju	24804
 阶乘函数	jie cheng han shu	4459960
 逆问题	ni wen ti	4459908
 偶然误差	ou ran wu cha	4459856
@@ -842,13 +842,13 @@ columns:
 函数符号	han shu fu hao	4457100
 积分曲线	ji fen qu xian	4457048
 极坐标图	ji zuo biao tu	4456996
-紧化	jin hua	4456944
+紧化	jin hua	200934
 决策变量	jue ce bian liang	4456892
 可解性	ke jie xing	4456840
 理发师悖论	li fa shi bei lun	4456788
 连续相变	lian xu xiang bian	4456736
 流图	liu tu	4456684
-论域	lun yu	4456632
+论域	lun yu	38034
 洛伦茨变换	luo lun ci bian huan	4456580
 蒙日	meng ri	4456528
 欧几里得距离	ou ji li de ju li	4456476
@@ -864,7 +864,7 @@ columns:
 主曲率	zhu qu lv	4455956
 准圆	zhun yuan	4455904
 子流形	zi liu xing	4455852
-子式	zi shi	4455800
+子式	zi shi	153540
 纵场	zong chang	4455748
 晶格能	jing ge neng	4455696
 气态氢化物	qi tai qing hua wu	4455644
@@ -882,14 +882,14 @@ columns:
 艾普拉唑	ai pu la zuo	4455020
 坩埚钳	gan guo qian	4454968
 内焰	nei yan	4454916
-锌粒	xin li	4454864
+锌粒	xin li	392562
 半球面	ban qiu mian	4454812
 变换函数	bian huan han shu	4454760
 策略改进	ce lue gai jin	4454708
 狄利克雷	di li ke lei	4454656
 多余信息	duo yu xin xi	4454604
 分解定理	fen jie ding li	4454552
-复形	fu xing	4454500
+复形	fu xing	35460
 环流量	huan liu liang	4454448
 积分路径	ji fen lu jing	4454396
 计数过程	ji shu guo cheng	4454344
@@ -900,7 +900,7 @@ columns:
 临界条件	lin jie tiao jian	4454084
 菱面体	ling mian ti	4454032
 零输入响应	ling shu ru xiang ying	4453980
-拟补	ni bu	4453928
+拟补	ni bu	86454
 拧数	ning shu	4453876
 偏微分方程数值解	pian wei fen fang cheng shu zhi jie	4453824
 平坦性	ping tan xing	4453772
@@ -936,16 +936,16 @@ columns:
 羟基酸	qiang ji suan	4452212
 铁电性	tie dian xing	4452160
 预聚合	yu ju he	4452108
-碱式	jian shi	4452056
-磁滞	ci zhi	4452004
+碱式	jian shi	56430
+磁滞	ci zhi	118206
 迈斯纳效应	mai si na xiao ying	4451952
 成功制造出	cheng gong zhi zao chu	4451900
 将其归类为	jiang qi gui lei wei	4451848
 总体设计部	zong ti she ji bu	4451796
 复标量场	fu biao liang chang	4451744
-入瞳	ru tong	4451692
+入瞳	ru tong	194868
 锁模	suo mo	4451640
-体视	ti shi	4451588
+体视	ti shi	187974
 范德华方程	fan de hua fang cheng	4451536
 丙酰胺	bing xian an	4451484
 氘化锂	dao hua li	4451432
@@ -963,7 +963,7 @@ columns:
 贝尔曼方程	bei er man fang cheng	4450808
 编码理论	bian ma li lun	4450756
 超几何函数	chao ji he han shu	4450704
-重分	chong fen	4450652
+重分	chong fen	98316
 冲激函数	chong ji han shu	4450600
 抽样框	chou yang kuang	4450548
 代数闭域	dai shu bi yu	4450496
@@ -978,7 +978,7 @@ columns:
 积分区域	ji fen qu yu	4450028
 尖点	jian dian	4449976
 角变换	jiao bian huan	4449924
-紧集	jin ji	4449872
+紧集	jin ji	49914
 卷积码	juan ji ma	4449820
 莱布尼茨公式	lai bu ni ci gong shi	4449768
 理想数	li xiang shu	4449716
@@ -994,7 +994,7 @@ columns:
 全纯函数	quan chun han shu	4449196
 权向量	quan xiang liang	4449144
 上半平面	shang ban ping mian	4449092
-上积	shang ji	4449040
+上积	shang ji	64440
 上象	shang xiang	4448988
 实矩阵	shi ju zhen	4448936
 斯托克斯方程	si tuo ke si fang cheng	4448884
@@ -1009,14 +1009,14 @@ columns:
 因子载荷	yin zi zai he	4448416
 圆截面	yuan jie mian	4448364
 张量形式	zhang liang xing shi	4448312
-值表	zhi biao	4448260
+值表	zhi biao	336726
 状态转移函数	zhuang tai zhuan yi han shu	4448208
 自相关系数	zi xiang guan xi shu	4448156
 最短路问题	zui duan lu wen ti	4448104
 背散射	bei san she	4448052
 铂金属	bo jin shu	4448000
 电极过程	dian ji guo cheng	4447948
-二酮	er tong	4447896
+二酮	er tong	178920
 镉红	ge hong	4447844
 冠醚	guan mi	4447792
 环丁烷	huan ding wan	4447740
@@ -1035,8 +1035,8 @@ columns:
 展青霉素	zhan qing mei su	4447064
 紫外吸收剂	zi wai xi shou ji	4447012
 青矾	qing fan	4446960
-锡石	xi shi	4446908
-布里杰	bu li jie	4446856
+锡石	xi shi	31950
+布里杰	bu li jie	93384
 甲基胞嘧啶	jia ji bao mi ding	4446804
 金棒	jin bang	4446752
 供应模式	gong ying mo shi	4446700
@@ -1062,8 +1062,8 @@ columns:
 脱氢胆固醇	tuo qing dan gu chun	4445660
 香草酸	xiang cao suan	4445608
 硬脂酸钠	ying zhi suan na	4445556
-凹角	ao jiao	4445504
-闭集	bi ji	4445452
+凹角	ao jiao	31536
+闭集	bi ji	428130
 比例线段	bi li xian duan	4445400
 闭曲线	bi qu xian	4445348
 边界曲线	bian jie qu xian	4445296
@@ -1091,7 +1091,7 @@ columns:
 共形映射	gong xing ying she	4444152
 广义函数空间	guang yi han shu kong jian	4444100
 广义相对性原理	guang yi xiang dui xing yuan li	4444048
-函子	han zi	4443996
+函子	han zi	123930
 回归曲线	hui gui qu xian	4443944
 几何基础	ji he ji chu	4443892
 级数求和	ji shu qiu he	4443840
@@ -1108,11 +1108,11 @@ columns:
 球面天文学	qiu mian tian wen xue	4443268
 三角形网格	san jiao xing wang ge	4443216
 上半连续	shang ban lian xu	4443164
-商图	shang tu	4443112
+商图	shang tu	178308
 双曲空间	shuang qu kong jian	4443060
 随机输入	sui ji shu ru	4443008
 网格间距	wang ge jian ju	4442956
-围道	wei dao	4442904
+围道	wei dao	438876
 唯一分解	wei yi fen jie	4442852
 唯一性定理	wei yi xing ding li	4442800
 线性约束	xian xing yue shu	4442748
@@ -1144,7 +1144,7 @@ columns:
 缓冲物	huan chong wu	4441396
 甲基牛磺酸	jia ji niu huang suan	4441344
 甲硫基	jia liu ji	4441292
-界区	jie qu	4441240
+界区	jie qu	31302
 力常数	li chang shu	4441188
 配位作用	pei wei zuo yong	4441136
 坯体	pi ti	4441084
@@ -1180,14 +1180,14 @@ columns:
 纽曼投影	niu man tou ying	4439524
 阿拉伯树胶	a la bo shu jiao	4439472
 苯醚菊酯	ben mi ju zhi	4439420
-吡唑	bi zuo	4439368
+吡唑	bi zuo	27018
 酚试剂	fen shi ji	4439316
-氟苯	fu ben	4439264
+氟苯	fu ben	65736
 氟米龙	fu mi long	4439212
 环丙胺	huan bing an	4439160
 菊糖	ju tang	4439108
 利鲁唑	li lu zuo	4439056
-硫酮	liu tong	4439004
+硫酮	liu tong	60588
 没食子儿茶素	mei shi zi er cha su	4438952
 氢化铝锂	qing hua lv li	4438900
 壬酸	ren suan	4438848
@@ -1215,7 +1215,7 @@ columns:
 等距嵌入	deng ju qian ru	4437704
 等位线	deng wei xian	4437652
 电报方程	dian bao fang cheng	4437600
-点谱	dian pu	4437548
+点谱	dian pu	306990
 典型群	dian xing qun	4437496
 迭代循环	die dai xun huan	4437444
 动态最优化	dong tai zui you hua	4437392
@@ -1236,7 +1236,7 @@ columns:
 积分算子	ji fen suan zi	4436612
 积分微分	ji fen wei fen	4436560
 级数解	ji shu jie	4436508
-基域	ji yu	4436456
+基域	ji yu	606060
 加法群	jia fa qun	4436404
 近似表示	jin si biao shi	4436352
 绝对最优解	jue dui zui you jie	4436300
@@ -1255,7 +1255,7 @@ columns:
 曲线族	qu xian zu	4435624
 三元一次方程组	san yuan yi ci fang cheng zu	4435572
 剩余项	sheng yu xiang	4435520
-时齐	shi qi	4435468
+时齐	shi qi	461664
 守恒方程	shou heng fang cheng	4435416
 收敛定理	shou lian ding li	4435364
 数学常数	shu xue chang shu	4435312
@@ -1278,8 +1278,8 @@ columns:
 映射空间	ying she kong jian	4434428
 有效利率	you xiao li lv	4434376
 有效位数	you xiao wei shu	4434324
-谕示	yu shi	4434272
-余象	yu xiang	4434220
+谕示	yu shi	1657800
+余象	yu xiang	26046
 圆法	yuan fa	4434168
 约化	yue hua	4434116
 再生核	zai sheng he	4434064
@@ -1337,7 +1337,7 @@ columns:
 非布索坦	fei bu suo tan	4431360
 氟比洛芬	fu bi luo fen	4431308
 氟化镁	fu hua mei	4431256
-钴粉	gu fen	4431204
+钴粉	gu fen	99648
 汉黄芩素	han huang qin su	4431152
 京尼平苷酸	jing ni ping gan suan	4431100
 聚氧乙烯醚	ju yang yi xi mi	4431048
@@ -1357,10 +1357,10 @@ columns:
 三氟化氯	san fu hua lv	4430320
 五氯苯酚	wu lv ben fen	4430268
 新戊烷	xin wu wan	4430216
-氧氣	yang qi	4430164
+氧氣	yang qi	64386
 镁带	mei dai	4430112
 碳酸钾溶液	tan suan jia rong ye	4430060
-洗气	xi qi	4430008
+洗气	xi qi	43470
 有机高分子化合物	you ji gao fen zi hua he wu	4429956
 伴随算子	ban sui suan zi	4429904
 包络代数	bao luo dai shu	4429852
@@ -1382,7 +1382,7 @@ columns:
 反演问题	fan yan wen ti	4429020
 反应曲线	fan ying qu xian	4428968
 仿射联络	fang she lian luo	4428916
-非奇	fei qi	4428864
+非奇	fei qi	27630
 分布律	fen bu lv	4428812
 分量表示	fen liang biao shi	4428760
 分组码	fen zu ma	4428708
@@ -1390,7 +1390,7 @@ columns:
 傅里叶定律	fu li ye ding lv	4428604
 辅助圆	fu zhu yuan	4428552
 共谱	gong pu	4428500
-孤点	gu dian	4428448
+孤点	gu dian	90702
 估计器	gu ji qi	4428396
 观测误差	guan ce wu cha	4428344
 轨道稳定性	gui dao wen ding xing	4428292
@@ -1402,7 +1402,7 @@ columns:
 几何测度论	ji he ce du lun	4427980
 积和式	ji he shi	4427928
 计数函数	ji shu han shu	4427876
-计数问题	ji shu wen ti	4427824
+计数问题	ji shu wen ti	24336
 简化规则	jian hua gui ze	4427772
 角分布	jiao fen bu	4427720
 交换环	jiao huan huan	4427668
@@ -1410,7 +1410,7 @@ columns:
 卡尔曼滤波器	ka er man lv bo qi	4427564
 可测函数	ke ce han shu	4427512
 可通约性	ke tong yue xing	4427460
-可微性	ke wei xing	4427408
+可微性	ke wei xing	10260
 拉普拉斯分布	la pu la si fen bu	4427356
 兰金	lan jin	4427304
 勒让德多项式	le rang de duo xiang shi	4427252
@@ -1504,7 +1504,7 @@ columns:
 金属钾	jin shu jia	4422676
 聚碳酸脂	ju tan suan zhi	4422624
 一氯甲烷	yi lv jia wan	4422572
-蚁醛	yi quan	4422520
+蚁醛	yi quan	76896
 愚人金	yu ren jin	4422468
 畴壁	chou bi	4422416
 灯黑	deng hei	4422364
@@ -1599,16 +1599,16 @@ columns:
 复乘	fu cheng	4417736
 概率流	gai lv liu	4417684
 概率向量	gai lv xiang liang	4417632
-共焦	gong jiao	4417580
+共焦	gong jiao	37710
 固定样本	gu ding yang ben	4417528
 固有振荡	gu you zhen dang	4417476
 函数矩阵	han shu ju zhen	4417424
 化圆为方	hua yuan wei fang	4417372
-极角	ji jiao	4417320
-积矩	ji ju	4417268
+极角	ji jiao	23670
+积矩	ji ju	104256
 极小极大	ji xiao ji da	4417216
 极小模型	ji xiao mo xing	4417164
-假值	jia zhi	4417112
+假值	jia zhi	816120
 简化方程	jian hua fang cheng	4417060
 解公式	jie gong shi	4417008
 近似法	jin si fa	4416956
@@ -1677,7 +1677,7 @@ columns:
 酉变换	you bian huan	4413680
 酉矩阵	you ju zhen	4413628
 有偏估计	you pian gu ji	4413576
-域论	yu lun	4413524
+域论	yu lun	110898
 余切空间	yu qie kong jian	4413472
 余弦曲线	yu xian qu xian	4413420
 原象	yuan xiang	4413368
@@ -1702,7 +1702,7 @@ columns:
 分子轨道能级	fen zi gui dao neng ji	4412380
 氟铂酸	fu bo suan	4412328
 负吸附	fu xi fu	4412276
-富液	fu ye	4412224
+富液	fu ye	50256
 锆块	gao kuai	4412172
 关系式法	guan xi shi fa	4412120
 硅酸三钙	gui suan san gai	4412068
@@ -1731,7 +1731,7 @@ columns:
 整体收缩	zheng ti shou suo	4410872
 桉叶油素	an ye you su	4410820
 聚乙烯塑料	ju yi xi su liao	4410768
-莹石	ying shi	4410716
+莹石	ying shi	79614
 智利硝石	zhi li xiao shi	4410664
 弱磁	ruo ci	4410612
 敌百虫	di bai chong	4410560
@@ -1815,7 +1815,7 @@ columns:
 饱和曲线	bao he qu xian	4406504
 贝塔分布	bei ta fen bu	4406452
 逼近函数	bi jin han shu	4406400
-边集	bian ji	4406348
+边集	bian ji	287694
 边界对应	bian jie dui ying	4406296
 标量乘法	biao liang cheng fa	4406244
 不可约模	bu ke yue mo	4406192
@@ -1866,13 +1866,13 @@ columns:
 归纳证明	gui na zheng ming	4403852
 哈塞	ha sai	4403800
 函数项级数	han shu xiang ji shu	4403748
-合比	he bi	4403696
+合比	he bi	51588
 宏观参数	hong guan can shu	4403644
 混合整数规划	hun he zheng shu gui hua	4403592
 基变换	ji bian huan	4403540
 极大理想	ji da li xiang	4403488
 极限分布	ji xian fen bu	4403436
-极型	ji xing	4403384
+极型	ji xing	98478
 基圆	ji yuan	4403332
 加法交换律	jia fa jiao huan lv	4403280
 结构定理	jie gou ding li	4403228
@@ -1908,7 +1908,7 @@ columns:
 龙格库塔法	long ge ku ta fa	4401668
 矛盾命题	mao dun ming ti	4401616
 密度估计	mi du gu ji	4401564
-幂集	mi ji	4401512
+幂集	mi ji	52740
 迷向	mi xiang	4401460
 模型辨识	mo xing bian shi	4401408
 内部稳定性	nei bu wen ding xing	4401356
@@ -1953,16 +1953,16 @@ columns:
 拓扑群	tuo pu qun	4399328
 完全映射	wan quan ying she	4399276
 微分算子法	wei fen suan zi fa	4399224
-涡线	wo xian	4399172
+涡线	wo xian	77112
 误差界	wu cha jie	4399120
-无穷地	wu qiong de	4399068
+无穷地	wu qiong de	13014
 无限集	wu xian ji	4399016
 希尔伯特计划	xi er bo te ji hua	4398964
 吸收壁	xi shou bi	4398912
 吸收态	xi shou tai	4398860
 系数行列式	xi shu hang lie shi	4398808
 下半连续	xia ban lian xu	4398756
-辖域	xia yu	4398704
+辖域	xia yu	38862
 显格式	xian ge shi	4398652
 线性偏微分方程	xian xing pian wei fen fang cheng	4398600
 线性群	xian xing qun	4398548
@@ -1989,10 +1989,10 @@ columns:
 指数映射	zhi shu ying she	4397456
 指向类	zhi xiang lei	4397404
 中断过程	zhong duan guo cheng	4397352
-种量	zhong liang	4397300
+种量	zhong liang	226836
 中项	zhong xiang	4397248
 中心扩张	zhong xin kuo zhang	4397196
-子格	zi ge	4397144
+子格	zi ge	120564
 自由边界	zi you bian jie	4397092
 最大信噪比	zui da xin zao bi	4397040
 最小二乘解	zui xiao er cheng jie	4396988
@@ -2025,7 +2025,7 @@ columns:
 癸二烯醛	gui er xi quan	4395584
 黄血盐	huang xue yan	4395532
 己二醇	ji er chun	4395480
-箭毒	jian du	4395428
+箭毒	jian du	94140
 碱式氯化铜	jian shi lv hua tong	4395376
 焦硫酸	jiao liu suan	4395324
 卡件	ka jian	4395272
@@ -2215,7 +2215,7 @@ columns:
 初等矩阵	chu deng ju zhen	4385704
 初始分布	chu shi fen bu	4385652
 初始误差	chu shi wu cha	4385600
-除子	chu zi	4385548
+除子	chu zi	147654
 次对角线	ci dui jiao xian	4385496
 次梯度	ci ti du	4385444
 存储论	cun chu lun	4385392
@@ -2248,7 +2248,7 @@ columns:
 非参数估计	fei can shu gu ji	4383988
 非交换群	fei jiao huan qun	4383936
 非劣解	fei lie jie	4383884
-非齐	fei qi	4383832
+非齐	fei qi	27630
 非线性泛函分析	fei xian xing fan han fen xi	4383780
 非线性约束	fei xian xing yue shu	4383728
 非线性振动	fei xian xing zhen dong	4383676
@@ -2309,7 +2309,7 @@ columns:
 克兰克	ke lan ke	4380816
 可行下降方向	ke xing xia jiang fang xiang	4380764
 空图	kong tu	4380712
-控系	kong xi	4380660
+控系	kong xi	22806
 库存策略	ku cun ce lue	4380608
 兰彻斯特方程	lan che si te fang cheng	4380556
 累次积分	lei ci ji fen	4380504
@@ -2342,7 +2342,7 @@ columns:
 齐次边界条件	qi ci bian jie tiao jian	4379100
 齐次微分方程	qi ci wei fen fang cheng	4379048
 齐次线性微分方程	qi ci xian xing wei fen fang cheng	4378996
-前趋	qian qu	4378944
+前趋	qian qu	23742
 切比雪夫不等式	qie bi xue fu bu deng shi	4378892
 曲线估计	qu xian gu ji	4378840
 曲线坐标	qu xian zuo biao	4378788
@@ -2430,7 +2430,7 @@ columns:
 主法线	zhu fa xian	4374524
 主列	zhu lie	4374472
 柱面波	zhu mian bo	4374420
-主元	zhu yuan	4374368
+主元	zhu yuan	91170
 转移函数	zhuan yi han shu	4374316
 自回归过程	zi hui gui guo cheng	4374264
 自然同构	zi ran tong gou	4374212
@@ -2492,7 +2492,7 @@ columns:
 葡聚糖凝胶	pu ju tang ning jiao	4371300
 汽包液位	qi bao ye wei	4371248
 气化剂	qi hua ji	4371196
-羟腈	qiang jing	4371144
+羟腈	qiang jing	27090
 羟乙基哌嗪	qiang yi ji pai qin	4371092
 氢氧化铷	qing yang hua ru	4371040
 巯基乙醇	qiu ji yi chun	4370988
@@ -2527,7 +2527,7 @@ columns:
 岩藻糖	yan zao tang	4369480
 仪表工程师	yi biao gong cheng shi	4369428
 异壬酸	yi ren suan	4369376
-银粒	yin li	4369324
+银粒	yin li	98028
 硬质玻璃管	ying zhi bo li guan	4369272
 永久偶极矩	yong jiu ou ji ju	4369220
 油酸甘油酯	you suan gan you zhi	4369168
@@ -2544,9 +2544,9 @@ columns:
 聚醋酸乙烯	ju cu suan yi xi	4368596
 聚脂树脂	ju zhi shu zhi	4368544
 硫氧	liu yang	4368492
-戊酯	wu zhi	4368440
+戊酯	wu zhi	312264
 乙酸铅	yi suan qian	4368388
-以脱	yi tuo	4368336
+以脱	yi tuo	57258
 红铅	hong qian	4368284
 非磁性材料	fei ci xing cai liao	4368232
 漏磁系数	lou ci xi shu	4368180
@@ -2572,7 +2572,7 @@ columns:
 一通牢骚	yi tong lao sao	4367140
 最大难题之一	zui da nan ti zhi yi	4367088
 船钓	chuan diao	4367036
-矶钓	ji diao	4366984
+矶钓	ji diao	40806
 橡胶混炼	xiang jiao hun lian	4366932
 低次谐波	di ci xie bo	4366880
 傅立叶分解	fu li ye fen jie	4366828
@@ -2724,7 +2724,7 @@ columns:
 氧化镉	yang hua ge	4359236
 氧化硼	yang hua peng	4359184
 异丁醛	yi ding quan	4359132
-铱粉	yi fen	4359080
+铱粉	yi fen	474570
 异甘草素	yi gan cao su	4359028
 乙交酯	yi jiao zhi	4358976
 乙酸庚酯	yi suan geng zhi	4358924
@@ -2841,9 +2841,9 @@ columns:
 二难推论	er nan tui lun	4353152
 二元正态分布	er yuan zheng tai fen bu	4353100
 罚参数	fa can shu	4353048
-法汇	fa hui	4352996
+法汇	fa hui	290610
 法向力	fa xiang li	4352944
-泛点	fan dian	4352892
+泛点	fan dian	54090
 反对称矩阵	fan dui chen ju zhen	4352840
 反共振	fan gong zhen	4352788
 反时针方向旋转	fan shi zhen fang xiang xuan zhuan	4352736
@@ -2898,8 +2898,8 @@ columns:
 极大线性无关组	ji da xian xing wu guan zu	4350188
 积分流形	ji fen liu xing	4350136
 积分曲面	ji fen qu mian	4350084
-积集	ji ji	4350032
-急减	ji jian	4349980
+积集	ji ji	120942
+急减	ji jian	35712
 集论	ji lun	4349928
 机器误差	ji qi wu cha	4349876
 极限环	ji xian huan	4349824
@@ -2916,14 +2916,14 @@ columns:
 交叉核实	jiao cha he shi	4349252
 交错级数	jiao cuo ji shu	4349200
 交互决策	jiao hu jue ce	4349148
-交环	jiao huan	4349096
+交环	jiao huan	133596
 角系数	jiao xi shu	4349044
 焦线	jiao xian	4348992
 角相关	jiao xiang guan	4348940
 截面曲率	jie mian qu lv	4348888
 解耦系统	jie ou xi tong	4348836
 解析证明	jie xi zheng ming	4348784
-解域	jie yu	4348732
+解域	jie yu	45036
 近似微分	jin si wei fen	4348680
 局部条件	ju bu tiao jian	4348628
 局部鞅	ju bu yang	4348576
@@ -2945,7 +2945,7 @@ columns:
 可缩	ke suo	4347744
 柯西中值定理	ke xi zhong zhi ding li	4347692
 肯定命题	ken ding ming ti	4347640
-控制域	kong zhi yu	4347588
+控制域	kong zhi yu	6678
 库存模型	ku cun mo xing	4347536
 捆绑法	kun bang fa	4347484
 勒雷	le lei	4347432
@@ -2960,7 +2960,7 @@ columns:
 两点间距	liang dian jian ju	4346964
 量子噪声	liang zi zao sheng	4346912
 列线图	lie xian tu	4346860
-列秩	lie zhi	4346808
+列秩	lie zhi	26334
 邻近空间	lin jin kong jian	4346756
 六边形网格	liu bian xing wang ge	4346704
 刘维尔算符	liu wei er suan fu	4346652
@@ -2983,7 +2983,7 @@ columns:
 牛顿插值多项式	niu dun cha zhi duo xiang shi	4345768
 欧几里德几何	ou ji li de ji he	4345716
 欧拉图	ou la tu	4345664
-偶图	ou tu	4345612
+偶图	ou tu	37782
 偶置换	ou zhi huan	4345560
 排队模型	pai dui mo xing	4345508
 判决过程	pan jue guo cheng	4345456
@@ -3012,7 +3012,7 @@ columns:
 曲率形式	qu lv xing shi	4344260
 曲线回归	qu xian hui gui	4344208
 全称肯定命题	quan cheng ken ding ming ti	4344156
-全距	quan ju	4344104
+全距	quan ju	51696
 全局最优值	quan ju zui you zhi	4344052
 全微分方程	quan wei fen fang cheng	4344000
 权系数	quan xi shu	4343948
@@ -3049,7 +3049,7 @@ columns:
 受控系统	shou kong xi tong	4342336
 收敛阶	shou lian jie	4342284
 收敛圆	shou lian yuan	4342232
-数环	shu huan	4342180
+数环	shu huan	27918
 数量曲率	shu liang qu lv	4342128
 数值逼近	shu zhi bi jin	4342076
 双切线	shuang qie xian	4342024
@@ -3088,7 +3088,7 @@ columns:
 椭圆坐标	tuo yuan zuo biao	4340308
 完备空间	wan bei kong jian	4340256
 万有曲线	wan you qu xian	4340204
-微弧	wei hu	4340152
+微弧	wei hu	225558
 维球体	wei qiu ti	4340100
 伪微分算子	wei wei fen suan zi	4340048
 误差方差	wu cha fang cha	4339996
@@ -3118,7 +3118,7 @@ columns:
 形状参数	xing zhuang can shu	4338748
 序列估计	xu lie gu ji	4338696
 序列空间	xu lie kong jian	4338644
-虚物	xu wu	4338592
+虚物	xu wu	38232
 旋量表示	xuan liang biao shi	4338540
 选言命题	xuan yan ming ti	4338488
 循环流	xun huan liu	4338436
@@ -3136,7 +3136,7 @@ columns:
 诱导拓扑	you dao tuo pu	4337812
 有界变差函数	you jie bian cha han shu	4337760
 有界算子	you jie suan zi	4337708
-右理想	you li xiang	4337656
+右理想	you li xiang	10818
 有理映射	you li ying she	4337604
 有偏样本	you pian yang ben	4337552
 优先排队	you xian pai dui	4337500
@@ -3233,7 +3233,7 @@ columns:
 高氯酸锂	gao lv suan li	4332768
 高锰酸钠	gao meng suan na	4332716
 高频放电	gao pin fang dian	4332664
-铬粒	ge li	4332612
+铬粒	ge li	70650
 庚二烯	geng er xi	4332560
 庚醛	geng quan	4332508
 古洛糖酸	gu luo tang suan	4332456
@@ -3260,7 +3260,7 @@ columns:
 碱性干燥剂	jian xing gan zao ji	4331364
 碱性蓄电池	jian xing xu dian chi	4331312
 焦谷氨酸	jiao gu an suan	4331260
-焦烧	jiao shao	4331208
+焦烧	jiao shao	78264
 解离能	jie li neng	4331156
 酒石酸钾钠	jiu shi suan jia na	4331104
 离子溶剂化	li zi rong ji hua	4331052
@@ -3295,7 +3295,7 @@ columns:
 乳酸镁	ru suan mei	4329544
 若丁	ruo ding	4329492
 伞花烃	san hua ting	4329440
-三聚氢胺	san ju qing an	4329388
+三聚氢胺	san ju qing an	4338
 三硫化磷	san liu hua lin	4329336
 三硝基苯酚	san xiao ji ben fen	4329284
 三氧化氙	san yang hua xian	4329232
@@ -3323,7 +3323,7 @@ columns:
 透析管	tou xi guan	4328088
 吐根酊	tu gen ding	4328036
 脱氧麻黄碱	tuo yang ma huang jian	4327984
-微载体	wei zai ti	4327932
+微载体	wei zai ti	6156
 蜗牛酶	wo niu mei	4327880
 戊二胺	wu er an	4327828
 五氟化钒	wu fu hua fan	4327776
@@ -3333,7 +3333,7 @@ columns:
 烯醇酯	xi chun zhi	4327568
 硒化镉	xi hua ge	4327516
 硒化氢	xi hua qing	4327464
-烯炔	xi que	4327412
+烯炔	xi que	26604
 相转移催化剂	xiang zhuan yi cui hua ji	4327360
 硝酸钴	xiao suan gu	4327308
 硝酸乙酯	xiao suan yi zhi	4327256
@@ -3354,7 +3354,7 @@ columns:
 一氧化二氯	yi yang hua er lv	4326476
 银布	yin bu	4326424
 应变硬化	ying bian ying hua	4326372
-铀酰	you xian	4326320
+铀酰	you xian	175428
 折叠面	zhe die mian	4326268
 主结晶	zhu jie jing	4326216
 准一级反应	zhun yi ji fan ying	4326164
@@ -3365,15 +3365,15 @@ columns:
 冬青油	dong qing you	4325904
 二硫化亚铁	er liu hua ya tie	4325852
 二水氯化钙	er shui lv hua gai	4325800
-氟石	fu shi	4325748
+氟石	fu shi	203886
 金属钙	jin shu gai	4325696
 苦盐	ku yan	4325644
 邻羟基苯甲酸	lin qiang ji ben jia suan	4325592
 七水硫酸镁	qi shui liu suan mei	4325540
-石绵	shi mian	4325488
+石绵	shi mian	56682
 亚麻仁油	ya ma ren you	4325436
 重柴油	zhong chai you	4325384
-结线	jie xian	4325332
+结线	jie xian	50220
 磁电阻效应	ci dian zu xiao ying	4325280
 磁轭	ci e	4325228
 偏磁	pian ci	4325176
@@ -3410,8 +3410,8 @@ columns:
 电流不平衡	dian liu bu ping heng	4323564
 负序分量	fu xu fen liang	4323512
 公用电网谐波	gong yong dian wang xie bo	4323460
-奇次	qi ci	4323408
-编时	bian shi	4323356
+奇次	qi ci	567846
+编时	bian shi	247842
 玻色爱因斯坦统计	bo se ai yin si tan tong ji	4323304
 不定度规	bu ding du gui	4323252
 带电流	dai dian liu	4323200
@@ -3463,7 +3463,7 @@ columns:
 克莱森重排	ke lai sen chong pai	4320808
 里德堡常数	li de bao chang shu	4320756
 普朗克量子论	pu lang ke liang zi lun	4320704
-提勒	ti le	4320652
+提勒	ti le	54396
 土伦试剂	tu lun shi ji	4320600
 阿拉伯呋喃基	a la bo fu nan ji	4320548
 阿拉伯呋喃糖	a la bo fu nan tang	4320496
@@ -3645,7 +3645,7 @@ columns:
 偶氮二异庚腈	ou dan er yi geng jing	4311344
 偶氮蓝	ou dan lan	4311292
 欧夹竹桃甙	ou jia zhu tao dai	4311240
-蒎烷	pai wan	4311188
+蒎烷	pai wan	26586
 培氟沙星	pei fu sha xing	4311136
 硼粉	peng fen	4311084
 匹可硫酸钠	pi ke liu suan na	4311032
@@ -3725,8 +3725,8 @@ columns:
 戊四唑	wu si zuo	4307184
 五肽胃泌素	wu tai wei mi su	4307132
 烯丙苯	xi bing ben	4307080
-硒粉	xi fen	4307028
-锡粉	xi fen	4306976
+硒粉	xi fen	126378
+锡粉	xi fen	126378
 硒粒	xi li	4306924
 小麦胚芽粉	xiao mai pei ya fen	4306872
 硝酸铋	xiao suan bi	4306820
@@ -3866,7 +3866,7 @@ columns:
 边缘形式	bian yuan xing shi	4299852
 标架丛	biao jia cong	4299800
 表示模	biao shi mo	4299748
-表值	biao zhi	4299696
+表值	biao zhi	124524
 标准坐标	biao zhun zuo biao	4299644
 病态矩阵	bing tai ju zhen	4299592
 伯恩斯坦多项式	bo en si tan duo xiang shi	4299540
@@ -4013,7 +4013,7 @@ columns:
 罚函数法	fa han shu fa	4292208
 法面	fa mian	4292156
 范德蒙行列式	fan de meng hang lie shi	4292104
-反点	fan dian	4292052
+反点	fan dian	54090
 反对称关系	fan dui chen guan xi	4292000
 反对称函数	fan dui chen han shu	4291948
 反对称态	fan dui chen tai	4291896
@@ -4149,7 +4149,7 @@ columns:
 几何重数	ji he chong shu	4285136
 几何轨迹	ji he gui ji	4285084
 几何截面	ji he jie mian	4285032
-极类	ji lei	4284980
+极类	ji lei	486882
 奇偶校验矩阵	ji ou jiao yan ju zhen	4284928
 计算电路	ji suan dian lu	4284876
 计算装置	ji suan zhuang zhi	4284824
@@ -4180,21 +4180,21 @@ columns:
 交错代数	jiao cuo dai shu	4283524
 交错群	jiao cuo qun	4283472
 交换子	jiao huan zi	4283420
-焦集	jiao ji	4283368
+焦集	jiao ji	41904
 交替方向法	jiao ti fang xiang fa	4283316
 阶乘矩	jie cheng ju	4283264
 阶齐次函数	jie qi ci han shu	4283212
-结式	jie shi	4283160
+结式	jie shi	677700
 接收区域	jie shou qu yu	4283108
 接受域	jie shou yu	4283056
-介值	jie zhi	4283004
+介值	jie zhi	60912
 紧黎曼曲面	jin li man qu mian	4282952
 紧群	jin qun	4282900
-进数	jin shu	4282848
+进数	jin shu	185652
 近似导数	jin si dao shu	4282796
 紧算子	jin suan zi	4282744
 紧线性算子	jin xian xing suan zi	4282692
-紧性	jin xing	4282640
+紧性	jin xing	3335112
 径向测地线	jing xiang ce di xian	4282588
 径向量	jing xiang liang	4282536
 九点圆	jiu dian yuan	4282484
@@ -4273,7 +4273,7 @@ columns:
 零概率	ling gai lv	4278688
 零函数	ling han shu	4278636
 零化子	ling hua zi	4278584
-零类	ling lei	4278532
+零类	ling lei	29826
 六次曲线	liu ci qu xian	4278480
 流函数	liu han shu	4278428
 卵形线	luan xing xian	4278376
@@ -4308,7 +4308,7 @@ columns:
 能量算子	neng liang suan zi	4276868
 能量障碍	neng liang zhang ai	4276816
 拟射影簇	ni she ying cu	4276764
-拟图	ni tu	4276712
+拟图	ni tu	23886
 拟微分算子	ni wei fen suan zi	4276660
 拟序	ni xu	4276608
 逆阵	ni zhen	4276556
@@ -4340,7 +4340,7 @@ columns:
 平移定理	ping yi ding li	4275204
 谱表示	pu biao shi	4275152
 谱序列	pu xu lie	4275100
-齐性	qi xing	4275048
+齐性	qi xing	44928
 奇异部分	qi yi bu fen	4274996
 奇异积分	qi yi ji fen	4274944
 奇异同调	qi yi tong diao	4274892
@@ -4442,7 +4442,7 @@ columns:
 条件不稳定	tiao jian bu wen ding	4269900
 条线图	tiao xian tu	4269848
 调整子	tiao zheng zi	4269796
-同岛	tong dao	4269744
+同岛	tong dao	125892
 同等化	tong deng hua	4269692
 同滴	tong di	4269640
 同构群	tong gou qun	4269588
@@ -4548,7 +4548,7 @@ columns:
 幺模	yao mo	4264388
 幺模矩阵	yao mo ju zhen	4264336
 幺模群	yao mo qun	4264284
-曳物线	ye wu xian	4264232
+曳物线	ye wu xian	11754
 一般零点	yi ban ling dian	4264180
 一对多对应	yi dui duo dui ying	4264128
 一对多映射	yi dui duo ying she	4264076
@@ -4621,7 +4621,7 @@ columns:
 正交曲线坐标	zheng jiao qu xian zuo biao	4260592
 正交圆	zheng jiao yuan	4260540
 证明论证	zheng ming lun zheng	4260488
-整权	zheng quan	4260436
+整权	zheng quan	99162
 整数环	zheng shu huan	4260384
 整数剩余类环	zheng shu sheng yu lei huan	4260332
 整系数方程	zheng xi shu fang cheng	4260280
@@ -4639,21 +4639,21 @@ columns:
 置信区域	zhi xin qu yu	4259656
 置信系数	zhi xin xi shu	4259604
 置信域	zhi xin yu	4259552
-炙子	zhi zi	4259500
+炙子	zhi zi	47232
 重对数律	zhong dui shu lv	4259448
 中国统计学会	zhong guo tong ji xue hui	4259396
 忠实模	zhong shi mo	4259344
 中心趋势	zhong xin qu shi	4259292
-重值	zhong zhi	4259240
+重值	zhong zhi	59652
 周期轨道	zhou qi gui dao	4259188
 周期误差	zhou qi wu cha	4259136
 主除子	zhu chu zi	4259084
 主块	zhu kuai	4259032
 逐项积分	zhu xiang ji fen	4258980
 逐项微分	zhu xiang wei fen	4258928
-主种	zhu zhong	4258876
+主种	zhu zhong	134172
 转运问题	zhuan yun wen ti	4258824
-转秩	zhuan zhi	4258772
+转秩	zhuan zhi	22896
 状态变换	zhuang tai bian huan	4258720
 状态向量	zhuang tai xiang liang	4258668
 追赶法	zhui gan fa	4258616
@@ -4784,7 +4784,7 @@ columns:
 二脱氧肌苷	er tuo yang ji gan	4252116
 二硝基酚	er xiao ji fen	4252064
 二溴丙烷	er xiu bing wan	4252012
-二盐	er yan	4251960
+二盐	er yan	845010
 二氧化钼	er yang hua mu	4251908
 二氧化铈	er yang hua shi	4251856
 二氧六环	er yang liu huan	4251804
@@ -4861,7 +4861,7 @@ columns:
 甲基四氮唑	jia ji si dan zuo	4248112
 甲基戊烯	jia ji wu xi	4248060
 甲基溴	jia ji xiu	4248008
-碱罐	jian guan	4247956
+碱罐	jian guan	134478
 碱性液	jian xing ye	4247904
 间溴苯甲醛	jian xiu ben jia quan	4247852
 降冰片二烯	jiang bing pian er xi	4247800
@@ -4876,8 +4876,8 @@ columns:
 糠硫醇	kang liu chun	4247332
 考马斯亮兰	kao ma si liang lan	4247280
 苛性氢	ke xing qing	4247228
-锂带	li dai	4247176
-栎精	li jing	4247124
+锂带	li dai	48942
+栎精	li jing	42426
 离心分离法	li xin fen li fa	4247072
 联胺	lian an	4247020
 炼丹炉中	lian dan lu zhong	4246968
@@ -4957,7 +4957,7 @@ columns:
 铅锑合金	qian ti he jin	4243120
 羟基脯氨酸	qiang ji fu an suan	4243068
 羟基化合物	qiang ji hua he wu	4243016
-氢氮	qing dan	4242964
+氢氮	qing dan	66618
 氰化镁	qing hua mei	4242912
 氢氧化亚铊	qing yang hua ya ta	4242860
 取代基定位效应	qu dai ji ding wei xiao ying	4242808
@@ -5126,7 +5126,7 @@ columns:
 增容作用	zeng rong zuo yong	4234332
 增塑作用	zeng su zuo yong	4234280
 樟脑酸	zhang nao suan	4234228
-锗块	zhe kuai	4234176
+锗块	zhe kuai	199890
 整比化合物	zheng bi hua he wu	4234124
 正则分子轨道	zheng ze fen zi gui dao	4234072
 重钙	zhong gai	4234020
@@ -5154,7 +5154,7 @@ columns:
 灰锰氧	hui meng yang	4232876
 甲基氯硅烷	jia ji lv gui wan	4232824
 钾明矾	jia ming fan	4232772
-甲脂	jia zhi	4232720
+甲脂	jia zhi	816120
 绿矾油	lv fan you	4232668
 煤焦油沥青	mei jiao you li qing	4232616
 摩尔盐	mo er yan	4232564
@@ -5165,11 +5165,11 @@ columns:
 塑粉	su fen	4232304
 酸性大红	suan xing da hong	4232252
 戊醇	wu chun	4232200
-盐精	yan jing	4232148
+盐精	yan jing	401670
 氧化砷	yang hua shen	4232096
 乙酸乙烯	yi suan yi xi	4232044
 一氧化硫	yi yang hua liu	4231992
-皂矾	zao fan	4231940
+皂矾	zao fan	37080
 分子内脱水	fen zi nei tuo shui	4231888
 磁极化强度	ci ji hua qiang du	4231836
 磁通门磁强计	ci tong men ci qiang ji	4231784
@@ -5190,7 +5190,7 @@ columns:
 己醇	ji chun	4231004
 精脒	jing mi	4230952
 奎尼酸	kui ni suan	4230900
-铝粒	lv li	4230848
+铝粒	lv li	36360
 铝屑	lv xie	4230796
 灭草灵	mie cao ling	4230744
 镍珠	nie zhu	4230692
@@ -13133,7 +13133,7 @@ columns:
 過氧化二苯甲醯	guo yang hua er ben jia xi	3817968
 過氧化鉀	guo yang hua jia	3817916
 過氧化鈉	guo yang hua na	3817864
-過氧化氫	guo yang hua qing	3817812
+過氧化氫	guo yang hua qing	5166
 環六亞甲基胺	huan liu ya jia ji an	3817760
 環六亞甲基四胺	huan liu ya jia ji si an	3817708
 環戊二烯	huan wu er xi	3817656
@@ -13209,7 +13209,7 @@ columns:
 氰化銅鈉	qing hua tong na	3814016
 氫硫化鈉	qing liu hua na	3813964
 氫氧化鈣	qing yang hua gai	3813912
-氫氧化鈉	qing yang hua na	3813860
+氫氧化鈉	qing yang hua na	3402
 氫氧化鈹	qing yang hua pi	3813808
 氫氧化銫	qing yang hua se	3813756
 乳酸正丁酯	ru suan zheng ding zhi	3813704
@@ -17023,7 +17023,7 @@ columns:
 空隙现象	kong xi xian xiang	3615688
 空元运算	kong yuan yun suan	3615636
 控制函数	kong zhi han shu	3615584
-控制级数	kong zhi ji shu	3615532
+控制级数	kong zhi ji shu	3348
 控制收敛	kong zhi shou lian	3615480
 控制向量	kong zhi xiang liang	3615428
 控制语言	kong zhi yu yan	3615376

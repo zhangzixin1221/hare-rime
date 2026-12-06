@@ -173,6 +173,8 @@ def main():
         print("%-24s %7d 条（源 %d，过滤后）" % (name, n, len(rows)))
         total += n
     print("合计 %d 条" % total)
+    import apply_priority
+    apply_priority.run()
     return 0
 
 

@@ -87,8 +87,10 @@
 1. `tools/gen_meme.py`：`data/memes.tsv` → `cn_dicts/meme.dict.yaml`（幂等，没改清单就不会产生 diff）。
 2. `tools/gen_terms.py`：`data/terms/*.tsv` → `cn_dicts/term_*.dict.yaml`（同上，幂等）。
 3. `tools/gen_hot.py`：抓 5 家官媒要闻 → 多源共识抽事件词 → 注音 → 合并进滚动状态 `data/hot_state.tsv` → 重写 `cn_dicts/hot.dict.yaml`。
-4. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，出错就不提交。
+4. `tools/check_dicts.py`：校验列数、编码、权重、`import_tables` 与 schema 引用，外带同码压制检查，出错就不提交。
 5. 有变化才 commit + push；没变化就留空，前端也不会白重部署一次。
+
+上面三个生成器写完文件都会自动调用 `tools/apply_priority.py`（同码压制，见下节），所以每日任务不需要额外步骤；`import_cells.py` / `import_wanxiang.py` / `import_frost.py` 也接上了，手动重建完词库不需要再补跑。
 
 热词权重按「几家官媒同时报 + 页面名次」算（6,000,000–9,500,000），4 家同报的事件排在 2 家前面；同一个词当天权重固定，不随天数变化。
 
@@ -96,7 +98,7 @@
 
 ```bash
 python tools/fetch_wanxiang.py          # 下载万象原始词库到 data/wanxiang/（不入库）
-python tools/import_wanxiang.py         # 转成 cn_dicts/term_place_wanxiang 等三份
+python tools/import_wanxiang.py         # 转成 cn_dicts/term_place_wanxiang 等三份（结尾自动同码压制）
 python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flypy.txt
 ```
 
@@ -104,14 +106,46 @@ python tools/import_wanxiang_mixed.py   # 中英混输并入 en_dicts/cn_en_flyp
 
 ```bash
 python tools/fetch_frost.py    # 下载白霜 base/ext 到 data/frost/raw/（不入库）
-python tools/import_frost.py   # 权重 ×20，生成 cn_dicts/base、ext
+python tools/import_frost.py   # 权重 ×20，生成 cn_dicts/base、ext（结尾自动同码压制）
 python tools/fetch_cells.py    # 下载白霜细胞词库到 data/cells/raw/（不入库）
-python tools/import_cells.py   # 过滤、重赋权，生成 cn_dicts/cell_*
+python tools/import_cells.py   # 过滤、重赋权，生成 cn_dicts/cell_*（结尾自动同码压制）
 ```
 
 细胞词库的取舍：白霜原表约 80% 的词权重是 0（自动凑数），短词只收权重 ≥ 1 的；4 字以上长术语同码竞争小，权重 0 也收；成语再过一遍新华字典成语表（`data/cells/idiom_whitelist.txt`）。遇到串类的词写进 `data/cells/blocklist.txt`，重跑 `import_cells.py` 即可排除。
 
 手动跑一次：仓库 Actions 页 →「每日热词」→ Run workflow。
+
+---
+
+## 日常词优先（权重规则）
+
+`base`/`ext`/`8105` 是白霜按 7.45 亿字语料算出来的词频；梗词、热词、术语、人名、地名这些词库则是**按分类统一塞一段高权重**（梗词 880 万、术语 500 万、细胞词库 100–450 万）。分类权重不看真实频率，同码时就会把日常词挤下去：
+
+| 输入 | 压制前首选 | 压制后 |
+| --- | --- | --- |
+| `xpxp`（谢谢） | 谢燮（人名 214 万） | 谢谢 |
+| `icui`（超市） | 超时（编程术语 500 万） | 超市 |
+| `dsxi`（东西） | 董袭（人名 383 万） | 东西 |
+| `hvyi`（会议） | 回忆（两者都在 base，属真实词频，保留） | 回忆 |
+
+`tools/apply_priority.py` 的规则：
+
+> 同一个编码里，只要 base 系词库有词、且它的权重 ≥ 该音节数 base 权重的 p90（即进了同长度前 10%），其余词库在该编码下的词条权重一律压到它的 90% 以下。
+
+两个例外：`term_life`（校园/职场/生活用语，本身就是日常词）不参与压制；地名人名类词库里白霜语料本来就给了 ≥ 5000 权重的词也不压制（白霜的专名词频偏低但可用，`上海` 41,220、`北京` 455,780，压下去反而会把「上海」挤到「伤害」后面；只有白霜没收录或只给了凑数值的地名/人名才降）。
+
+只降不升、幂等（改规则后要先 `git checkout -- cn_dicts` 还原，再重跑）。当前一共动 3356 条，占 168 万条的 0.2%。
+
+用真机 librime（小狼毫 0.17.4 的 `rime.dll`）跑 166 个日常词/短语的「输入完整码后首选是否正确」：**106/166 → 163/166**；另一组 35 个领域词/梗词/城市名：**32/35 → 33/35**（没有回退）。剩下的 3 个日常词不中是 base 自身词频或 `term_life` 不压制导致的：她们/他们、回忆/会议、其中/期中。
+
+改完或重建词库后本地验证：
+
+```bash
+python tools/apply_priority.py          # 压低
+python tools/apply_priority.py --check  # 应输出“检查通过”
+python tools/check_dicts.py             # 词典自检
+```
+
 
 ---
 
