@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-05
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-06
 ---
 name: hot
-version: "2026-12-05"
+version: "2026-12-06"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -12,23 +12,31 @@ columns:
   - weight
 ...
 基础教育	ji chu jiao yu	8473000
+文艺工作者	wen yi gong zuo zhe	7500000
 马来西亚	ma lai xi ya	7485000
-黑龙江	hei long jiang	7455000
 人工智能	ren gong zhi neng	7455000
-因地制宜	yin di zhi yi	7437000
-中国队	zhong guo dui	7350000
+因地制宜	yin di zhi yi	7452000
+通信网	tong xin wang	7416000
+中国队	zhong guo dui	7383000
+世锦赛	shi jin sai	7218000
+何立峰	he li feng	6497000
 中国医学科学院	zhong guo yi xue ke xue yuan	6497000
+美如画	mei ru hua	6488000
 旧金山	jiu jin shan	6488000
 印度尼西亚	yin du ni xi ya	6488000
 阿努廷	a nu ting	6482000
 新加坡	xin jia po	6479000
 澳大利亚	ao da li ya	6476000
+中东部	zhong dong bu	6476000
 亚太经合组织	ya tai jing he zu zhi	6470000
 亚太地区	ya tai di qu	6464000
-特朗普	te lang pu	6446000
-通信网	tong xin wang	6416000
+联合国	lian he guo	6461000
+黑龙江	hei long jiang	6455000
+特朗普	te lang pu	6455000
+巴基斯坦	ba ji si tan	6434000
+墨香传	mo xiang chuan	6404000
 国际刑警组织	guo ji xing jing zu zhi	6389000
+国际乒联	guo ji ping lian	6362000
+世界杯	shi jie bei	6362000
 青少年	qing shao nian	6326000
 斯里兰卡	si li lan ka	6290000
-世界杯	shi jie bei	6212000
-世锦赛	shi jin sai	6209000
